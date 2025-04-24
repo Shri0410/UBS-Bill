@@ -14,7 +14,6 @@ import CourseEnquiry from "./Components/Outlets/CourseEnquiry";
 import RestaurantPOS from "./Components/Outlets/RestaurantPOS";
 import Qsr from "./Components/Outlets/Qsr";
 import RetailPOS from "./Components/Outlets/RetailPOS";
-import CloudKitchen from "./Components/Outlets/CloudKitchen";
 
 function App() {
   const navigate = useNavigate();
@@ -42,7 +41,7 @@ function App() {
         <Route exact path="/lms" element={<Qsr />} />
         {/* Outlet */}
         <Route exact path="/qsr" element={<Qsr />} />
-        <Route exact path="/cloudkitchen" element={<CloudKitchen />} />
+        <Route exact path="/cloudkitchen" element={<Qsr />} />
         <Route exact path="/fc" element={<Qsr />} />
         <Route exact path="/foodchain" element={<Qsr />} />
         <Route exact path="/fow" element={<Qsr />} />
