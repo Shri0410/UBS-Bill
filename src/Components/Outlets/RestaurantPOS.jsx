@@ -1,6 +1,7 @@
 import React from 'react';
 import Template from './Template';
 import cadImg from '../../assets/qsr.png'; 
+import ServiceT from './ServiceT';
 
 
 
@@ -51,6 +52,7 @@ export default function RestaurantPOS() {
       <ServicesSection title="What We Offer" services={servicesList} />
     </div> */}
 
+        <ServiceT/>
     </div>
   );
 }
