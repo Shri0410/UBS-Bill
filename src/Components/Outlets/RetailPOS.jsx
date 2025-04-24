@@ -1,13 +1,13 @@
 import React from "react";
 import Template from "./Template";
-import Retail from "../../assets/RetailPOS.png";
+import Retail from "../../assets/outlets/RetailPOS.jpg";
 
 export default function RetailPOS() {
   return (
     <div>
       <div className="retail-system-section">
         <div className="system-container">
-          <div className="system-content">
+          <div className="system-content">s
             <h2>Retail Billing Software</h2>
             <p>
               Our advanced Retail Billing Software simplifies daily operations

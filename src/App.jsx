@@ -1,6 +1,4 @@
 import React from "react";
-import whatsapp from "./assets/whatsapp.png";
-import { useNavigate } from "react-router-dom";
 import "./App.css";
 import { Route, Routes } from "react-router-dom";
 import Home from "./Components/Home";
@@ -12,15 +10,11 @@ import EnquiryPopup from "./Components/EnquiryPopup";
 import "./Components/EnquiryPopup.css";
 import CourseEnquiry from "./Components/Outlets/CourseEnquiry";
 import RestaurantPOS from "./Components/Outlets/RestaurantPOS";
-import Qsr from "./Components/Outlets/Qsr";
+import UBSBill from "./Components/UBUBill";
+import Associate from "./Components/Associate";
 import RetailPOS from "./Components/Outlets/RetailPOS";
 
 function App() {
-  const navigate = useNavigate();
-
-  const handleClick = () => {
-    navigate("/enquiry");
-  };
 
   return (
     <>
@@ -34,6 +28,9 @@ function App() {
         <Route exact path="/Footer" element={<Footer />} />
         <Route exact path="/enquiry" element={<EnquiryPopup />} />
         <Route exact path="/courseinquiry" element={<CourseEnquiry />} />
+        <Route exact path="/restpos" element={<RestaurantPOS />} />
+        <Route exact path="/UBSBill" element={<UBSBill />} />
+        <Route exact path="/Associate" element={<Associate />} />
 
         {/* Products */}
         <Route exact path="/restpos" element={<RestaurantPOS />} />
@@ -41,7 +38,7 @@ function App() {
         <Route exact path="/lms" element={<Qsr />} />
         {/* Outlet */}
         <Route exact path="/qsr" element={<Qsr />} />
-        <Route exact path="/cloudkitchen" element={<Qsr />} />
+        <Route exact path="/cloudkitchen" element={<CloudKitchen />} />
         <Route exact path="/fc" element={<Qsr />} />
         <Route exact path="/foodchain" element={<Qsr />} />
         <Route exact path="/fow" element={<Qsr />} />
@@ -56,29 +53,6 @@ function App() {
       {/* Floating Button Apply */}
 
       <EnquiryPopup />
-
-      <div
-        className="whatsapp-button-container"
-        style={{
-          zIndex: 6,
-          right: "1rem",
-          padding: "1rem",
-          left: "initial",
-        }}
-      >
-        <a
-          href="https://wa.me/918888214460?text=Hello+I+need+more+information+about+Career+Hub+Technology"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img
-            src={whatsapp}
-            width="50"
-            alt="WhatsApp"
-            className="whatsapp-icon"
-          />
-        </a>
-      </div>
       <Footer />
     </>
   );

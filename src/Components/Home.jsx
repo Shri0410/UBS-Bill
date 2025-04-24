@@ -1,5 +1,4 @@
 import React from "react";
-import Contact from "../Components/Contact";
 import cafeMenu from "../assets/cafeMenu.jpg";
 import Banner from "../assets/HomeMain.png";
 import "../Components/Home.css";
@@ -19,29 +18,39 @@ import Paytm from "../assets/Paytm-logo.webp";
 import Razorpay from "../assets/RazorPay-logo.jpg";
 import Payu from "../assets/PayU-logo.jpg";
 import demoImage from '../assets/demo-image.jpg';
-import RetailPOS from "../assets/RetailPOS.png";
+import RetailPOS from "../assets/RetailPOS.jpeg";
 
-import qsrIcon from "../assets/outlets/qsr.png";
-import dineinIcon from "../assets/outlets/dinein.jpg";
-import cafesIcon from "../assets/outlets/cafes.jpg";
-import cloudIcon from "../assets/outlets/cloud.jpg";
-import truckIcon from "../assets/outlets/foodtruck.webp";
-import bakeryIcon from "../assets/outlets/bakery.jpg";
-import icecreamIcon from "../assets/outlets/icecream.jpg";
-import pubsIcon from "../assets/outlets/pub.jpg";
+import QSR from "../assets/outlets/QSR.png";
+import CloudKitchen from "../assets/outlets/CloudKitchen.png";
+import Cafe from "../assets/outlets/Cafe.png";
+import FoodCourt from "../assets/outlets/FoodCourt.png";
+import FoodChain from "../assets/outlets/FoodChain.png";
+import FoodTruck from "../assets/outlets/FoodTruck.png";
+import IceCreamDesert from "../assets/outlets/IceCreamDesert.png";
+import Backery from "../assets/outlets/Backery1.png";
+import Restaurant from "../assets/outlets/Restaurant.png";
+import Hotel from "../assets/outlets/Hotel.png";
 import ZomatoLogo from "../assets/Zomato.png";
 import SwiggyLogo from "../assets/Swiggy.png";
 import UberEatsLogo from "../assets/Uber.png";
+import KFC from "../assets/KFC.jpg";
+import Aroma from "../assets/Aroma.jpg";
+import BurgerKing from "../assets/BurgerKing.png";
+import GraceIndia from "../assets/GraceIndia.jpg";
+import IndianFlames from "../assets/IndianFlames.jpg";
+import IndianFood from "../assets/IndianFood.avif";
+import RajvedhuImage from "../assets/RajvedhuImage.webp";
+import ShopeeFood from "../assets/ShopeeFood.png";
 import MobileIcon from "../assets/Mobile.png";
 import TabletIcon from "../assets/Tablet.png";
 import LaptopIcon from "../assets/Laptop.png";
+import DesktopIcon from "../assets/Desktop.jpg";
 import AndroidLogo from "../assets/Android.png";
 import AppleLogo from "../assets/Apple.png";
 import WindowsLogo from "../assets/Windows.png";
 import LinuxLogo from "../assets/Linux.png";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "../App.css";
-import About from "./Aboutus";
 import Google from "./GoogleReview";
 
 const Home = () => {
@@ -72,10 +81,6 @@ const Home = () => {
     },
   ];
 
-
-
-
-
   const clients = [
     { name: "Indusind", logo: Indusind },
     { name: "Swagath", logo: Kotak },
@@ -91,25 +96,27 @@ const Home = () => {
   ];
   
   const partners = [
-    { name: "Swiggy", logo: "partner1.png" },
-    { name: "Noon", logo: "partner2.png" },
-    { name: "Smiles", logo: "partner3.png" },
-    { name: "Magnati", logo: "partner4.png" },
-    { name: "Tally", logo: "partner5.png" },
-    { name: "ADCB", logo: "partner6.png" },
-    { name: "WhatsApp", logo: "partner7.png" },
-    { name: "Rafeeq", logo: "partner8.png" },
+    { name: "BurgerKing", logo: BurgerKing },
+    { name: "GraceIndia", logo: GraceIndia },
+    { name: "IndianFlame", logo: IndianFlames },
+    { name: "IndianFood", logo: IndianFood },
+    { name: "Rajvedhulin", logo: RajvedhuImage },
+    { name: "ShopeeFoc", logo: ShopeeFood },
+    { name: "KFC", logo: KFC },
+    { name: "Aroma", logo: Aroma },
   ];
 
   const outletData = [
-    { icon: qsrIcon, label: "QSR" },
-    { icon: cloudIcon, label: "Cloud Kitchens" },
-    { icon: truckIcon, label: "Food Court" },
-    { icon: icecreamIcon, label: "Ice Cream & Desert" },
-    { icon: bakeryIcon, label: "Bakeries" },
-    { icon: dineinIcon, label: "Restaurant" },
-    { icon: cafesIcon, label: "Cafes" },
-    { icon: pubsIcon, label: "Hotel" },
+    { icon: QSR, label: "QSR" },
+    { icon: CloudKitchen, label: "Cloud Kitchens" },
+    { icon: FoodCourt, label: "Food Court" },
+    { icon: FoodChain, label: "Food Chain" },
+    { icon: FoodTruck, label: "Food On Wheels" },
+    { icon: IceCreamDesert, label: "Ice Cream & Desert" },
+    { icon: Backery, label: "Bakeries" },
+    { icon: Restaurant, label: "Restaurant" },
+    { icon: Cafe, label: "Cafes" },
+    { icon: Hotel, label: "Hotel" },
   ];
 
   return (
@@ -125,29 +132,10 @@ const Home = () => {
               <span className="text-gradient"> QSR, Cloud Kitchen, Food Court, Restarunt, Cafe, Hotel</span>. 
               Boost efficiency, reduce costs, and delight your customers.
             </p>
-            <div className="button-group">
-              <button className="demo-button">
-                <span>Get Started - Free Demo</span>
-                <svg className="arrow-icon" viewBox="0 0 24 24">
-                  <path d="M5 12h14M12 5l7 7-7 7"/>
-                </svg>
-              </button>
-              <button className="youtube-button">
-                <span>Watch Demo Video</span>
-                <svg className="play-icon" viewBox="0 0 24 24">
-                  <path d="M5 3l14 9-14 9V3z"/>
-                </svg>
-              </button>
-            </div>
           </div>
 
           <div className="hero-image">
             <img src={Banner} alt="Restaurant Management Dashboard" className="banner-img" />
-            <div className="floating-shapes">
-              <div className="shape shape-1"></div>
-              <div className="shape shape-2"></div>
-              <div className="shape shape-3"></div>
-            </div>
           </div>
         </div>
       </div>
@@ -162,8 +150,7 @@ const Home = () => {
             <h2>Restaurant Billing Software</h2>
             <p>
               UBSBill stands as a premier provider of cloud-based, comprehensive technology
-              solutions tailored for a diverse range of food businesses including Restaurants, Bars,
-              Cafés, QSRs, Ice-cream Shops, Bakeries, and Cake Shops.
+              solutions tailored for a diverse range of food businesses including QSR, Cloud Kitchen, Food Court, Backery, Restarunt, Cafe and Hotel.
             </p>
             <p>
               Our suite of services empowers food establishments, from individual outlets to expansive
@@ -172,8 +159,8 @@ const Home = () => {
               Wastage Management, Centralized Menu Management, Vendor Management, and more.
             </p>
             <p>
-              With a significant footprint, UBSBill has garnered the trust of over 1500+ customers across
-              15+ cities.
+              With a significant footprint, UBSBill has garnered the trust of over 2000+ customers across
+              300+ cities and 10+ countries.
             </p>
           </div>
         </div>
@@ -194,12 +181,12 @@ const Home = () => {
               UBSBill empowers retail businesses of all sizes to serve customers faster and better.
             </p>
             <p>
-              Trusted by 1000+ retailers across the country, UBSBill is the smart solution 
+              Trusted by 2000+ retailers across the country, UBSBill is the smart solution 
               to take your retail business to the next level.
             </p>
           </div>
 
-          <div className="system-image">
+          <div className="retail-image">
             <img src={RetailPOS} alt="Retail Billing Software" />
           </div>
         </div>
@@ -210,7 +197,7 @@ const Home = () => {
         {/* First Container - Food Delivery */}
         <div className="parallelogram-box integration-card">
           <div className="box-content">
-            <h4 className="box-title">Hardware</h4>
+            <h4 className="box-title">Integration</h4>
             <div className="integration-logos">
               <img src={ZomatoLogo} alt="Zomato" className="food-logo" />
               <img src={SwiggyLogo} alt="Swiggy" className="food-logo" />
@@ -226,6 +213,7 @@ const Home = () => {
             <div className="device-logos">
               <img src={MobileIcon} alt="Mobile" className="device-icon" />
               <img src={TabletIcon} alt="Tablet" className="device-icon" />
+              <img src={DesktopIcon} alt="Desktop" className="device-icon" />
               <img src={LaptopIcon} alt="Laptop" className="device-icon" />
             </div>
           </div>
@@ -234,7 +222,7 @@ const Home = () => {
         {/* Third Container - OS */}
         <div className="parallelogram-box os-card">
         <div className="box-content">
-          <h4 className="box-title">Integration</h4>
+          <h4 className="box-title">Hardware</h4>
             <div className="os-logos">
               <img src={AndroidLogo} alt="Android" className="os-icon" />
               <img src={AppleLogo} alt="Apple" className="os-icon" />
@@ -264,14 +252,14 @@ const Home = () => {
         </div>
       </div>
 
-      <div className="partners-section">
+      <div className="partners-section"> 
         <div className="partners-container">
           <h2>Our Clients</h2>
           <div className="partners-slider">
             <div className="partners-track">
               {[...partners, ...partners].map((partner, index) => (
                 <div key={index} className="partner-card">
-                  <img src={`/images/partners/${partner.logo}`} alt={partner.name} />
+                  <img src={partner.logo} alt={partner.name} />
                 </div>
               ))}
             </div>
@@ -279,11 +267,12 @@ const Home = () => {
         </div>
       </div>
 
+
       <div className="highlights-section">
         <div className="highlights-container">
           <div className="highlight-text">
             <h2>Company highlights</h2>
-            <p className="highlight-subtitle">Powering 12,000+ Restaurants</p>
+            <p className="highlight-subtitle">Powering 2,000+ Restaurants</p>
           </div>
           <div className="highlight-stats">
             <div className="stat-card">
@@ -293,7 +282,7 @@ const Home = () => {
             </div>
             <div className="stat-card">
               <div className="icon">🌍</div>
-              <div className="count">15+</div>
+              <div className="count">30+</div>
               <div className="label">Cities</div>
             </div>
             <div className="stat-card">
@@ -324,6 +313,7 @@ const Home = () => {
           </div>
         </div>
       </div>
+
 
       <div className="outlets-wrapper">
         <div className="outlets-section">

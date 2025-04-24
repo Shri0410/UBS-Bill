@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "../Components/Product.css";
 import "../Layouts/Navbar.css";
-import { motion } from "framer-motion";
+// import { motion } from "framer-motion";
 
 const courses = [
   {
@@ -21,12 +21,12 @@ const courses = [
 
 const Products = () => {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 100, scale: 0.95 }}
-      animate={{ opacity: 1, y: 0, scale: 1 }}
-      transition={{ duration: 0.8, ease: "easeOut" }}
-      className="course-container"
-    >
+    // <motion.div
+    //   initial={{ opacity: 0, y: 100, scale: 0.95 }}
+    //   animate={{ opacity: 1, y: 0, scale: 1 }}
+    //   transition={{ duration: 0.8, ease: "easeOut" }}
+    //   className="course-container"
+    // >
       <div className="grid">
         {courses.map((course, index) => (
           <div key={index} className="card-container">
@@ -38,7 +38,7 @@ const Products = () => {
           </div>
         ))}
       </div>
-    </motion.div>
+    // </motion.div>
   );
 };
 

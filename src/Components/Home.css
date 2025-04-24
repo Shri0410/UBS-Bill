@@ -41,7 +41,7 @@
     max-width: 1400px;
     margin: 0 auto;
     padding: 60px 40px;
-    margin-top: 20px;
+    margin-top: 50px;
     background: rgba(255, 255, 255, 0.95);
     border-radius: 16px;
     position: relative;
@@ -81,7 +81,7 @@
   }
   
   .text-gradient {
-    background: linear-gradient(90deg, #dcf378, #e5d682);
+    background: linear-gradient(90deg, #30e3c0, #e2d89d);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -171,9 +171,6 @@
     max-width: 600px;
     height: auto;
     border-radius: 12px;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-    transform: perspective(1000px) rotateY(-5deg);
-    transition: transform 0.5s ease;
     z-index: 2;
   }
   
@@ -253,7 +250,7 @@
   
   .system-content {
     flex: 1;
-    min-width: 300px;
+    min-width: 150px;
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -267,6 +264,7 @@
   
   .system-content p {
     font-size: 1.1rem;
+    text-align: start;
     line-height: 1.7;
     color: #555;
   }
@@ -281,9 +279,15 @@
   .system-image img {
     width: 100%;
     max-width: 600px;
-    height: auto;
+    height: 530px;
     border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  .retail-image img {
+    width: 100%;
+    max-width: 600px;
+    margin-right: 20px;
+    height: 530px;
+    border-radius: 8px;
   }
   
   /*Integration box*/
@@ -291,14 +295,14 @@
 .integration-boxes {
     display: flex;
     justify-content: center;
-    gap: 50px;
+    gap: 60px;
     margin-top: 40px;
     flex-wrap: wrap;
     margin-bottom: 40px;
   }
   
   .parallelogram-box {
-    width: 320px;
+    width: 360px;
     height: 140px;
     padding: 20px;
     background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
@@ -369,12 +373,12 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 25px;
+    gap: 30px;
     transform: skewX(10deg);
   }
   
   .device-icon {
-    height: 60px;
+    height: 55px;
     width: auto;
     object-fit: contain;
     opacity: 0.85;
@@ -628,6 +632,7 @@
   }
   
   /* Clients Section - Styled like Partners */
+/* Clients Section */
 .clients-section {
     padding: 60px 0;
     background-color: #fff;
@@ -657,7 +662,7 @@
     display: flex;
     gap: 20px;
     width: calc(250px * 16);
-    animation: scrollClients 40s linear infinite;
+    animation: scroll 30s linear infinite;
   }
   
   .client-card {
@@ -677,8 +682,8 @@
     max-height: 80px;
   }
   
-  /* Animation Keyframes for Clients */
-  @keyframes scrollClients {
+  /* Shared animation with partners */
+  @keyframes scroll {
     0% {
       transform: translateX(0);
     }
@@ -687,25 +692,24 @@
     }
   }
   
+  
   .outlets-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 25px;
-    margin-left: 30px;
-    margin-right: 30px;
-}
+    grid-template-columns: repeat(5, 1fr); /* Optional: 4 per row instead of 5 for bigger cards */
+    gap: 15px; /* Reduced gap between cards */
+    margin: 0 20px; /* Less horizontal margin */
+  }
   
   .outlet-card {
     position: relative;
-    height: 150px;
+    height: 180px; /* Increased height for larger images */
     border-radius: 12px;
-    margin-top: 30px;
-    margin-bottom: -20px;
+    margin: 10px 0; /* Reduced vertical spacing */
     overflow: hidden;
     display: flex;
-    align-items: flex-end; /* align text at the bottom */
+    align-items: flex-end;
     justify-content: center;
-    background-color: #000; /* fallback in case image fails */
+    background-color: #000;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease;
   }
@@ -713,25 +717,22 @@
   .outlet-card:hover {
     transform: translateY(-5px);
   }
-
-  .outlets-section h2 {
-    font-size: 2rem;
-  }
-  .outlet-subtitle {
-    font-size: 25px;
-  }
   
   .outlet-icon-bg {
     position: absolute;
     inset: 0;
     z-index: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px; /* optional padding to prevent overflow */
   }
   
   .outlet-icon-bg img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 1; /* fully visible image */
+    height: 380px;
+    margin-bottom: 50px;
+    object-fit: contain; /* preserves image aspect ratio */
+    opacity: 1;
   }
   
   .outlet-card p {
@@ -739,11 +740,21 @@
     z-index: 1;
     font-weight: 600;
     font-size: 1.1rem;
-    color: #fff;
+    color: #000000;
     text-align: center;
     width: 100%;
     padding-bottom: 10px;
-    background: rgba(0, 0, 0, 0.4); /* optional for better text contrast */
+    background: rgb(10, 220, 203);
+  }
+  
+  .outlets-section h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+  
+  .outlet-subtitle {
+    font-size: 20px;
+    margin-bottom: 20px;
   }
   
   

@@ -7,7 +7,7 @@
     background: rgba(255, 255, 255, 0.6);
     backdrop-filter: blur(10px);
     top: 0;
-    z-index: 2000;
+    z-index: 100;
   }
   
   .container {
@@ -38,6 +38,7 @@
 /* Navigation Links */
 .nav-links {
   align-items: flex-end;
+  margin-top: 10px;
     list-style: none;
     display: flex;
   }

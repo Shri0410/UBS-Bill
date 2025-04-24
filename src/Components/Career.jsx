@@ -12,6 +12,9 @@ const Career = () => {
     setModel(!model);
   };
 
+
+
+
   return (
     <>
     
