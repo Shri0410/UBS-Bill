@@ -12,9 +12,11 @@ import EnquiryPopup from "./Components/EnquiryPopup";
 import "./Components/EnquiryPopup.css";
 import CourseEnquiry from "./Components/Outlets/CourseEnquiry";
 import RestaurantPOS from "./Components/Outlets/RestaurantPOS";
+import Qsr from "./Components/Outlets/Qsr";
+import RetailPOS from "./Components/Outlets/RetailPOS";
+import CloudKitchen from "./Components/Outlets/CloudKitchen";
 
 function App() {
-
   const navigate = useNavigate();
 
   const handleClick = () => {
@@ -22,7 +24,6 @@ function App() {
   };
 
   return (
-
     <>
       {/* Navbar */}
       <NavPage />
@@ -32,11 +33,26 @@ function App() {
         <Route exact path="/Aboutus" element={<Aboutus />} />
         <Route exact path="/Contact" element={<Contact />} />
         <Route exact path="/Footer" element={<Footer />} />
-        <Route exact path="/enquiry" element={<EnquiryPopup/>} />
+        <Route exact path="/enquiry" element={<EnquiryPopup />} />
         <Route exact path="/courseinquiry" element={<CourseEnquiry />} />
-        <Route exact path="/restpos" element={<RestaurantPOS />} />
-      </Routes>
 
+        {/* Products */}
+        <Route exact path="/restpos" element={<RestaurantPOS />} />
+        <Route exact path="/retailpos" element={<RetailPOS />} />
+        <Route exact path="/lms" element={<Qsr />} />
+        {/* Outlet */}
+        <Route exact path="/qsr" element={<Qsr />} />
+        <Route exact path="/cloudkitchen" element={<CloudKitchen />} />
+        <Route exact path="/fc" element={<Qsr />} />
+        <Route exact path="/foodchain" element={<Qsr />} />
+        <Route exact path="/fow" element={<Qsr />} />
+        <Route exact path="/i&d" element={<Qsr />} />
+        <Route exact path="/juicery" element={<Qsr />} />
+        <Route exact path="/bakery" element={<Qsr />} />
+        <Route exact path="/rest" element={<Qsr />} />
+        <Route exact path="/cafe" element={<Qsr />} />
+        <Route exact path="/hotel" element={<Qsr />} />
+      </Routes>
 
       {/* Floating Button Apply */}
 

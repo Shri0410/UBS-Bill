@@ -9,6 +9,7 @@ import {
 } from "react-icons/fa";
 import Logo from "../assets/FLogo.png";
 import { Link } from "react-router-dom";
+import { CgMail, CgPhone } from "react-icons/cg";
 
 
 const Footer = () => {
@@ -21,8 +22,8 @@ const Footer = () => {
       <div className="footer-container">
         <div className="footer-section">
           <div className="footer-icon">
-            <div onClick={() => window.location.reload()}>
-              <img src={Logo} alt="logo" />
+            <div onClick={() => window.location.reload()} style={{color : "#fff"}}>
+              UBS<span style={{fontSize : "20px"}}>Bill</span>
             </div>
           </div>
           <p>
@@ -43,7 +44,7 @@ const Footer = () => {
 
         <div className="footer-section">
           <div className="footer-icon">
-            <span className="orange-text">✦</span>
+            {/* <span className="orange-text">✦</span> */}
           </div>
           <h2 className="blue-text">Quick Links</h2>
           <ul>
@@ -82,7 +83,7 @@ const Footer = () => {
 
         <div className="footer-section">
           <div className="footer-icon">
-            <span className="orange-text">✦</span>
+            {/* <span className="orange-text">✦</span> */}
           </div>
           <h2 className="blue-text">Outlet Types</h2>
           <ul>
@@ -143,15 +144,17 @@ const Footer = () => {
 
         <div className="footer-section">
           <div className="footer-icon">
-            <span className="orange-text">✦</span>
+            {/* <span className="orange-text">✦</span> */}
           </div>
           <h2 className="blue-text">Connect With Us</h2>
           {/* <br /> */}
 
           <p>
-            <a href="tel:+918888214460" className="orange-text">
-              Office No: +91 911 211 3322 <br />
-              Email : info@ubsbill.com
+            <a href="tel:+919112113322" className="orange-text">
+              <CgPhone style={{fontSize : "25px"}}/>  +91 911 211 3322 <br /> </a>
+              <a className="orange-text">
+              <CgMail style={{fontSize : "25px"}}/>  info@ubsbill.com
+
             </a>
           </p>
           <br />
