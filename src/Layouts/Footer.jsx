@@ -11,7 +11,6 @@ import Logo from "../assets/FLogo.png";
 import { Link } from "react-router-dom";
 import { CgMail, CgPhone } from "react-icons/cg";
 
-
 const Footer = () => {
   // const mail = () => {
   //   window.location.href = "mailto:careerhubtechnology@gmail.com";
@@ -22,8 +21,11 @@ const Footer = () => {
       <div className="footer-container">
         <div className="footer-section">
           <div className="footer-icon">
-            <div onClick={() => window.location.reload()} style={{color : "#fff"}}>
-              UBS<span style={{fontSize : "20px"}}>Bill</span>
+            <div
+              onClick={() => window.location.reload()}
+              style={{ color: "#fff" }}
+            >
+              UBS<span style={{ fontSize: "20px" }}>Bill</span>
             </div>
           </div>
           <p>
@@ -31,7 +33,7 @@ const Footer = () => {
           </p>
 
           <div className="footer-icon">
-            <FaHome className="orange-text" />
+            <FaHome className="blue-text" />
           </div>
           <h2 className="blue-text">Address</h2>
           <p>
@@ -40,9 +42,7 @@ const Footer = () => {
           </p>
         </div>
 
-        
-
-        <div className="footer-section">
+        <div className="footer-section padl">
           <div className="footer-icon">
             {/* <span className="orange-text">✦</span> */}
           </div>
@@ -59,13 +59,18 @@ const Footer = () => {
               </Link>
             </li>
             <li>
-              <Link to="#" className="footer-link">
-                International
+              <Link to="/b2bpartner" className="footer-link">
+                B2BPartner
               </Link>
             </li>
             <li>
-              <Link to="#" className="footer-link">
-                Study Point
+              <Link to="/Individual" className="footer-link">
+                Individual Sales
+              </Link>
+            </li>
+            <li>
+              <Link to="/pricing" className="footer-link">
+                Pricing
               </Link>
             </li>
             <li>
@@ -98,8 +103,8 @@ const Footer = () => {
               </Link>
             </li>
             <li>
-              <Link to="/foodcourt" className="footer-link">
-              Food Court
+              <Link to="/fc" className="footer-link">
+                Food Court
               </Link>
             </li>
             <li>
@@ -109,27 +114,30 @@ const Footer = () => {
             </li>
             <li>
               <Link to="/fow" className="footer-link">
-              Food on Wheels
+                Food on Wheels
               </Link>
             </li>
             <li>
-              <Link to="/iandd" className="footer-link">
+              <Link to="/i&d" className="footer-link">
                 Icecreams & Deserts
               </Link>
             </li>
             <li>
               <Link to="/juicery" className="footer-link">
-              Juicery
+                Juicery
               </Link>
-            </li><li>
+            </li>
+            <li>
               <Link to="/bakery" className="footer-link">
                 Bakery
               </Link>
-            </li><li>
+            </li>
+            <li>
               <Link to="/rest" className="footer-link">
                 Restaurant
               </Link>
-            </li><li>
+            </li>
+            <li>
               <Link to="/cafe" className="footer-link">
                 Cafe
               </Link>
@@ -147,26 +155,30 @@ const Footer = () => {
             {/* <span className="orange-text">✦</span> */}
           </div>
           <h2 className="blue-text">Connect With Us</h2>
-          {/* <br /> */}
-
+          <br />
           <p>
-            <a href="tel:+919112113322" className="orange-text">
-              <CgPhone style={{fontSize : "25px"}}/>  +91 911 211 3322 <br /> </a>
-              <a className="orange-text">
-              <CgMail style={{fontSize : "25px"}}/>  info@ubsbill.com
-
+            <a href="tel:+919112113322" className="blue-text">
+              <CgPhone style={{ fontSize: "25px" }} /> +91 911 211 3322 <br />{" "}
+            </a>
+            <a className="blue-text">
+              <CgMail style={{ fontSize: "25px" }} /> info@ubsbill.com
             </a>
           </p>
-          <br />
-          
-
+          <br /> <br /> <br /> <br />
           <div className="social-icons">
+            <a
+              href="https://www.linkedin.com/company/ubs-bill/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <FaLinkedin className="blue-text" />
+            </a>
             <a
               href="https://www.instagram.com/ubs_bill/"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <FaInstagram className="orange-text" />
+              <FaInstagram className="blue-text" />
             </a>
             <a
               href="https://www.facebook.com/ubsbill/about/"
@@ -175,16 +187,6 @@ const Footer = () => {
             >
               <FaFacebook className="blue-text" />
             </a>
-            <a
-              href="https://www.linkedin.com/company/ubs-bill/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <FaLinkedin className="orange-text" />
-            </a>
-            {/* <a onClick={mail} target="_blank" rel="noopener noreferrer">
-              <CgMail className="orange-text" />
-            </a> */}
             <a
               href="https://www.youtube.com/watch?v=ewyIL8WgsC8"
               target="_blank"

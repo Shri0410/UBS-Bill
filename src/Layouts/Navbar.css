@@ -1,20 +1,24 @@
 @import url('https://fonts.googleapis.com/css2?family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap');
 /* Navbar Container */
 .navbar {
-    color: #212121;
-    /* padding: 0px 0; */
-    position: fixed;
-    background: rgba(255, 255, 255, 0.6);
-    backdrop-filter: blur(10px);
-    top: 0;
-    z-index: 100;
-  }
-  
+  color: #212121;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.6); /* translucent background */
+  backdrop-filter: blur(10px);
+  box-shadow: 0 5px 10px rgba(126, 229, 247, 0.7); /* blur effect */
+  border-bottom: 1px solid #9fdce7; /* fixed bottom border */
+  transition: all 0.3s ease-out;
+  z-index: 100;
+}
+
   .container {
     display: flex;
     justify-content: space-evenly;
     align-items: center;
     max-width: 1400px;
+    
   }
   
   /* Logo */
@@ -238,7 +242,7 @@
 
 @media screen and (max-width: 480px) {
   .img-fluid-logo {
-      width: 15%;
+      width: 130%;
   }
 
   .logo-txt{

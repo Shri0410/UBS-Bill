@@ -1,11 +1,9 @@
 import React from "react";
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import Course from "../Components/Product";
 import "../App.css";
 import "./Navbar.css";
 import Logo from "../assets/logo.png";
-import Inter from "../Components/Outlettype";
 import Products from "../Components/Product";
 import Outlettype from "../Components/Outlettype";
 import Resource from "../Components/Resourse";
@@ -19,7 +17,7 @@ const NavPage = () => {
 
   return (
     <>
-      <nav className="navbar" style={{ maxWidth: "100vw" }}>
+      <nav className="navbar navbar-toggler" style={{ maxWidth: "100vw" }}>
         <div className="container" style={{ margin: "0", flexWrap: "nowrap" }}>
           {/* Menu Items */}
 

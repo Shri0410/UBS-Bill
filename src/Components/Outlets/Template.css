@@ -157,7 +157,7 @@
 
 .image-pair img {
   width: 100%;
-  max-width: 250px;
+  max-width: max-content;
   height: auto;
   border-radius: 12px;
   object-fit: cover;
