@@ -1,82 +1,49 @@
 import React from "react";
 import "./Footer.css";
 import {
-  FaBookOpen,
   FaFacebook,
   FaHome,
   FaInstagram,
-  FaWhatsapp,
   FaLinkedin,
   FaYoutube,
 } from "react-icons/fa";
+import Logo from "../assets/FLogo.png";
 import { Link } from "react-router-dom";
-import { CgMail } from "react-icons/cg";
-import {
-  FaLocationDot,
-} from "react-icons/fa6";
+
 
 const Footer = () => {
-  const mail = () => {
-    window.location.href = "mailto:careerhubtechnology@gmail.com";
-  };
+  // const mail = () => {
+  //   window.location.href = "mailto:careerhubtechnology@gmail.com";
+  // };
 
   return (
     <footer className="footer">
       <div className="footer-container">
         <div className="footer-section">
           <div className="footer-icon">
-            <FaBookOpen className="orange-text" />
+            <div onClick={() => window.location.reload()}>
+              <img src={Logo} alt="logo" />
+            </div>
           </div>
-          <h2 className="blue-text">Career Hub Technology</h2>
           <p>
-            We’re emerging leaders in developing technical talent, with a focus
-            on teaching.
+            Complete Restaurant Management — Billing, CRM, Inventory & More.
           </p>
 
-          {/* <div className="footer-icon">
-            <FaLocationDot className="orange-text" />
-          </div>
-          <p>
-            Sr No 133/1, Near Gurudwara, Akurdi station Pune, Maharashtra 411035{" "}
-            <br />
-            Contact no +918888214460
-          </p> */}
-          <div className="footer-icon">
-            <FaLocationDot className="orange-text" />
-          </div>
-          <p>
-            Thermax Chowk, near HDFC BANK, PCMC, Pune, Maharashtra 411019
-            <br />
-            Contact No:-9764366343
-            <br />
-            Email:info@careerhubtechnology.com
-          </p>
-        </div>
-
-        <div className="footer-section">
           <div className="footer-icon">
             <FaHome className="orange-text" />
           </div>
           <h2 className="blue-text">Address</h2>
           <p>
-            Sr No 133/1, Near Gurudwara, Akurdi station Pune, Maharashtra 411035
-            <br/>
-            Contact no +918888214460
-            <br />
-            Email:info@careerhubtechnology.com
-          </p>
-          <div className="footer-icon">
-            <FaLocationDot className="orange-text" />
-          </div>
-          <p>
-            Near DY Patil College Sant Tukaram Nagar, Pimpri Colony, PCMC,
-            Maharashtra 411018
-            <br />
-            Contact No +918805054460
-            <br />
-            Email:info@careerhubtechnology.com
+            Shree Ganesh Building,First floor No-101, Gurudwara Chowk, Akurdi,
+            Pune Maharashtra-411033.
+            {/* <br />
+            Contact no +91911 211 6622 */}
+            {/* <br />
+            Email:info@ubsbill.com */}
           </p>
         </div>
+
+        
 
         <div className="footer-section">
           <div className="footer-icon">
@@ -115,17 +82,67 @@ const Footer = () => {
               </Link>
             </li>
           </ul>
+        </div>
+
+        <div className="footer-section">
           <div className="footer-icon">
-            <FaLocationDot className="orange-text" />
+            <span className="orange-text">✦</span>
           </div>
-          <p>
-          UAE Sharaf DG metro station - OFFICE NO 103 Exit 03 - BUR DUBAI - Al
-          Souq Al Kabeer - Dubai - UAE
-            <br />
-            Contact:-+971559364637
-            <br />
-            Email:hr@careerhubtechnology.com
-          </p>
+          <h2 className="blue-text">Outlet Types</h2>
+          <ul>
+            <li>
+              <Link to="/qsr" className="footer-link">
+                QSR
+              </Link>
+            </li>
+            <li>
+              <Link to="/cloudkitchen" className="footer-link">
+                Cloud Kitchen
+              </Link>
+            </li>
+            <li>
+              <Link to="/foodcourt" className="footer-link">
+              Food Court
+              </Link>
+            </li>
+            <li>
+              <Link to="/foodchain" className="footer-link">
+                Food Chain
+              </Link>
+            </li>
+            <li>
+              <Link to="/fow" className="footer-link">
+              Food on Wheels
+              </Link>
+            </li>
+            <li>
+              <Link to="/iandd" className="footer-link">
+                Icecreams & Deserts
+              </Link>
+            </li>
+            <li>
+              <Link to="/juicery" className="footer-link">
+              Juicery
+              </Link>
+            </li><li>
+              <Link to="/bakery" className="footer-link">
+                Bakery
+              </Link>
+            </li><li>
+              <Link to="/rest" className="footer-link">
+                Restaurant
+              </Link>
+            </li><li>
+              <Link to="/cafe" className="footer-link">
+                Cafe
+              </Link>
+            </li>
+            <li>
+              <Link to="/hotel" className="footer-link">
+                Hotel
+              </Link>
+            </li>
+          </ul>
         </div>
 
         <div className="footer-section">
@@ -133,13 +150,11 @@ const Footer = () => {
             <span className="orange-text">✦</span>
           </div>
           <h2 className="blue-text">Connect With Us</h2>
-
           <br />
 
           <p>
             <a href="tel:+918888214460" className="orange-text">
-              Office No: +91 8888214460 <br />
-              DUBAI NO: +97 1589155481
+              Office No: +91 911 <br />
             </a>
           </p>
           <br />
@@ -148,38 +163,31 @@ const Footer = () => {
 
           <div className="social-icons">
             <a
-              href="https://www.instagram.com/careerhubtech_official?igsh=dHkzcXltcGsxMm0y"
+              href="https://www.instagram.com/ubs_bill/"
               target="_blank"
               rel="noopener noreferrer"
             >
               <FaInstagram className="orange-text" />
             </a>
             <a
-              href="https://www.facebook.com/careerhubtech"
+              href="https://www.facebook.com/ubsbill/about/"
               target="_blank"
               rel="noopener noreferrer"
             >
               <FaFacebook className="blue-text" />
             </a>
             <a
-              href="https://wa.me/918888214460"
+              href="https://www.linkedin.com/company/ubs-bill/"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <FaWhatsapp className="orange-text" />
+              <FaLinkedin className="orange-text" />
             </a>
-            <a
-              href="https://www.linkedin.com/company/career-hub-technology"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <FaLinkedin className="blue-text" />
-            </a>
-            <a onClick={mail} target="_blank" rel="noopener noreferrer">
+            {/* <a onClick={mail} target="_blank" rel="noopener noreferrer">
               <CgMail className="orange-text" />
-            </a>
+            </a> */}
             <a
-              href="https://www.youtube.com/channel/UCUYSf3qQJE-KLNVw_4g7uDQ"
+              href="https://www.youtube.com/watch?v=ewyIL8WgsC8"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -189,18 +197,18 @@ const Footer = () => {
         </div>
       </div>
       <div className="footer-bottom">
-  <p  style={{ letterSpacing: "2px" }}>
-    Design and Developed By{" "}
-    <a
-      href="https://www.syntiaro.com"
-      target="_blank"
-      rel="noopener noreferrer"
-      style={{ color: "white", textDecoration: "none" }}
-    >
-      SYNTIARO
-    </a>
-  </p>
-</div>
+        <p style={{ letterSpacing: "2px" }}>
+          Design and Developed By{" "}
+          <a
+            href="https://www.syntiaro.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: "white", textDecoration: "none" }}
+          >
+            SYNTIARO
+          </a>
+        </p>
+      </div>
     </footer>
   );
 };

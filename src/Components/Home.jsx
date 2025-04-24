@@ -39,6 +39,10 @@ import AndroidLogo from "../assets/Android.png";
 import AppleLogo from "../assets/Apple.png";
 import WindowsLogo from "../assets/Windows.png";
 import LinuxLogo from "../assets/Linux.png";
+import "bootstrap/dist/css/bootstrap.min.css";
+import "../App.css";
+import About from "./Aboutus";
+import Google from "./GoogleReview";
 
 const Home = () => {
   const userTypes = [
@@ -67,6 +71,10 @@ const Home = () => {
       fontWeight: 700,
     },
   ];
+
+
+
+
 
   const clients = [
     { name: "Indusind", logo: Indusind },
@@ -370,6 +378,9 @@ const Home = () => {
           </div>
         </div>
       </div>
+    </div>
+    <div>
+      <Google />
     </div>
     </div>
   );

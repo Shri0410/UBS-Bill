@@ -1,6 +1,5 @@
 import React from "react";
 import "./Aboutus.css";
-import founder from "../assets/founder2.jpg";
 import {
   FaFacebook,
   FaInstagram,
@@ -8,7 +7,6 @@ import {
   FaLinkedin,
   FaYoutube,
 } from "react-icons/fa";
-import { CgMail } from "react-icons/cg";
 
 const Aboutus = () => {
   return (
@@ -235,9 +233,9 @@ const Aboutus = () => {
       {/* Founder Section */}
       <section className="founder-section">
         <div className="founder-container">
-          <div className="founder-image">
+          {/* <div className="founder-image">
             <img src={founder} alt="Founder Kailash Gadhe" />
-          </div>
+          </div> */}
           <div className="founder-content" style={{ textAlign: "left" }}>
             <h2 className="orange-text">Founder</h2>
             <div className="founder-details">
