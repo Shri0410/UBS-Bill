@@ -20,14 +20,16 @@ import Payu from "../assets/PayU-logo.jpg";
 import demoImage from '../assets/demo-image.jpg';
 import RetailPOS from "../assets/RetailPOS.jpeg";
 
-import qsrIcon from "../assets/outlets/qsr.png";
-import dineinIcon from "../assets/outlets/dinein.jpg";
-import cafesIcon from "../assets/outlets/cafes.jpg";
-import cloudIcon from "../assets/outlets/cloud.jpg";
-import truckIcon from "../assets/outlets/foodtruck.webp";
-import bakeryIcon from "../assets/outlets/bakery.jpg";
-import icecreamIcon from "../assets/outlets/icecream.jpg";
-import pubsIcon from "../assets/outlets/pub.jpg";
+import QSR from "../assets/outlets/QSR.png";
+import CloudKitchen from "../assets/outlets/CloudKitchen.png";
+import Cafe from "../assets/outlets/Cafe.png";
+import FoodCourt from "../assets/outlets/FoodCourt.png";
+import FoodChain from "../assets/outlets/FoodChain.png";
+import FoodTruck from "../assets/outlets/FoodTruck.png";
+import IceCreamDesert from "../assets/outlets/IceCreamDesert.png";
+import Backery from "../assets/outlets/Backery1.png";
+import Restaurant from "../assets/outlets/Restaurant.png";
+import Hotel from "../assets/outlets/Hotel.png";
 import ZomatoLogo from "../assets/Zomato.png";
 import SwiggyLogo from "../assets/Swiggy.png";
 import UberEatsLogo from "../assets/Uber.png";
@@ -105,16 +107,16 @@ const Home = () => {
   ];
 
   const outletData = [
-    { icon: qsrIcon, label: "QSR" },
-    { icon: cloudIcon, label: "Cloud Kitchens" },
-    { icon: truckIcon, label: "Food Court" },
-    { icon: pubsIcon, label: "Food Chain" },
-    { icon: truckIcon, label: "Food On Wheels" },
-    { icon: icecreamIcon, label: "Ice Cream & Desert" },
-    { icon: bakeryIcon, label: "Bakeries" },
-    { icon: dineinIcon, label: "Restaurant" },
-    { icon: cafesIcon, label: "Cafes" },
-    { icon: pubsIcon, label: "Hotel" },
+    { icon: QSR, label: "QSR" },
+    { icon: CloudKitchen, label: "Cloud Kitchens" },
+    { icon: FoodCourt, label: "Food Court" },
+    { icon: FoodChain, label: "Food Chain" },
+    { icon: FoodTruck, label: "Food On Wheels" },
+    { icon: IceCreamDesert, label: "Ice Cream & Desert" },
+    { icon: Backery, label: "Bakeries" },
+    { icon: Restaurant, label: "Restaurant" },
+    { icon: Cafe, label: "Cafes" },
+    { icon: Hotel, label: "Hotel" },
   ];
 
   return (
@@ -270,7 +272,7 @@ const Home = () => {
         <div className="highlights-container">
           <div className="highlight-text">
             <h2>Company highlights</h2>
-            <p className="highlight-subtitle">Powering 12,000+ Restaurants</p>
+            <p className="highlight-subtitle">Powering 2,000+ Restaurants</p>
           </div>
           <div className="highlight-stats">
             <div className="stat-card">
@@ -280,7 +282,7 @@ const Home = () => {
             </div>
             <div className="stat-card">
               <div className="icon">🌍</div>
-              <div className="count">15+</div>
+              <div className="count">30+</div>
               <div className="label">Cities</div>
             </div>
             <div className="stat-card">
