@@ -6,7 +6,7 @@
     position: fixed;
     background-color: #ececec;
     top: 0;
-    z-index: 2000;
+    z-index: 100;
   }
   
   .container {
@@ -19,7 +19,7 @@
   
   /* Logo */
   .img-fluid-logo {
-    max-width: 80%;
+    max-width: 40%;
     height: 10%;
     cursor: pointer;
   }
@@ -38,6 +38,7 @@
 /* Navigation Links */
 .nav-links {
   align-items: flex-end;
+  margin-top: 10px;
     list-style: none;
     display: flex;
   }

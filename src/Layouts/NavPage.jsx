@@ -9,6 +9,8 @@ import Inter from "../Components/Outlettype";
 import Products from "../Components/Product";
 import Outlettype from "../Components/Outlettype";
 import Resource from "../Components/Resourse";
+import UBBBill from "../Components/UBUBill";
+import Associate from "../Components/Associate";
 
 const NavPage = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -60,10 +62,10 @@ const NavPage = () => {
               <Link to="/Aboutus">Pricing</Link>
             </li>
             <li>
-              <Link to="/abhyasika">Associate</Link>
+              <Link to="/Associate">Associate</Link>
             </li>
             <li>
-              <Link to="/contact">UBS Cart</Link>
+              <Link to="/UBSBill">UBS Cart</Link>
             </li>
             <li className="nav-item">
               <span className="courses">Resources</span>

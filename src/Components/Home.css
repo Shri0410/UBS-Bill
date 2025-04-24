@@ -41,7 +41,7 @@
     max-width: 1400px;
     margin: 0 auto;
     padding: 60px 40px;
-    margin-top: 20px;
+    margin-top: 50px;
     background: rgba(255, 255, 255, 0.95);
     border-radius: 16px;
     position: relative;
@@ -81,7 +81,7 @@
   }
   
   .text-gradient {
-    background: linear-gradient(90deg, #dcf378, #e5d682);
+    background: linear-gradient(90deg, #30e3c0, #e2d89d);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -171,9 +171,6 @@
     max-width: 600px;
     height: auto;
     border-radius: 12px;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-    transform: perspective(1000px) rotateY(-5deg);
-    transition: transform 0.5s ease;
     z-index: 2;
   }
   
@@ -253,7 +250,7 @@
   
   .system-content {
     flex: 1;
-    min-width: 300px;
+    min-width: 150px;
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -267,6 +264,7 @@
   
   .system-content p {
     font-size: 1.1rem;
+    text-align: start;
     line-height: 1.7;
     color: #555;
   }
@@ -281,9 +279,15 @@
   .system-image img {
     width: 100%;
     max-width: 600px;
-    height: auto;
+    height: 530px;
     border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  .retail-image img {
+    width: 100%;
+    max-width: 600px;
+    margin-right: 20px;
+    height: 530px;
+    border-radius: 8px;
   }
   
   /*Integration box*/
@@ -291,14 +295,14 @@
 .integration-boxes {
     display: flex;
     justify-content: center;
-    gap: 50px;
+    gap: 60px;
     margin-top: 40px;
     flex-wrap: wrap;
     margin-bottom: 40px;
   }
   
   .parallelogram-box {
-    width: 320px;
+    width: 360px;
     height: 140px;
     padding: 20px;
     background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
@@ -369,12 +373,12 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 25px;
+    gap: 30px;
     transform: skewX(10deg);
   }
   
   .device-icon {
-    height: 60px;
+    height: 55px;
     width: auto;
     object-fit: contain;
     opacity: 0.85;
@@ -628,6 +632,7 @@
   }
   
   /* Clients Section - Styled like Partners */
+/* Clients Section */
 .clients-section {
     padding: 60px 0;
     background-color: #fff;
@@ -657,7 +662,7 @@
     display: flex;
     gap: 20px;
     width: calc(250px * 16);
-    animation: scrollClients 40s linear infinite;
+    animation: scroll 30s linear infinite;
   }
   
   .client-card {
@@ -677,8 +682,8 @@
     max-height: 80px;
   }
   
-  /* Animation Keyframes for Clients */
-  @keyframes scrollClients {
+  /* Shared animation with partners */
+  @keyframes scroll {
     0% {
       transform: translateX(0);
     }
@@ -686,6 +691,7 @@
       transform: translateX(calc(-250px * 8));
     }
   }
+  
   
   .outlets-grid {
     display: grid;
