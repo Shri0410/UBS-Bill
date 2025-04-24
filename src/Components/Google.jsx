@@ -4,8 +4,8 @@ import GoogleReview from './GoogleReview';
 function App() {
     const reviews = [
         { reviewerName: 'Alice', reviewText: 'Great product! Highly recommend.', rating: 5 },
-        { reviewerName: 'Bob', reviewText: 'It was okay, could be better.', rating: 3 },
-        { reviewerName: 'Charlie', reviewText: 'Did not meet my expectations.', rating: 2 },
+        { reviewerName: 'Bob', reviewText: 'It was okay, could be better.', rating: 4 },
+        { reviewerName: 'Charlie', reviewText: 'Did not meet my expectations.', rating: 5 },
       ];
     
       return (
