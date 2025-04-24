@@ -1,6 +1,6 @@
 /* Footer Styles */
 .footer {
-    background: linear-gradient(135deg, #2c3e50 0%, #1a2530 100%);
+    background: #1c1e21;
     color: #ecf0f1;
     padding: 40px 0 0;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -29,6 +29,10 @@
     margin-bottom: 15px;
 }
 
+.footer-icon img {
+    height: 3rem;
+}
+
 .footer-section h2 {
     font-size: 1.3rem;
     margin-bottom: 20px;
@@ -43,7 +47,7 @@
     left: 0;
     width: 50px;
     height: 3px;
-    background: linear-gradient(to right, #e67e22, #3498db);
+    background: linear-gradient(to right, #0bb2b8, #334347);
 }
 
 .footer-section p {
@@ -70,7 +74,7 @@
 }
 
 .footer-link:hover {
-    color: #e67e22;
+    color: #07f7ff;
     padding-left: 5px;
 }
 
@@ -120,15 +124,15 @@
 }
 
 .orange-text {
-    color: #e67e22;
+    color: #0ed7e6;
 }
 
 .blue-text {
-    color: #3498db;
+    color: #ffffff;
 }
 
 .footer-bottom {
-    background: rgba(0,0,0,0.2);
+    background: #1c1e21;
     padding: 20px 0;
     margin-top: 40px;
     text-align: center;

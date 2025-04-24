@@ -19,24 +19,17 @@
   
   /* Logo */
   .img-fluid-logo {
-    max-width: 10%;
+    max-width: 80%;
     height: 10%;
     cursor: pointer;
   }
 
-  .logo-txt{
-    font-family: "Winky Sans", sans-serif;
-    font-size: 2rem;
-    align-content: center;
-    margin: 0.5rem;
-    font-weight: bold;
-  }
 /* Logo */
 .logo {
   padding: 0px;
   font-size: 24px;
   margin-right: 20px;
-  margin-left: -25px;
+  margin-left: -45px;
   font-weight: bold;
   color: #212121;
   display: flex;

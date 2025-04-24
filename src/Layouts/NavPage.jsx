@@ -1,11 +1,14 @@
 import React from "react";
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import Course from "../Components/Course";
+import Course from "../Components/Product";
 import "../App.css";
 import "./Navbar.css";
 import Logo from "../assets/logo.png";
-import Inter from "../Components/Inter";
+import Inter from "../Components/Outlettype";
+import Products from "../Components/Product";
+import Outlettype from "../Components/Outlettype";
+import Resource from "../Components/Resourse";
 
 const NavPage = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -19,14 +22,15 @@ const NavPage = () => {
         <div className="container" style={{ margin: "0", flexWrap: "nowrap" }}>
           {/* Menu Items */}
 
-          <div className="logo-text-wrapper" onClick={() => window.location.reload()}>
+          <div
+            className="logo-text-wrapper"
+            onClick={() => window.location.reload()}
+          >
             <img
               src={Logo}
               alt="logo"
               className="img-fluid-logo logo"
-              // onClick={() => window.location.reload()}
-            />{" "}
-            <span className="logo-txt" >CAREER HUB TECHNOLOGY </span>
+            />
           </div>
 
           <ul className={`nav-links ${isOpen ? "open" : ""}`}>
@@ -34,31 +38,41 @@ const NavPage = () => {
               <Link to="/">Home</Link>
             </li>
             <li className="nav-item">
-              <span className="courses">Courses</span>
+              <span className="courses">Products</span>
 
               {/* {showCourses && ( */}
               <div className="course-dropdown active">
-                <Course />
+                <Products />
+              </div>
+              {/* )} */}
+            </li>
+
+            <li className="nav-item">
+              <span className="courses">Outlet Type</span>
+
+              {/* {showCourses && ( */}
+              <div className="course-dropdown active">
+                <Outlettype />
               </div>
               {/* )} */}
             </li>
             <li>
-              <Link to="/Aboutus">About Us</Link>
+              <Link to="/Aboutus">Pricing</Link>
+            </li>
+            <li>
+              <Link to="/abhyasika">Associate</Link>
+            </li>
+            <li>
+              <Link to="/contact">UBS Cart</Link>
             </li>
             <li className="nav-item">
-              <span className="courses">International</span>
+              <span className="courses">Resources</span>
 
               {/* {showCourses && ( */}
               <div className="course-dropdown active">
-                <Inter />
+                <Resource />
               </div>
               {/* )} */}
-            </li>
-            <li>
-              <Link to="/abhyasika">Study Point</Link>
-            </li>
-            <li>
-              <Link to="/contact">Contact</Link>
             </li>
           </ul>
 

@@ -1,20 +1,26 @@
-import React, { useEffect } from "react";
+import React from 'react';
+import GoogleReview from './GoogleReview';
 
-export default function GoogleReviews() {
-  useEffect(() => {
-    const script = document.createElement("script");
-    script.src = "https://static.elfsight.com/platform/platform.js"; // correct script src
-    script.async = true;
-    script.defer = true;
-    document.body.appendChild(script);
-  }, []);
-
-  return (
-    <div className="google-review-widget">
-      <div
-        className="elfsight-app-bf697a14-5c55-416c-a303-50087f0345fc"
-        data-elfsight-app-lazy
-      ></div>
-    </div>
-  );
+function App() {
+    const reviews = [
+        { reviewerName: 'Alice', reviewText: 'Great product! Highly recommend.', rating: 5 },
+        { reviewerName: 'Bob', reviewText: 'It was okay, could be better.', rating: 3 },
+        { reviewerName: 'Charlie', reviewText: 'Did not meet my expectations.', rating: 2 },
+      ];
+    
+      return (
+        <div className="app">
+          <h1>Roogle Reviews</h1>
+          {reviews.map((review, index) => (
+            <GoogleReview
+              key={index}
+              reviewerName={review.reviewerName}
+              reviewText={review.reviewText}
+              rating={review.rating}
+            />
+          ))}
+        </div>
+      );
 }
+
+export default App;
