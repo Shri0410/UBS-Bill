@@ -6,6 +6,7 @@
 }
 
 .course-container {
+  top: 1.5rem;
   position: relative;
   max-width: 1000px;
   margin: 0 auto;
@@ -42,8 +43,7 @@
 }
 
 .card:hover {
-  background: #ebebeb;
-  color: #000;
+  color: #2ab7e2;
 }
 
 .card:after {

@@ -9,6 +9,7 @@ import Inter from "../Components/Outlettype";
 import Products from "../Components/Product";
 import Outlettype from "../Components/Outlettype";
 import Resource from "../Components/Resourse";
+import AssociateDrop from "../Components/AssociateDrop";
 
 const NavPage = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -59,8 +60,14 @@ const NavPage = () => {
             <li>
               <Link to="/Aboutus">Pricing</Link>
             </li>
-            <li>
-              <Link to="/abhyasika">Associate</Link>
+            <li className="nav-item">
+              <span className="courses">Associate</span>
+
+              {/* {showCourses && ( */}
+              <div className="course-dropdown active">
+                <AssociateDrop />
+              </div>
+              {/* )} */}
             </li>
             <li>
               <Link to="/contact">UBS Cart</Link>

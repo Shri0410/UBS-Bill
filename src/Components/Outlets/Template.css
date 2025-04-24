@@ -1,5 +1,5 @@
 /* Hero Section */
-.hero-section {
+/* .hero-section {
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -51,21 +51,21 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 200px;       /* ✅ NEW: ensure height */
+    min-height: 200px;      
   }
   
   .hero-image img {
-    width: 100%;              /* Make sure it takes space */
+    width: 100%;             
     max-width: 400px;
     height: auto;
     object-fit: contain;
-    display: block;           /* ✅ Ensure it doesn’t collapse */
-  }
+    display: block;          
+    }
   
-  /* Responsive Design */
+
   @media screen and (max-width: 1024px) {
     .hero-section {
-      flex-direction: row; /* Image below text */
+      flex-direction: row; 
       text-align: center;
       gap: 0px;
       margin-top: 20px;
@@ -122,4 +122,61 @@
       width: 100%;
       max-width: 250px;
     }
+  } */
+
+.content-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.content-text {
+  flex: 1;
+  max-width: 50%;
+}
+
+.content-text p {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.image-pair {
+  flex: 1;
+  max-width: 50%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.image-pair img {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+  background: #eee;
+}
+
+@media screen and (max-width: 768px) {
+  .content-section {
+    flex-direction: column;
+    text-align: center;
   }
+
+  .content-text,
+  .image-pair {
+    max-width: 100%;
+  }
+
+  .content-text p {
+    text-align: center;
+  }
+}

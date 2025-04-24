@@ -37,17 +37,6 @@ function App() {
         <Route exact path="/restpos" element={<RestaurantPOS />} />
       </Routes>
 
-      {/* Floating Button Apply */}
-
-      <a
-        onClick={handleClick}
-        className="pencil-button"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Apply for Franchise
-      </a>
-
 
       {/* Floating Button Apply */}
 
