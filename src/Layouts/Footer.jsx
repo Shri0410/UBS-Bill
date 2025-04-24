@@ -36,10 +36,6 @@ const Footer = () => {
           <p>
             Shree Ganesh Building,First floor No-101, Gurudwara Chowk, Akurdi,
             Pune Maharashtra-411033.
-            {/* <br />
-            Contact no +91911 211 6622 */}
-            {/* <br />
-            Email:info@ubsbill.com */}
           </p>
         </div>
 
@@ -150,16 +146,16 @@ const Footer = () => {
             <span className="orange-text">✦</span>
           </div>
           <h2 className="blue-text">Connect With Us</h2>
-          <br />
+          {/* <br /> */}
 
           <p>
             <a href="tel:+918888214460" className="orange-text">
-              Office No: +91 911 <br />
+              Office No: +91 911 211 3322 <br />
+              Email : info@ubsbill.com
             </a>
           </p>
           <br />
-          <br />
-          <br />
+          
 
           <div className="social-icons">
             <a

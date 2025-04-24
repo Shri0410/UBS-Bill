@@ -33,9 +33,6 @@ function App() {
         <Route exact path="/Associate" element={<Associate />} />
       </Routes>
 
-      {/* Floating Button Apply */}
-
-
 
       {/* Floating Button Apply */}
 

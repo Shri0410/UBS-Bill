@@ -4,7 +4,8 @@
     color: #212121;
     /* padding: 0px 0; */
     position: fixed;
-    background-color: #ececec;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
     top: 0;
     z-index: 100;
   }
@@ -14,12 +15,11 @@
     justify-content: space-evenly;
     align-items: center;
     max-width: 1400px;
-    /* margin: 0 auto; */
   }
   
   /* Logo */
   .img-fluid-logo {
-    max-width: 40%;
+    max-width: 62%;
     height: 10%;
     cursor: pointer;
   }
@@ -57,7 +57,7 @@
   }
   
   .nav-links a:hover {
-    color: #f1970f;
+    color: #2cafa9;
   }
   .courses{
     padding: 1rem;
@@ -66,7 +66,7 @@
 
   .courses:hover {
     position:relative;
-    color: #f1970f;
+    color: #2cafa9;
     
   }
   .active{
@@ -80,7 +80,7 @@
   justify-self: flex-start;
       display: block;
       z-index: 2000;
-    color: #f1970f;
+    color: #2cafa9;
 
 }
 
@@ -103,7 +103,7 @@
 }
 
 .nav-links a:hover {
-    color: #f1970f; /* Hover effect */
+    color: #2cafa9; /* Hover effect */
 }
 
 /* Hamburger Menu (Hidden by default on large screens) */
