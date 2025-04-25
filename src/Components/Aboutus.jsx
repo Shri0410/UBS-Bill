@@ -27,7 +27,7 @@ const Aboutus = () => {
       <Values />
 
       {/* Overlay Image */}
-      <section className="gift">
+      {/* <section className="gift">
         <div className="container">
           <div className="row">
             <h2 className="text-center fw-semibold">
@@ -36,7 +36,7 @@ const Aboutus = () => {
             </h2>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* What we do */}
       <section className="what-we-do-container">

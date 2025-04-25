@@ -5,7 +5,7 @@ import cafeMenu from "../../assets/outlets/OutletP/lms.jpg";
 export default function LMS() {
   return (
     <div>
-      <div className="system-container">
+      <div className="system-container" style={{marginTop : "50px"}}>
         <div className="system-image">
           <img src={cafeMenu} alt="Cafe Menu" />
         </div>

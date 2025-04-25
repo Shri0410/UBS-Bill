@@ -3,6 +3,7 @@
 .about-container {
     padding: 1rem 2rem;
     padding-top: 2rem;
+    max-width: 1400px;
   }
   
   .about-heading {
@@ -73,6 +74,32 @@
     overflow: hidden;
   }
   
+
+  
+/* Tablet */
+@media (max-width: 768px) {
+  .gift {
+    padding: 40px;
+  }
+
+  .gift h2 {
+    font-size: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 425px) {
+  .gift {
+    padding: 20px 15px;
+  }
+
+  .gift h2 {
+    font-size: 10px;
+    text-align: left;
+    max-width: 400px;
+  }
+}
+
   /* What We Do */
   /* Container for the entire section */
 .what-we-do-container {
@@ -143,6 +170,13 @@
 @media screen and (max-width: 768px) {
   .what-we-do-container {
     padding: 5% 5%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .why-choose-us {
+    display: flex;
+    flex-direction: column;
   }
 
   .image-section {
@@ -163,5 +197,26 @@
 
   .text-content {
     font-size: 14px;
+  }
+}
+
+.about-container {
+  padding: 1rem 2rem;
+  padding-top: 2rem;
+  max-width: 1400px;
+  margin: 0 auto; /* Optional: center the container */
+}
+
+/* Tablet and below */
+@media (max-width: 768px) {
+  .about-container {
+    padding: 1rem 1.5rem;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 425px) {
+  .about-container {
+    padding: 1rem;
   }
 }

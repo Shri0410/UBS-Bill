@@ -203,6 +203,10 @@
       padding: 25px;
       gap: 30px;
     }
+
+    .sales-content-section {
+      max-width: 700px;
+    }
     
     .sales-content-section h2 {
       font-size: 1.8rem;
@@ -231,3 +235,115 @@
       margin: 0 auto;
     }
   }
+
+  /* Base Styles */
+.sales-page {
+  padding: 60px 80px;
+  background-color: #f9f9f9;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.sales-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 40px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.sales-content-section {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.sales-content-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.sales-content-section p {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* Form and Image Section */
+.sales-form-image-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.sales-form-section {
+  flex: 1;
+  animation: fadeInUp 0.8s ease-out 0.3s forwards;
+  transform: translateY(20px);
+}
+
+.sales-image-section {
+  flex: 1;
+  animation: fadeInUp 0.8s ease-out 0.3s forwards;
+  transform: translateY(20px);
+}
+
+.sales-image-section img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}/* Responsive Styles for Mobile */
+@media (max-width: 425px) {
+  .sales-page {
+    padding: 40px 15px;
+  }
+  
+  .sales-container {
+    padding: 25px;
+    gap: 30px;
+  }
+
+  .sales-content-section {
+    text-align: center;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .sales-content-section h2 {
+    font-size: 1rem;
+  }
+
+  .sales-content-section p {
+    max-width: 300px;
+    font-size: 0.5rem;
+  }
+
+  .sales-form-image-wrapper {
+    flex-direction: column-reverse;
+    gap: 30px;
+  }
+
+  .sales-form-section,
+  .sales-image-section {
+    animation: fadeInUp 0.8s ease-out 0.3s forwards;
+    transform: translateY(20px);
+    width: 100%;
+  }
+
+  .sales-image-section {
+    margin: 0 auto;
+  }
+}

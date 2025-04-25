@@ -1,6 +1,6 @@
 import React from 'react';
 import './sales.css';
-// import salesImage from '../../assets/';
+import salesImage from '../../assets/Sales.jpg';
 
 const Sales = () => {
   return (
@@ -39,7 +39,7 @@ const Sales = () => {
           </div>
 
           <div className="sales-image-section">
-            {/* <img src={salesImage} alt="Sales Person" /> */}
+            <img src={salesImage} alt="Sales Person" />
           </div>
         </div>
       </div>

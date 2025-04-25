@@ -70,22 +70,17 @@
     margin: 0 auto;
     width: max-content;
     padding: 0;
-    left: -11rem;
+    left: -10rem;
     background: #fff;
   }
 
   .card-container {
     width: max-content;
-    left: 0.5rem;
   }
 }
 
 @media screen and (max-width: 440px) {
   .course-container {
-    left: -12rem;
-  }
-
-  .grid {
-    left: -12rem;
+    left: -10rem;
   }
 }

@@ -7,7 +7,7 @@ export default function RestaurantPOS() {
     <div>
 
 
-         <div className="system-container">
+         <div className="system-container" style={{marginTop : "50px"}}>
                   <div className="system-image">
                     <img src={cafeMenu} alt="Cafe Menu" />
                   </div>

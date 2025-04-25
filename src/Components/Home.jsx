@@ -17,7 +17,7 @@ import Gpay from "../assets/gpay-logo.webp";
 import Paytm from "../assets/Paytm-logo.webp";
 import Razorpay from "../assets/RazorPay-logo.jpg";
 import Payu from "../assets/PayU-logo.jpg";
-import demoImage from '../assets/demo-image.jpg';
+import demoImage from "../assets/demo-image.jpg";
 import RetailPOS from "../assets/RetailPOS1.png";
 
 import QSR from "../assets/qsr.png";
@@ -94,7 +94,7 @@ const Home = () => {
     { name: "Al Kausar", logo: Razorpay },
     { name: "South Indian", logo: Payu },
   ];
-  
+
   const partners = [
     { name: "BurgerKing", logo: BurgerKing },
     { name: "GraceIndia", logo: GraceIndia },
@@ -121,21 +121,26 @@ const Home = () => {
 
   return (
     <div className="home-page">
-     <div className="hero-section-main">
+      <div className="hero-section-main">
         <div className="main-container">
           <div className="hero-content">
             <h1 className="headline">
-              Revolutionize Your <span className="highlight">Restaurant Management</span>
+              Revolutionize Your{" "}
+              <span className="highlight">Restaurant Management</span>
             </h1>
             <p className="summary">
-              The ultimate all-in-one solution designed to streamline operations for 
-              <span className="text-gradient"> QSR, Cloud Kitchen, Food Court, Restarunt, Cafe, Hotel</span>. 
-              Boost efficiency, reduce costs, and delight your customers.
+              The ultimate all-in-one solution designed to streamline operations
+              for QSR, Cloud Kitchen, Food Court, Restarunt, Cafe, Hotel. Boost
+              efficiency, reduce costs, and delight your customers.
             </p>
           </div>
 
           <div className="hero-image">
-            <img src={Banner} alt="Restaurant Management Dashboard" className="banner-img" />
+            <img
+              src={Banner}
+              alt="Restaurant Management Dashboard"
+              className="banner-img"
+            />
           </div>
         </div>
       </div>
@@ -149,229 +154,237 @@ const Home = () => {
           <div className="system-content">
             <h2>Restaurant Billing Software</h2>
             <p>
-              UBSBill stands as a premier provider of cloud-based, comprehensive technology
-              solutions tailored for a diverse range of food businesses including QSR, Cloud Kitchen, Food Court, Backery, Restarunt, Cafe and Hotel.
+              UBSBill stands as a premier provider of cloud-based, comprehensive
+              technology solutions tailored for a diverse range of food
+              businesses including QSR, Cloud Kitchen, Food Court, Backery,
+              Restarunt, Cafe and Hotel.
             </p>
             <p>
-              Our suite of services empowers food establishments, from individual outlets to expansive
-              chains, to efficiently manage crucial operations such as billing, QR Code Ordering Platform,
-              CRM, Customer Loyalty programs, Aggregator integrations, Analytics, Inventory, Recipe and
-              Wastage Management, Centralized Menu Management, Vendor Management, and more.
+              Our suite of services empowers food establishments, from
+              individual outlets to expansive chains, to efficiently manage
+              crucial operations such as billing, QR Code Ordering Platform,
+              CRM, Customer Loyalty programs, Aggregator integrations,
+              Analytics, Inventory, Recipe and Wastage Management, Centralized
+              Menu Management, Vendor Management, and more.
             </p>
             <p>
-              With a significant footprint, UBSBill has garnered the trust of over 2000+ customers across
-              300+ cities and 10+ countries.
+              With a significant footprint, UBSBill has garnered the trust of
+              over 2000+ customers across 300+ cities and 10+ countries.
             </p>
           </div>
         </div>
 
         <div className="retail-system-section">
-        <div className="system-container">
-          <div className="system-content">
-            <h2>Retail Billing Software</h2>
-            <p>
-              Our advanced Retail Billing Software simplifies daily operations for supermarkets, 
-              convenience stores, fashion outlets, electronic shops, and more. 
-              Designed to streamline the checkout process, manage stock efficiently, 
-              and provide actionable analytics — all from a centralized, easy-to-use platform.
-            </p>
-            <p>
-              With seamless POS features, inventory tracking, customer loyalty tools, 
-              GST billing, barcode generation, and real-time reports, 
-              UBSBill empowers retail businesses of all sizes to serve customers faster and better.
-            </p>
-            <p>
-              Trusted by 2000+ retailers across the country, UBSBill is the smart solution 
-              to take your retail business to the next level.
-            </p>
-          </div>
+          <div className="system-container">
+            <div className="system-content">
+              <h2>Retail Billing Software</h2>
+              <p>
+                Our advanced Retail Billing Software simplifies daily operations
+                for supermarkets, convenience stores, fashion outlets,
+                electronic shops, and more. Designed to streamline the checkout
+                process, manage stock efficiently, and provide actionable
+                analytics — all from a centralized, easy-to-use platform.
+              </p>
+              <p>
+                With seamless POS features, inventory tracking, customer loyalty
+                tools, GST billing, barcode generation, and real-time reports,
+                UBSBill empowers retail businesses of all sizes to serve
+                customers faster and better.
+              </p>
+              <p>
+                Trusted by 2000+ retailers across the country, UBSBill is the
+                smart solution to take your retail business to the next level.
+              </p>
+            </div>
 
-          <div className="retail-image">
-            <img src={RetailPOS} alt="Retail Billing Software" />
+            <div className="retail-image">
+              <img src={RetailPOS} alt="Retail Billing Software" />
+            </div>
           </div>
         </div>
-      </div>
-
 
         <div className="integration-boxes">
-        {/* First Container - Food Delivery */}
-        <div className="parallelogram-box integration-card">
-          <div className="box-content">
-            <h4 className="box-title">Integration</h4>
-            <div className="integration-logos">
-              <img src={ZomatoLogo} alt="Zomato" className="food-logo" />
-              <img src={SwiggyLogo} alt="Swiggy" className="food-logo" />
-              <img src={UberEatsLogo} alt="Uber Eats" className="food-logo" />
-            </div>
-          </div>
-        </div>
-        
-        {/* Second Container - Devices */}
-        <div className="parallelogram-box device-card">
-        <div className="box-content">
-          <h4 className="box-title">Operating System's</h4>
-            <div className="device-logos">
-              <img src={MobileIcon} alt="Mobile" className="device-icon" />
-              <img src={TabletIcon} alt="Tablet" className="device-icon" />
-              <img src={DesktopIcon} alt="Desktop" className="device-icon" />
-              <img src={LaptopIcon} alt="Laptop" className="device-icon" />
-            </div>
-          </div>
-        </div>
-
-        {/* Third Container - OS */}
-        <div className="parallelogram-box os-card">
-        <div className="box-content">
-          <h4 className="box-title">Hardware</h4>
-            <div className="os-logos">
-              <img src={AndroidLogo} alt="Android" className="os-icon" />
-              <img src={AppleLogo} alt="Apple" className="os-icon" />
-              <img src={WindowsLogo} alt="Windows" className="os-icon" />
-              <img src={LinuxLogo} alt="Linux" className="os-icon" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="users-section">
-        <div className="users-container">
-          <h2>Trusted By Thousands</h2>
-          <div className="users-grid">
-            {userTypes.map((userType, index) => (
-              <div key={index} className="user-card">
-                <img src={userType.image} alt={userType.label} />
-                <div className="user-count" style={{ fontWeight: userType.fontWeight }}>
-                  {userType.count}
-                </div>
-                <div className="user-label" style={{ fontWeight: userType.fontWeight }}>
-                  {userType.label}
-                </div>
+          {/* First Container - Food Delivery */}
+          <div className="parallelogram-box integration-card">
+            <div className="box-content">
+              <h4 className="box-title">Integration</h4>
+              <div className="integration-logos">
+                <img src={ZomatoLogo} alt="Zomato" className="food-logo" />
+                <img src={SwiggyLogo} alt="Swiggy" className="food-logo" />
+                <img src={UberEatsLogo} alt="Uber Eats" className="food-logo" />
               </div>
-            ))}
+            </div>
+          </div>
+
+          {/* Second Container - Devices */}
+          <div className="parallelogram-box device-card">
+            <div className="box-content">
+              <h4 className="box-title">Operating System's</h4>
+              <div className="device-logos">
+                <img src={MobileIcon} alt="Mobile" className="device-icon" />
+                <img src={TabletIcon} alt="Tablet" className="device-icon" />
+                <img src={DesktopIcon} alt="Desktop" className="device-icon" />
+                <img src={LaptopIcon} alt="Laptop" className="device-icon" />
+              </div>
+            </div>
+          </div>
+
+          {/* Third Container - OS */}
+          <div className="parallelogram-box os-card">
+            <div className="box-content">
+              <h4 className="box-title">Hardware</h4>
+              <div className="os-logos">
+                <img src={AndroidLogo} alt="Android" className="os-icon" />
+                <img src={AppleLogo} alt="Apple" className="os-icon" />
+                <img src={WindowsLogo} alt="Windows" className="os-icon" />
+                <img src={LinuxLogo} alt="Linux" className="os-icon" />
+              </div>
+            </div>
           </div>
         </div>
-      </div>
 
-      <div className="partners-section"> 
-        <div className="partners-container">
-          <h2>Our Clients</h2>
-          <div className="partners-slider">
-            <div className="partners-track">
-              {[...partners, ...partners].map((partner, index) => (
-                <div key={index} className="partner-card">
-                  <img src={partner.logo} alt={partner.name} />
+        <div className="users-section">
+          <div className="users-container">
+            <h2>Trusted By Thousands</h2>
+            <div className="users-grid">
+              {userTypes.map((userType, index) => (
+                <div key={index} className="user-card">
+                  <img src={userType.image} alt={userType.label} />
+                  <div
+                    className="user-count"
+                    style={{ fontWeight: userType.fontWeight }}
+                  >
+                    {userType.count}
+                  </div>
+                  <div
+                    className="user-label"
+                    style={{ fontWeight: userType.fontWeight }}
+                  >
+                    {userType.label}
+                  </div>
                 </div>
               ))}
             </div>
           </div>
         </div>
-      </div>
 
-
-      <div className="highlights-section">
-        <div className="highlights-container">
-          <div className="highlight-text">
-            <h2>Company highlights</h2>
-            <p className="highlight-subtitle">Powering 2,000+ Restaurants</p>
-          </div>
-          <div className="highlight-stats">
-            <div className="stat-card">
-              <div className="icon">🍽️</div>
-              <div className="count">1200+</div>
-              <div className="label">Happy Restaurants</div>
-            </div>
-            <div className="stat-card">
-              <div className="icon">🌍</div>
-              <div className="count">30+</div>
-              <div className="label">Cities</div>
-            </div>
-            <div className="stat-card">
-              <div className="icon">💻</div>
-              <div className="count">1</div>
-              <div className="label">Platform</div>
-            </div>
-            <div className="stat-card">
-              <div className="icon">🛒</div>
-              <div className="count">10k+</div>
-              <div className="label">Daily Orders</div>
+        <div className="partners-section">
+          <div className="partners-container">
+            <h2>Our Clients</h2>
+            <div className="partners-slider">
+              <div className="partners-track">
+                {[...partners, ...partners].map((partner, index) => (
+                  <div key={index} className="partner-card">
+                    <img src={partner.logo} alt={partner.name} />
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>
-      </div>
 
-      <div className="clients-section">
-        <div className="clients-container">
-          <h2>Our Partners</h2>
-          <div className="clients-slider">
-            <div className="clients-track">
-              {[...clients, ...clients].map((client, index) => (
-                <div key={index} className="client-card">
-                  <img src={client.logo} alt={client.name} />
+        <div className="highlights-section">
+          <div className="highlights-container">
+            <div className="highlight-text">
+              <h2>Company highlights</h2>
+              <p className="highlight-subtitle">Powering 2,000+ Restaurants</p>
+            </div>
+            <div className="highlight-stats">
+              <div className="stat-card">
+                <div className="icon">🍽️</div>
+                <div className="count">1200+</div>
+                <div className="label">Happy Restaurants</div>
+              </div>
+              <div className="stat-card">
+                <div className="icon">🌍</div>
+                <div className="count">30+</div>
+                <div className="label">Cities</div>
+              </div>
+              <div className="stat-card">
+                <div className="icon">💻</div>
+                <div className="count">1</div>
+                <div className="label">Platform</div>
+              </div>
+              <div className="stat-card">
+                <div className="icon">🛒</div>
+                <div className="count">10k+</div>
+                <div className="label">Daily Orders</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="clients-section">
+          <div className="clients-container">
+            <h2>Our Partners</h2>
+            <div className="clients-slider">
+              <div className="clients-track">
+                {[...clients, ...clients].map((client, index) => (
+                  <div key={index} className="client-card">
+                    <img src={client.logo} alt={client.name} />
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="outlets-wrapper">
+          <div className="outlets-section">
+            <h2>Outlet Types</h2>
+            <p className="outlet-subtitle">
+              UBSBill's Restaurant Management POS is built for all types of
+              restaurant sizes and formats from single outlets to 100+ outlet
+              chains. Select your format to see how UBSBill can help you run
+              better.
+            </p>
+            <div className="outlets-grid">
+              {outletData.map((outlet, index) => (
+                <div key={index} className="outlet-card">
+                  <div className="outlet-icon-bg">
+                    <img src={outlet.icon} alt={outlet.label} />
+                  </div>
+                  <p>{outlet.label}</p>
                 </div>
               ))}
             </div>
           </div>
         </div>
-      </div>
 
+        <div className="contact-page">
+          <div className="con-container">
+            {/* Left Form Section */}
+            <div className="form-container">
+              <h3 className="form-heading">Request Free Demo</h3>{" "}
+              {/* Added heading */}
+              <form className="demo-form">
+                <input type="text" placeholder="Restaurant Name" required />
+                <input type="text" placeholder="Owner Name" required />
+                <input type="email" placeholder="Email" required />
 
-      <div className="outlets-wrapper">
-        <div className="outlets-section">
-          <h2>Outlet Types</h2>
-          <p className="outlet-subtitle">
-            UBSBill's Restaurant Management POS is built for all types of restaurant sizes and formats from single outlets to 100+ outlet chains. 
-            Select your format to see how UBSBill can help you run better.
-          </p>
-          <div className="outlets-grid">
-            {outletData.map((outlet, index) => (
-              <div key={index} className="outlet-card">
-                <div className="outlet-icon-bg">
-                  <img src={outlet.icon} alt={outlet.label} />
+                <div className="mobile-group">
+                  <select required>
+                    <option value="+91">INDIA (+91)</option>
+                    <option value="+1">USA (+1)</option>
+                    <option value="+44">UK (+44)</option>
+                  </select>
+                  <input type="tel" placeholder="Owner Mobile" required />
                 </div>
-                <p>{outlet.label}</p>
-              </div>
-            ))}
+
+                <input type="text" placeholder="Enter city" required />
+                <input type="text" placeholder="Enter Address" required />
+
+                <button type="submit">Submit</button>
+              </form>
+            </div>
+
+            {/* Right Side Image & Text */}
+            <div className="image-container">
+              <img src={demoImage} alt="Request Demo" />
+            </div>
           </div>
         </div>
       </div>
-
-
-      <div className="contact-page">
-        <div className="con-container">
-          {/* Left Form Section */}
-          <div className="form-container">
-          <h3 className="form-heading">Request Free Demo</h3> {/* Added heading */}
-            <form className="demo-form">
-              <input type="text" placeholder="Restaurant Name" required />
-              <input type="text" placeholder="Owner Name" required />
-              <input type="email" placeholder="Email" required />
-  
-              <div className="mobile-group">
-                <select required>
-                  <option value="+91">INDIA (+91)</option>
-                  <option value="+1">USA (+1)</option>
-                  <option value="+44">UK (+44)</option>
-                </select>
-                <input type="tel" placeholder="Owner Mobile" required />
-              </div>
-  
-              <input type="text" placeholder="Enter city" required />
-              <input type="text" placeholder="Enter Address" required />
-  
-              <button type="submit">Submit</button>
-            </form>
-          </div>
-  
-          {/* Right Side Image & Text */}
-          <div className="image-container">
-            <img src={demoImage} alt="Request Demo" />
-          </div>
-        </div>
-      </div>
-    </div>
-    <div>
-      <Google />
-    </div>
     </div>
   );
 };

@@ -6,7 +6,7 @@ export default function RetailPOS() {
   return (
     <div>
       <div className="retail-system-section">
-        <div className="system-container">
+        <div className="system-container" style={{marginTop : "50px"}}>
           <div className="system-content">
             <h2>Retail Billing Software</h2>
             <p>

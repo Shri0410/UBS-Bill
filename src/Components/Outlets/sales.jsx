@@ -7,7 +7,7 @@ const Sales = () => {
     <div className="sales-page">
       <div className="sales-container">
         <div className="sales-content-section">
-          <h2>Become an sales partner</h2>
+          <h2 style={{textAlign : "center"}}>Become a sales partner</h2>
           <p>
             Partnering with us means becoming part of a fast-growing, future-ready brand that values
             collaboration, innovation, and growth. As an associate, you gain access to a proven business
