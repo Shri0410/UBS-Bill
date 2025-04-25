@@ -10,7 +10,7 @@ const courses = [
   },
   {
     name: "B2B Partner",
-    path: "/b2bparter"
+    path: "/b2bpartner"
   }
 ];
 

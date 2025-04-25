@@ -56,7 +56,7 @@ const NavPage = () => {
               {/* )} */}
             </li>
             <li>
-              <Link to="/Aboutus">Pricing</Link>
+              <Link to="/pricing">Pricing</Link>
             </li>
             <li className="nav-item">
               <span className="courses">Associate</span>
@@ -68,7 +68,7 @@ const NavPage = () => {
               {/* )} */}
             </li>
             <li>
-              <Link to="/UBSBill">UBS Cart</Link>
+              <Link to="/ubsbill">UBS Cart</Link>
             </li>
             <li className="nav-item">
               <span className="courses">Resources</span>

@@ -12,16 +12,19 @@
   margin: 0 auto;
   padding: 0;
   background: #fff;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease-out forwards;
 }
 
 .grid {
   display: flex;
   flex-direction: column;
+  position: relative;
 }
 
 .card-container {
   position: relative;
-  width:auto;
+  width: auto;
   margin-bottom: 0;
 }
 
@@ -72,7 +75,17 @@
   }
 
   .card-container {
-    width: 100%;
-    left: 1rem;
+    width: max-content;
+    left: 0.5rem;
+  }
+}
+
+@media screen and (max-width: 440px) {
+  .course-container {
+    left: -12rem;
+  }
+
+  .grid {
+    left: -12rem;
   }
 }

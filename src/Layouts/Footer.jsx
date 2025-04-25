@@ -25,7 +25,7 @@ const Footer = () => {
               onClick={() => window.location.reload()}
               style={{ color: "#fff" }}
             >
-              UBS<span style={{ fontSize: "20px" }}>Bill</span>
+              UBS<span style={{ fontSize: "22px" }}>Bill</span>
             </div>
           </div>
           <p>

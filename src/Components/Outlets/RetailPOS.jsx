@@ -1,13 +1,13 @@
 import React from "react";
 import Template from "./Template";
-import Retail from "../../assets/outlets/RetailPOS.jpg";
+import Retail from "../../assets/RetailPOS1.png";
 
 export default function RetailPOS() {
   return (
     <div>
       <div className="retail-system-section">
         <div className="system-container">
-          <div className="system-content">s
+          <div className="system-content">
             <h2>Retail Billing Software</h2>
             <p>
               Our advanced Retail Billing Software simplifies daily operations
@@ -35,7 +35,7 @@ export default function RetailPOS() {
       </div>
 
       <Template
-        header="Empowering Innovation"
+        header="Retail POS"
         imageOne="/src/assets/outlets/qsr.png"
         altOne="AI Collaboration"
         content="As strategic partners, we collaborate closely with clients, aligning our expertise with their goals. Through tailored solutions and open communication, we go beyond expectations, delivering innovative results and lasting value."

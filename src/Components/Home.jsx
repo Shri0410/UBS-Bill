@@ -18,7 +18,7 @@ import Paytm from "../assets/Paytm-logo.webp";
 import Razorpay from "../assets/RazorPay-logo.jpg";
 import Payu from "../assets/PayU-logo.jpg";
 import demoImage from '../assets/demo-image.jpg';
-import RetailPOS from "../assets/RetailPOS.jpg";
+import RetailPOS from "../assets/RetailPOS1.png";
 
 import QSR from "../assets/qsr.png";
 import CloudKitchen from "../assets/outlets/CloudKitchen.png";

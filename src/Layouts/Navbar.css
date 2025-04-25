@@ -7,7 +7,6 @@
   width: 100%;
   background: rgba(255, 255, 255, 0.6); /* translucent background */
   backdrop-filter: blur(10px);
-  box-shadow: 0 5px 10px rgba(126, 229, 247, 0.7); /* blur effect */
   border-bottom: 1px solid #9fdce7; /* fixed bottom border */
   transition: all 0.3s ease-out;
   z-index: 100;
@@ -197,10 +196,10 @@
   }
 
   .img-fluid-logo {
-      width: 100%;
+      width: 125%;
       height: auto;
       cursor: pointer;
-      max-width: 150px;  /* Ensures logo doesn't get too large */
+      max-width: 190px;  /* Ensures logo doesn't get too large */
   }
 }
 
@@ -222,7 +221,7 @@
 }
   .img-fluid-logo {
       width: 100%;
-      max-width: 114px;
+      max-width: 190px;
   }
 
 
@@ -243,6 +242,7 @@
 @media screen and (max-width: 480px) {
   .img-fluid-logo {
       width: 130%;
+      max-width: 190px;
   }
 
   .logo-txt{

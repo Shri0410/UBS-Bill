@@ -25,6 +25,10 @@ import Restaurant from "./Components/Outlets/Restaurant";
 import Cafe from "./Components/Outlets/Cafe";
 import Hotel from "./Components/Outlets/Hotel";
 import Career from "./Components/Career";
+import LMS from "./Components/Outlets/LMS";
+import Sales from "./Components/Associate/sales";
+import B2BPartner from "./Components/Associate/b2bpartner";
+import Pricing from "./Components/Pricing";
 
 function App() {
 
@@ -42,13 +46,16 @@ function App() {
         <Route exact path="/courseinquiry" element={<CourseEnquiry />} />
         <Route exact path="/restpos" element={<RestaurantPOS />} />
         <Route exact path="/UBSBill" element={<UBSBill />} />
-        <Route exact path="/Associate" element={<Associate />} />
         <Route exact path="/career" element={<Career />} />
+        <Route exact path="/sales" element={<Sales />} />
+        <Route exact path="/b2bpartner" element={<B2BPartner />} />
+        <Route exact path="/ubsbill" element={<UBSBill />} />
+        <Route exact path="/pricing" element={<Pricing />} />
 
         {/* Products */}
         <Route exact path="/restpos" element={<RestaurantPOS />} />
         <Route exact path="/retailpos" element={<RetailPOS />} />
-        <Route exact path="/lms" element={<Qsr />} />
+        <Route exact path="/lms" element={<LMS />} />
         {/* Outlet */}
         <Route exact path="/qsr" element={<Qsr />} />
         <Route exact path="/cloudkitchen" element={<CloudKitchen />} />

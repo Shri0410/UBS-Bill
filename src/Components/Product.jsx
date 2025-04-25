@@ -27,6 +27,7 @@ const Products = () => {
     //   transition={{ duration: 0.8, ease: "easeOut" }}
     //   className="course-container"
     // >
+    <div className="course-container">
       <div className="grid">
         {courses.map((course, index) => (
           <div key={index} className="card-container">
@@ -37,7 +38,7 @@ const Products = () => {
             </Link>
           </div>
         ))}
-      </div>
+      </div></div>
     // </motion.div>
   );
 };
