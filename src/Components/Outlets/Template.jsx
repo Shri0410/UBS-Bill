@@ -13,7 +13,7 @@ export default function Template({
     <div className="hero-section">
       <div className="content-section">
         <div className="image-pair">
-          <img src={imageOne} alt={altOne} />
+          <img src={imageOne} alt={altOne} style={{height: "400px"}}/>
         </div>
         <div className="content-text">
           <h2>{header}</h2>

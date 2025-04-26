@@ -219,7 +219,7 @@ const Home = () => {
           {/* Second Container - Devices */}
           <div className="parallelogram-box device-card">
             <div className="box-content">
-              <h4 className="box-title">Operating System's</h4>
+              <h4 className="box-title">Hardware</h4>
               <div className="device-logos">
                 <img src={MobileIcon} alt="Mobile" className="device-icon" />
                 <img src={TabletIcon} alt="Tablet" className="device-icon" />
@@ -232,7 +232,7 @@ const Home = () => {
           {/* Third Container - OS */}
           <div className="parallelogram-box os-card">
             <div className="box-content">
-              <h4 className="box-title">Hardware</h4>
+              <h4 className="box-title">Operating Systems</h4>
               <div className="os-logos">
                 <img src={AndroidLogo} alt="Android" className="os-icon" />
                 <img src={AppleLogo} alt="Apple" className="os-icon" />

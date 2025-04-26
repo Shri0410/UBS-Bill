@@ -19,7 +19,7 @@ const EnquiryPopup = () => {
       if (!popupClosed) {
         setShowPopup(true);
       }
-    }, 1000) // 10 sec
+    }, 1000); // 10 sec
 
     return () => clearTimeout(timer);
   }, [popupClosed]);
@@ -31,7 +31,7 @@ const EnquiryPopup = () => {
 
   const handleChange = (e) => {
     const { name, value } = e.target;
-    setFormData(prev => ({
+    setFormData((prev) => ({
       ...prev,
       [name]: value,
     }));
@@ -44,7 +44,10 @@ const EnquiryPopup = () => {
       console.log(formData);
       await axios.post("http://localhost:8080/mail/add", formData);
       console.log(formData);
-      let result = await axios.post("http://localhost:8080/email/sendMail", formData);
+      let result = await axios.post(
+        "http://localhost:8080/email/sendMail",
+        formData
+      );
       console.log(result);
       alert("Enquiry submitted successfully!");
       setFormData({
@@ -66,7 +69,14 @@ const EnquiryPopup = () => {
   return (
     <div className="popup-overlay">
       <div className="popup-box">
-        <button className="close-btn" onClick={handleClose}>
+        <button
+          type="button"
+          className="close-btn"
+          onClick={handleClose}
+          aria-label="Close"
+          style={{top: "0px", 
+            right: "0px"}}
+        >
           <CgClose />
         </button>
         <h3>Inquiry Form</h3>

@@ -67,7 +67,7 @@
     flex: 1;
     min-width: 300px;
     background: #f9f9f9;
-    padding: 30px;
+    padding: 10px;
     border-radius: 12px;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
     animation: slideInRight 0.8s ease-out 0.3s forwards;
@@ -201,12 +201,17 @@
     }
     
     .sales-container {
-      padding: 25px;
+      padding: 0px;
       gap: 30px;
     }
     
+    .sales-content-section p {
+      max-width: 265px;
+      font-size: 1rem;
+  }
+
     .sales-content-section h2 {
-      font-size: 1.8rem;
+      font-size: 2rem;
     }
     
     .sales-content-section p {
@@ -230,5 +235,102 @@
     
     .sales-image-section {
       margin: 0 auto;
+    }
+  }
+  @media (max-width: 768px) {
+    .sales-page {
+      padding: 2rem 1rem;
+    }
+  
+    .sales-container {
+      padding: 1.5rem;
+      gap: 2rem;
+    }
+  
+    .sales-content-section h2 {
+      font-size: 1.8rem;
+    }
+  
+    .sales-content-section p {
+      font-size: 1rem;
+      width: 100%;
+    }
+  
+    .sales-form-image-wrapper {
+      flex-direction: column-reverse;
+      gap: 2rem;
+    }
+  
+    .sales-form-section,
+    .sales-image-section {
+      animation: fadeInUp 0.8s ease-out 0.3s forwards;
+      transform: translateY(20px);
+      width: 100%;
+    }
+  
+    .sales-image-section {
+      margin: 0 auto;
+    }
+  
+    .sales-form button {
+      width: 100%;
+      height: 50px;
+    }
+  }
+  @media (max-width: 425px) {
+    /* .sales-page {
+      padding: 2rem 1rem;
+    } */
+  
+    .sales-container {
+      padding: 0;
+      gap: 2rem;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+  
+    .sales-content-section {
+      width: 265px;
+      padding: 0rem;
+    }
+  
+    .sales-content-section h2 {
+      font-size: 2rem;
+      text-align: center;
+    }
+  
+    .sales-content-section p {
+      font-size: 1.1rem;
+      width: 100%;
+      text-align: center;
+      line-height: 1.7;
+    }
+  
+    .sales-form-image-wrapper {
+      flex-direction: column-reverse;
+      gap: 2rem;
+    }
+  
+    .sales-form input,
+    .sales-form select,
+    .sales-form textarea {
+      font-size: 1.05rem;
+      padding: 14px;
+    }
+  
+    .sales-form button {
+      width: 100%;
+      height: 52px;
+      font-size: 1.05rem;
+    }
+  
+    .sales-form-section,
+    .sales-image-section {
+      width: 100%;
+    }
+  
+    .sales-image-section img {
+      margin-top: 0;
+      border-radius: 10px;
     }
   }

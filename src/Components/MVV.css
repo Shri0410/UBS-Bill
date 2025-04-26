@@ -3,7 +3,7 @@
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  padding: 30px;
+  padding: 0 30px 30px 30px;
   background-color: #f9f9f9;
 }
 
@@ -88,7 +88,7 @@
 .vision-container {
   display: flex;
   flex-wrap: wrap;
-  margin-bottom: 50px;
+  /* margin-bottom: 50px; */
 }
 
 .vision-image {
@@ -129,6 +129,11 @@
     background-size: cover;
   }
 
+  @media (max-width: 425px) {
+  .vision-section {
+    height: 57rem;
+  }
+  }
   .vision-title {
     font-size: 24px;
   }
