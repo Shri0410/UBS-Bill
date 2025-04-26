@@ -34,7 +34,7 @@
     display: inline-block;
   }
   
-  .sales-content-section h2::after {
+  /* .sales-content-section h2::after {
     content: '';
     position: absolute;
     bottom: -10px;
@@ -43,7 +43,7 @@
     width: 80px;
     height: 3px;
     background-color: #144c2f;
-  }
+  } */
   
   .sales-content-section p {
     font-size: 1.1rem;
