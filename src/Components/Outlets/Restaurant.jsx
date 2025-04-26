@@ -1,13 +1,13 @@
 import React from "react";
 import Template from "./Template";
-
+import BakeryImg from "../../assets/outlets/OutletP/Rest.jpg"
 
 export default function Restaurant() {
   return (
     <div>
       <Template
         header="Restaurant Management"
-        imageOne="/src/assets/outlets/FoodCourt.png"
+        imageOne={BakeryImg}
         altOne="Food Court Management"
         content="Streamline your restaurant’s front and back operations with our comprehensive Restaurant Management Software. Designed for dine-in, takeaway, and delivery formats, it simplifies everything from table bookings and order taking to kitchen coordination and billing.
 

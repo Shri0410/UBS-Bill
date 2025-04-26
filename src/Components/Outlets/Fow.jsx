@@ -1,13 +1,13 @@
 import React from "react";
 import Template from "./Template";
-
+import BakeryImg from "../../assets/outlets/OutletP/fow.png"
 
 export default function Fow() {
   return (
     <div>
       <Template
         header="Food On Wheels"
-        imageOne="/src/assets/outlets/FoodCourt.png"
+        imageOne={BakeryImg}
         altOne="Food Court Management"
         content="We empower mobile food businesses with smart technology that moves with them. Our Food on Wheels solutions are crafted for food trucks, pop-up stalls, and mobile kitchens — enabling seamless operations whether you're parked at festivals, markets, or busy street corners.
 

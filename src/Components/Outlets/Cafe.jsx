@@ -1,13 +1,13 @@
 import React from "react";
 import Template from "./Template";
-
+import BakeryImg from "../../assets/outlets/OutletP/cafe.png"
 
 export default function Cafe() {
   return (
     <div>
       <Template
         header="Cafe Management"
-        imageOne="/src/assets/outlets/FoodCourt.png"
+        imageOne={BakeryImg}
         altOne="Food Court Management"
         content="Crafted for cozy cafés and coffee houses, our Café Management Software simplifies day-to-day operations, from order processing to inventory tracking — so you can focus on creating great experiences for your customers.
 

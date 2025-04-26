@@ -1,12 +1,13 @@
 import React from "react";
 import Template from "./Template";
+import BakeryImg from "../../assets/outlets/OutletP/Bakery.jpg"
 
 export default function Bakery() {
   return (
     <div>
       <Template
         header="Bakery Management"
-        imageOne="/src/assets/outlets/FoodCourt.png"
+        imageOne={BakeryImg}
         altOne="Food Court Management"
         content="From oven to order, streamline your bakery operations with our all-in-one management software built for bakeries, patisseries, and confectionery shops. Whether you're selling freshly baked breads, cakes, cookies, or custom desserts, our platform ensures smooth daily operations from kitchen to counter.
 

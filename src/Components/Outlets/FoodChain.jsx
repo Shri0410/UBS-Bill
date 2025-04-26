@@ -1,12 +1,13 @@
 import React from "react";
 import Template from "./Template";
+import BakeryImg from "../../assets/outlets/OutletP/fc1.png"
 
 export default function FoodChain() {
   return (
     <div>
       <Template
         header="Food Chain Management"
-        imageOne="/src/assets/outlets/FoodCourt.png"
+        imageOne={BakeryImg}
         altOne="Food Court Management"
         content="Our solutions for food chains help unify operations across multiple outlets, ensuring consistent service, centralized control, and enhanced decision-making. With integrated billing, inventory, and analytics, we empower brands to scale efficiently and maintain operational excellence across all branches.
 

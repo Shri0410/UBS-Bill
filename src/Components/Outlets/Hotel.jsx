@@ -1,12 +1,13 @@
 import React from "react";
 import Template from "./Template";
+import BakeryImg from "../../assets/outlets/OutletP/hotel.jpg"
 
 export default function Hotel() {
   return (
     <div>
       <Template
         header="Hotel Management"
-        imageOne="/src/assets/outlets/CloudKitchen.png"
+        imageOne={BakeryImg}
         altOne="AI Collaboration"
         content="Our all-in-one Hotel Management Software is built to streamline operations across front desk, housekeeping, restaurant, and billing — providing guests with a seamless, luxurious experience from check-in to check-out.
 

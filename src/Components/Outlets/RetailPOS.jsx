@@ -36,7 +36,7 @@ export default function RetailPOS() {
 
       <Template
         header="Retail POS"
-        imageOne="/src/assets/outlets/qsr.png"
+        // imageOne="/src/assets/outlets/qsr.png"
         altOne="AI Collaboration"
         content="As strategic partners, we collaborate closely with clients, aligning our expertise with their goals. Through tailored solutions and open communication, we go beyond expectations, delivering innovative results and lasting value."
       />
