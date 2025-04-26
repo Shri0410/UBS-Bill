@@ -16,8 +16,7 @@ const UBSBill = () => {
             className="ubsbill-main-image"
           />
         </div>
-  
-        <Footer />
+
       </div>
     );
   };
