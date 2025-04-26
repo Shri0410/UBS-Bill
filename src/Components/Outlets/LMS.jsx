@@ -33,12 +33,12 @@ export default function LMS() {
         </div>
       </div>
 
-      <Template
+      {/* <Template
         header="LMS Software"
         imageOne="/src/assets/outlets/qsr.png"
         altOne="AI Collaboration"
         content="Our LMS Software is a comprehensive, cloud-based solution built to revolutionize the way educational institutions, coaching centers, and corporate training programs manage learning and development."
-      />
+      /> */}
     </div>
   );
 }
