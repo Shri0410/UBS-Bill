@@ -7,7 +7,8 @@
   width: 100%;
   background: rgba(255, 255, 255, 0.6); /* translucent background */
   backdrop-filter: blur(10px);
-  border-bottom: 1px solid #9fdce7; /* fixed bottom border */
+  box-shadow: 0 4px 6px #a7a7a7;
+  border-bottom: 1px solid #a3a3a3; /* fixed bottom border */
   transition: all 0.3s ease-out;
   z-index: 100;
 }
@@ -17,12 +18,11 @@
     justify-content: space-evenly;
     align-items: center;
     max-width: 1400px;
-    
   }
   
   /* Logo */
   .img-fluid-logo {
-    max-width: 62%;
+    max-width: 52%;
     height: 10%;
     cursor: pointer;
   }
@@ -48,9 +48,9 @@
   
   .nav-links li {
     width: max-content;
-    padding: 1rem;
+    padding: 0.5rem;
     display: inline;
-  }
+    }
   
   .nav-links a , .courses{
     text-decoration: none;

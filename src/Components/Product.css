@@ -11,6 +11,7 @@
   max-width: 1000px;
   margin: 0 auto;
   padding: 0;
+  box-shadow: 0 4px 6px #afafaf;
   background: #fff;
   transform: translateY(20px);
   animation: fadeInUp 0.8s ease-out forwards;
