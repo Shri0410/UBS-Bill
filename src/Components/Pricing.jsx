@@ -4,30 +4,57 @@ import demoImage from "../assets/demo-image.jpg"
 const Pricing = () => {
   return (
     <div className="pricing-page">
-      <h2 className="pricing-title">We want your restaurant to be profitable</h2>
-      <p className="pricing-subtitle">Flexible and affordable pricing. Made for every growing business.</p>
 
-      <div className="pricing-container">
-        {/* Essential Plan */}
-        <div className="pricing-card">
-          <h3>First Year</h3>
-          <p className="price">₹ 19,999*</p>
-          <p className="renewal">first year/per outlet *including GST</p>
-          <ul>
-            <li>KOT Based Billing</li>
-            <li>Quick Billing</li>
-            <li>Cloud-based Billing</li>
-            <li>Menu Management</li>
-            <li>Inventory Management</li>
-            <li>Mobile, Tablet, Desktop Support</li>
-            <li>Technical Support 24X7</li>
-          </ul>
-          <br></br>
-          <h5>Renewal Charges</h5>
-          <p className="price" style={{fontSize: "25px"}}>₹7,499*</p>
-          <p className="renewal">per year outlet charges from next year</p>
+      <div className="highlights-section">
+          <div className="highlights-container">
+            <div className="highlight-text">
+              <h2>We want your restaurant to be profitable</h2>
+              <p className="highlight-subtitle">Flexible and affordable pricing. Made for every growing business.</p>
+            </div>
+          </div>
+        </div>
+
+       <div className="pricing-section">
+        <div className="pricing-header">
+          <h2>Our Pricing</h2>
+        </div>
+
+        <div className="pricing-columns">
+          <div className="pricing-column">
+            <h3>First Year</h3>
+            <ul>
+              <li>KOT Based Billing</li>
+              <li>Quick Billing</li>
+              <li>Cloud-based Billing</li>
+              <li>Menu Management</li>
+              <li>Inventory Management</li>
+              <li>Mobile, Tablet, Desktop Support</li>
+              <li>Technical Support 24X7</li>
+            </ul>
+            <p className="price">₹19,999*</p>
+            <p className="note">First year/per outlet charges *including GST</p>
+            <button className="pricing-button">Pay Now</button>
+          </div>
+
+          <div className="pricing-column">
+            <h3>Annual Renewal</h3>
+            <ul>
+              <li>KOT Based Billing</li>
+              <li>Quick Billing</li>
+              <li>Cloud-based Billing</li>
+              <li>Menu Management</li>
+              <li>Inventory Management</li>
+              <li>Mobile, Tablet, Desktop Support</li>
+              <li>Technical Support 24X7</li>
+            </ul>
+            <p className="price">₹7,499*</p>
+            <p className="note">year/per outlet charges for renewal *including GST</p>
+            <button className="pricing-button">Renew</button>
+          </div>
         </div>
       </div>
+
+
        <div className="contact-page">
               <div className="con-container">
                 {/* Left Form Section */}

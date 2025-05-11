@@ -44,7 +44,7 @@ import ShopeeFood from "../assets/ShopeeFood.png";
 import MobileIcon from "../assets/Mobile.png";
 import TabletIcon from "../assets/Tablet.png";
 import LaptopIcon from "../assets/Laptop.png";
-import DesktopIcon from "../assets/Desktop.jpg";
+import DesktopIcon from "../assets/Desktop.png";
 import AndroidLogo from "../assets/Android.png";
 import AppleLogo from "../assets/Apple.png";
 import WindowsLogo from "../assets/Windows.png";
