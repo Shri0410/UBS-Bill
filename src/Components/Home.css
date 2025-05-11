@@ -854,7 +854,7 @@
 }
 
 .demo-form button {
-  background-color: #144c2f;
+  background-color:  rgb(220, 220, 220);
   color: #fff;
   padding: 14px;
   border: none;
@@ -866,7 +866,7 @@
 }
 
 .demo-form button:hover {
-  background-color: #0f3d25;
+  background-color: #28a745;
 }
 
 /* Right Image Section */

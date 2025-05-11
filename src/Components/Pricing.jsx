@@ -5,7 +5,7 @@ const Pricing = () => {
   return (
     <div className="pricing-page">
 
-      <div className="highlights-section">
+      <div className="highlights-section2">
           <div className="highlights-container">
             <div className="highlight-text">
               <h2>We want your restaurant to be profitable</h2>
