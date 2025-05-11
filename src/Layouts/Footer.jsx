@@ -29,7 +29,7 @@ const Footer = () => {
             </div>
           </div>
           <p>
-            Complete Restaurant Management — Billing, CRM, Inventory & More.
+            Complete Billing & Invoicing Management System — Billing, CRM, Inventory & More.
           </p>
 
           <div className="footer-icon">
@@ -42,51 +42,12 @@ const Footer = () => {
           </p>
         </div>
 
-        <div className="footer-section padl">
-          <div className="footer-icon">
-            {/* <span className="orange-text">✦</span> */}
-          </div>
-          <h2 className="blue-text">Quick Links</h2>
-          <ul>
-            <li>
-              <Link to="/" className="footer-link">
-                Home
-              </Link>
-            </li>
-            <li>
-              <Link to="/Aboutus" className="footer-link">
-                About Us
-              </Link>
-            </li>
-            <li>
-              <Link to="/b2bpartner" className="footer-link">
-                B2BPartner
-              </Link>
-            </li>
-            <li>
-              <Link to="/Individual" className="footer-link">
-                Individual Sales
-              </Link>
-            </li>
-            <li>
-              <Link to="/pricing" className="footer-link">
-                Pricing
-              </Link>
-            </li>
-            <li>
-              <Link to="/contact" className="footer-link">
-                Contact
-              </Link>
-            </li>
-            <li>
-              <Link to="/career" className="footer-link">
-                Career
-              </Link>
-            </li>
-          </ul>
-        </div>
+  
 
-        <div className="footer-section">
+
+{/* Outlet */}
+
+<div className="footer-section">
           <div className="footer-icon">
             {/* <span className="orange-text">✦</span> */}
           </div>
@@ -150,6 +111,100 @@ const Footer = () => {
           </ul>
         </div>
 
+        {/* Outlet */}
+
+{/* Legel */}
+
+<div className="footer-section">
+          <div className="footer-icon">
+            {/* <span className="orange-text">✦</span> */}
+          </div>
+          <h2 className="blue-text">Legel</h2>
+          <ul>
+            <li>
+              <Link to="/" className="footer-link">
+                Mission
+              </Link>
+            </li>
+            <li>
+              <Link to="/Aboutus" className="footer-link">
+                Vision
+              </Link>
+            </li>
+            <li>
+              <Link to="/b2bpartner" className="footer-link">
+                Privacy Policy
+              </Link>
+            </li>
+            <li>
+              <Link to="/sales" className="footer-link">
+                Terms & Conditions
+              </Link>
+            </li>
+        
+            <li>
+              <Link to="/pricing" className="footer-link">
+                Return Policy
+              </Link>
+            </li>
+            <li>
+              <Link to="/contact" className="footer-link">
+                Landing Page
+              </Link>
+            </li>
+          </ul>
+        </div>
+
+{/* Legel */}
+
+      {/* Quick Links */}
+
+      <div className="footer-section ">
+          <div className="footer-icon">
+            {/* <span className="orange-text">✦</span> */}
+          </div>
+          <h2 className="blue-text">Quick Links</h2>
+          <ul>
+            <li>
+              <Link to="/" className="footer-link">
+                Home
+              </Link>
+            </li>
+            <li>
+              <Link to="/Aboutus" className="footer-link">
+                About Us
+              </Link>
+            </li>
+            <li>
+              <Link to="/b2bpartner" className="footer-link">
+                B2BPartner
+              </Link>
+            </li>
+            <li>
+              <Link to="/sales" className="footer-link">
+                Individual Sales
+              </Link>
+            </li>
+        
+            <li>
+              <Link to="/pricing" className="footer-link">
+                Pricing
+              </Link>
+            </li>
+            <li>
+              <Link to="/contact" className="footer-link">
+                Contact
+              </Link>
+            </li>
+            <li>
+              <Link to="/career" className="footer-link">
+                Career
+              </Link>
+            </li>
+          </ul>
+        </div>
+{/* Quick Links */}
+
         <div className="footer-section">
           <div className="footer-icon">
             {/* <span className="orange-text">✦</span> */}
@@ -157,12 +212,15 @@ const Footer = () => {
           <h2 className="blue-text">Connect With Us</h2>
           <br />
           <p>
-            <a href="tel:+919112113322" className="blue-text">
-              <CgPhone style={{ fontSize: "25px" }} /> +91 911 211 3322 <br />{" "}
-            </a>
-            <a className="blue-text">
-              <CgMail style={{ fontSize: "25px" }} /> info@ubsbill.com
-            </a>
+            <ul>
+              <li className="blue-text">
+                <CgPhone style={{ fontSize: "20px" }} /> +91 911 211 3322 <br />{" "}
+              </li>
+              <br />
+              <li className="blue-text">
+                <CgMail style={{ fontSize: "20px" }} /> info@ubsbill.com
+              </li>
+            </ul>
           </p>
           <br /> <br /> <br /> <br />
           <div className="social-icons">
