@@ -32,7 +32,7 @@ const Pricing = () => {
               <li>Technical Support 24X7</li>
             </ul>
             <p className="price">₹19,999*</p>
-            <p className="note">First year/per outlet charges *including GST</p>
+            <p className="note">First year/per outlet charges  *including GST</p>
             <button className="pricing-button">Pay Now</button>
           </div>
 
