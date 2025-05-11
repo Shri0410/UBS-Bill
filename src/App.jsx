@@ -29,45 +29,45 @@ import LMS from "./Components/Outlets/LMS";
 import Sales from "./Components/Associate/sales";
 import B2BPartner from "./Components/Associate/b2bpartner";
 import Pricing from "./Components/Pricing";
+import ScrollToTop from "./ScrollToTop";
 
 function App() {
-
   return (
     <>
       {/* Navbar */}
       <NavPage />
-
+      <ScrollToTop />
       <Routes>
-        <Route exact path="/" element={<Home />} />
-        <Route exact path="/Aboutus" element={<Aboutus />} />
-        <Route exact path="/Contact" element={<Contact />} />
-        <Route exact path="/Footer" element={<Footer />} />
-        <Route exact path="/enquiry" element={<EnquiryPopup />} />
-        <Route exact path="/courseinquiry" element={<CourseEnquiry />} />
-        <Route exact path="/restpos" element={<RestaurantPOS />} />
-        <Route exact path="/UBSBill" element={<UBSBill />} />
-        <Route exact path="/career" element={<Career />} />
-        <Route exact path="/sales" element={<Sales />} />
-        <Route exact path="/b2bpartner" element={<B2BPartner />} />
-        <Route exact path="/ubsbill" element={<UBSBill />} />
-        <Route exact path="/pricing" element={<Pricing />} />
+          <Route exact path="/" element={<Home />} />
+          <Route exact path="/Aboutus" element={<Aboutus />} />
+          <Route exact path="/Contact" element={<Contact />} />
+          <Route exact path="/Footer" element={<Footer />} />
+          <Route exact path="/enquiry" element={<EnquiryPopup />} />
+          <Route exact path="/courseinquiry" element={<CourseEnquiry />} />
+          <Route exact path="/restpos" element={<RestaurantPOS />} />
+          <Route exact path="/UBSBill" element={<UBSBill />} />
+          <Route exact path="/career" element={<Career />} />
+          <Route exact path="/sales" element={<Sales />} />
+          <Route exact path="/b2bpartner" element={<B2BPartner />} />
+          <Route exact path="/ubsbill" element={<UBSBill />} />
+          <Route exact path="/pricing" element={<Pricing />} />
 
-        {/* Products */}
-        <Route exact path="/restpos" element={<RestaurantPOS />} />
-        <Route exact path="/retailpos" element={<RetailPOS />} />
-        <Route exact path="/lms" element={<LMS />} />
-        {/* Outlet */}
-        <Route exact path="/qsr" element={<Qsr />} />
-        <Route exact path="/cloudkitchen" element={<CloudKitchen />} />
-        <Route exact path="/fc" element={<FoodCourt />} />
-        <Route exact path="/foodchain" element={<FoodChain />} />
-        <Route exact path="/fow" element={<Fow />} />
-        <Route exact path="/i&d" element={<Icecreame />} />
-        <Route exact path="/juicery" element={<Juicery />} />
-        <Route exact path="/bakery" element={<Bakery />} />
-        <Route exact path="/rest" element={<Restaurant />} />
-        <Route exact path="/cafe" element={<Cafe />} />
-        <Route exact path="/hotel" element={<Hotel />} />
+          {/* Products */}
+          <Route exact path="/restpos" element={<RestaurantPOS />} />
+          <Route exact path="/retailpos" element={<RetailPOS />} />
+          <Route exact path="/lms" element={<LMS />} />
+          {/* Outlet */}
+          <Route exact path="/qsr" element={<Qsr />} />
+          <Route exact path="/cloudkitchen" element={<CloudKitchen />} />
+          <Route exact path="/fc" element={<FoodCourt />} />
+          <Route exact path="/foodchain" element={<FoodChain />} />
+          <Route exact path="/fow" element={<Fow />} />
+          <Route exact path="/i&d" element={<Icecreame />} />
+          <Route exact path="/juicery" element={<Juicery />} />
+          <Route exact path="/bakery" element={<Bakery />} />
+          <Route exact path="/rest" element={<Restaurant />} />
+          <Route exact path="/cafe" element={<Cafe />} />
+          <Route exact path="/hotel" element={<Hotel />} />
       </Routes>
 
       {/* Floating Button Apply */}
