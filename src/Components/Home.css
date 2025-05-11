@@ -537,21 +537,20 @@
 
 .partners-track {
   display: flex;
-  gap: 20px;
+  gap: 15px;
   width: calc(250px * 16);
   animation: scroll 30s linear infinite;
 }
 
 .partner-card {
   flex: 0 0 auto;
-  width: 120px;
-  height: 120px;
+  width: 170px;
+  height: 110px;
   display: flex;
   align-items: center;
   justify-content: center;
   background: white;
   border-radius: 10px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
 }
 
 .partner-card img {
@@ -679,7 +678,6 @@
   justify-content: center;
   background: white;
   border-radius: 10px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
 }
 
 .client-card img {
@@ -778,9 +776,9 @@
   display: flex;
   width: 100%;
   max-width: 1440px;
-  background-color: #fff;
+  background-color: white;
   border-radius: 12px;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  /*box-shadow: 0 0px 0px rgba(0, 0, 0, 0);*/
   overflow: hidden;
   padding: 30px;
   gap: 40px;
@@ -803,7 +801,8 @@
 .demo-form {
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 10px;
+  margin-right: 20px;
 }
 
 .demo-form input,
@@ -869,7 +868,7 @@
 }
 
 .image-container img {
-  max-width: 85%;
+  max-width: 95%;
   height: auto;
 }
 
