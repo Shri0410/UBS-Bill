@@ -5,116 +5,161 @@
     text-align: center;
   }
   
-  .pricing-title {
-    font-size: 2.2rem;
-    font-weight: bold;
-    margin-bottom: 15px;
-    color: #144c2f;
+  /*Highlight Section*/
+  .highlights-section {
+  background: linear-gradient(rgba(65, 65, 65, 0.3), rgba(127, 127, 127, 0.3)),
+    url("/src/assets/billing2.jpg") fixed center center;
+  background-size: cover;
+  color: white;
+  padding: 45px 40px;
+}
+
+.highlights-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0px;
+}
+
+.highlight-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.highlight-text h2 {
+  font-size: 45px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.highlight-subtitle {
+  font-size: 20px;
+}
+
+/*Pricing Container */
+.pricing-section {
+  padding: 30px 20px;
+  background-color: white;
+  font-family: 'Segoe UI', sans-serif;
+  max-width: 1400px; /* Increased width */
+  margin: 0 auto;
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.pricing-header h2 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 2px;
+}
+
+.pricing-header p {
+  font-size: 1rem;
+  color: #666;
+}
+
+.pricing-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.pricing-column {
+  flex: 1 1 45%;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 280px;
+  background-color: #f9f9f9; /* Optional: soft background for clarity */
+}
+
+.pricing-column h3 {
+  font-size: 1.6rem;
+  color: #23b3bb;
+  margin-bottom: 20px;
+}
+
+.pricing-column ul {
+  text-align: left;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.pricing-column li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+.pricing-column li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: green;
+  font-weight: bold;
+}
+
+.price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 5px;
+}
+
+.note {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.pricing-button {
+  padding: 10px 25px;
+  border: none; /* Removed border */
+  background-color: #ffffff;
+  color: black;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid #23b3bb; /* optional if you want a border before hover */
+}
+
+.pricing-button:hover {
+  background-color: #28a745; /* Bootstrap success color */
+  color: white;
+  border-color: #28a745;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .pricing-columns {
+    flex-direction: column;
+    align-items: center;
   }
-  
-  .pricing-subtitle {
-    font-size: 1.1rem;
-    color: #555;
-    margin-bottom: 50px;
-    max-width: 700px;
-    margin-left: auto;
-    margin-right: auto;
+
+  .pricing-column {
+    flex: 1 1 100%;
+    max-width: 100%;
   }
-  
-  .pricing-container {
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    gap: 30px;
-    flex-wrap: wrap;
-    margin-bottom: 50px;
-    max-width: 1200px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-  
-  .pricing-card {
-    background-color: #23b3bb;
-    color: white;
-    padding: 35px 30px;
-    border-radius: 15px;
-    width: 100%;
-    max-width: 380px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-    text-align: left;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    flex: 1;
-    min-width: 300px;
-  }
-  
-  .pricing-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
-  }
-  
-  .pricing-card.highlight {
-    background-color: #144c2f;
-    position: relative;
-  }
-  
-  .pricing-card.highlight::before {
-    content: "Popular";
-    position: absolute;
-    top: -12px;
-    right: 20px;
-    background-color: #ffc107;
-    color: #333;
-    padding: 5px 15px;
-    border-radius: 20px;
-    font-size: 0.8rem;
-    font-weight: bold;
-  }
-  
-  .pricing-card h3 {
-    font-size: 1.6rem;
-    margin-bottom: 15px;
-    color: #ffffff;
-  }
-  
-  .price {
-    font-size: 2rem;
-    font-weight: bold;
-    margin: 15px 0;
-  }
-  
-  .renewal {
-    font-size: 0.9rem;
-    color: rgba(255, 255, 255, 0.8);
-    margin-bottom: 25px;
-  }
-  
-  .pricing-card ul {
-    padding-left: 20px;
-    list-style-type: none;
-    margin-bottom: 25px;
-  }
-  
-  .pricing-card ul li {
-    font-size: 1rem;
-    margin-bottom: 10px;
-    position: relative;
-    padding-left: 25px;
-  }
-  
-  .pricing-card ul li::before {
-    content: "✓";
-    position: absolute;
-    left: 0;
-    color: #fff;
-    font-weight: bold;
-  }
-  
+}
+
+
+
+
   /* Contact Form */
   .contact-page {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 60px 20px;
+    padding: 20px 20px;
     background-color: #fff;
     font-family: 'Poppins', sans-serif;
   }
