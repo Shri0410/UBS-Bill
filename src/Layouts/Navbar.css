@@ -56,7 +56,7 @@
   .nav-links a , .courses{
     text-decoration: none;
     color: #212121;
-    /* font-weight: bold; */
+    font-weight: 750;
     transition: 0.3s;
   }
   
