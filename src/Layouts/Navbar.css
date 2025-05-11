@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap');
 /* Navbar Container */
 .navbar {
+  border-radius: 0;
   color: #212121;
   position: fixed;
   top: 0;
