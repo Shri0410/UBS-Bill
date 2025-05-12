@@ -8,6 +8,7 @@ import Products from "../Components/Product";
 import Outlettype from "../Components/Outlettype";
 import Resource from "../Components/Resourse";
 import AssociateDrop from "../Components/AssociateDrop";
+import { CgArrowDown, CgChevronDown, CgMoveDown, CgPushDown } from "react-icons/cg";
 
 const NavPage = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -25,11 +26,7 @@ const NavPage = () => {
             className="logo-text-wrapper"
             onClick={() => window.location.reload()}
           >
-            <img
-              src={Logo}
-              alt="logo"
-              className="img-fluid-logo logo"
-            />
+            <img src={Logo} alt="logo" className="img-fluid-logo logo" />
           </div>
 
           <ul className={`nav-links ${isOpen ? "open" : ""}`}>
@@ -37,7 +34,10 @@ const NavPage = () => {
               <Link to="/">Home</Link>
             </li>
             <li className="nav-item">
-              <span className="courses">Products</span>
+              <span className="courses">
+                Products 
+                <CgChevronDown style={{ color: "black" }} />
+              </span>
 
               {/* {showCourses && ( */}
               <div className="course-dropdown active">
@@ -47,7 +47,10 @@ const NavPage = () => {
             </li>
 
             <li className="nav-item">
-              <span className="courses">Outlet Type</span>
+              <span className="courses">Outlet Type
+                <CgChevronDown style={{ color: "black" }} />
+                
+              </span>
 
               {/* {showCourses && ( */}
               <div className="course-dropdown active">
@@ -59,7 +62,9 @@ const NavPage = () => {
               <Link to="/pricing">Pricing</Link>
             </li>
             <li className="nav-item">
-              <span className="courses">Associate</span>
+              <span className="courses">Associate
+                <CgChevronDown style={{ color: "black" }} />
+              </span>
 
               {/* {showCourses && ( */}
               <div className="course-dropdown active">
@@ -71,7 +76,9 @@ const NavPage = () => {
               <Link to="/ubsbill">UBS Cart</Link>
             </li>
             <li className="nav-item">
-              <span className="courses">Resources</span>
+              <span className="courses">Resources
+                <CgChevronDown style={{ color: "black" }} />
+              </span>
 
               {/* {showCourses && ( */}
               <div className="course-dropdown active">

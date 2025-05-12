@@ -853,6 +853,28 @@
   margin-top: 10px;
 }
 
+
+.demo-form button {
+  padding: 10px 25px;
+  border: none; /* Removed border */
+  background-color: #ffffff;
+  color: black;
+  width: max-content;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid #000000; /* optional if you want a border before hover */
+}
+
+.demo-form button:hover {
+  background-color: #28a745; /* Bootstrap success color */
+  color: white;
+  border-color: #28a745;
+}
+/* 
+
+
 .demo-form button {
   background-color: #144c2f;
   color: #fff;
@@ -867,7 +889,7 @@
 
 .demo-form button:hover {
   background-color: #0f3d25;
-}
+} */
 
 /* Right Image Section */
 .image-container {

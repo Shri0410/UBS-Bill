@@ -122,33 +122,33 @@ const Footer = () => {
           <h2 className="blue-text">Legel</h2>
           <ul>
             <li>
-              <Link to="/" className="footer-link">
+              <Link to="/mission" className="footer-link">
                 Mission
               </Link>
             </li>
             <li>
-              <Link to="/Aboutus" className="footer-link">
+              <Link to="/vision" className="footer-link">
                 Vision
               </Link>
             </li>
             <li>
-              <Link to="/b2bpartner" className="footer-link">
+              <Link to="/privacy" className="footer-link">
                 Privacy Policy
               </Link>
             </li>
             <li>
-              <Link to="/sales" className="footer-link">
+              <Link to="/terms" className="footer-link">
                 Terms & Conditions
               </Link>
             </li>
         
             <li>
-              <Link to="/pricing" className="footer-link">
+              <Link to="/return" className="footer-link">
                 Return Policy
               </Link>
             </li>
             <li>
-              <Link to="/contact" className="footer-link">
+              <Link to="/" className="footer-link">
                 Landing Page
               </Link>
             </li>
