@@ -6,7 +6,7 @@
   }
   
   /*Highlight Section*/
-  .highlights-section {
+  .highlights-section2 {
   background: linear-gradient(rgba(65, 65, 65, 0.3), rgba(127, 127, 127, 0.3)),
     url("/src/assets/billing2.jpg") fixed center center;
   background-size: cover;
@@ -58,25 +58,33 @@
   margin-bottom: 2px;
 }
 
-.pricing-header p {
-  font-size: 1rem;
-  color: #666;
-}
-
 .pricing-columns {
   display: flex;
-  flex-wrap: wrap;
   justify-content: space-between;
+  align-items: center;
   gap: 30px;
+  min-height: 500px; /* Helps align content in both columns */
 }
 
 .pricing-column {
   flex: 1 1 45%;
-  padding: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f9f9f9;
   border-radius: 10px;
-  text-align: center;
+  padding: 25px;
   min-width: 280px;
-  background-color: #f9f9f9; /* Optional: soft background for clarity */
+  text-align: center;
+  border: 2px solid #ccc; /* ✅ Added border */
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05); /* Optional: soft shadow for nicer appearance */
+}
+
+.pricing-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 
 .pricing-column h3 {
@@ -122,21 +130,21 @@
 
 .pricing-button {
   padding: 10px 25px;
-  border: none; /* Removed border */
   background-color: #ffffff;
   color: black;
   border-radius: 6px;
   font-size: 1rem;
   cursor: pointer;
   transition: all 0.3s ease;
-  border: 2px solid #23b3bb; /* optional if you want a border before hover */
+  border: 2px solid #23b3bb;
 }
 
 .pricing-button:hover {
-  background-color: #28a745; /* Bootstrap success color */
+  background-color: #28a745;
   color: white;
   border-color: #28a745;
 }
+
 
 /* Responsive Design */
 @media (max-width: 768px) {
