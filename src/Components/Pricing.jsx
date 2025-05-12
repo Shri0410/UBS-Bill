@@ -1,6 +1,6 @@
 import React from 'react';
 import './Pricing.css';
-import demoImage from "../assets/demo-image.jpg"
+import demoImage from "../assets/demo-image.png"
 const Pricing = () => {
   return (
     <div className="pricing-page">
