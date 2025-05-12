@@ -30,6 +30,11 @@ import Sales from "./Components/Associate/sales";
 import B2BPartner from "./Components/Associate/b2bpartner";
 import Pricing from "./Components/Pricing";
 import ScrollToTop from "./ScrollToTop";
+import Vision from "./Components/Vision";
+import Mission from "./Components/Mission";
+import Privacy from "./Components/Legel/Privacy";
+import Terms from "./Components/Legel/Terms";
+import Return from "./Components/Legel/Return";
 
 function App() {
   return (
@@ -68,6 +73,11 @@ function App() {
           <Route exact path="/rest" element={<Restaurant />} />
           <Route exact path="/cafe" element={<Cafe />} />
           <Route exact path="/hotel" element={<Hotel />} />
+          <Route exact path="/mission" element={<Mission />} />
+          <Route exact path="/vision" element={<Vision />} />
+          <Route exact path="/privacy" element={<Privacy />} />
+          <Route exact path="/terms" element={<Terms />} />
+          <Route exact path="/return" element={<Return />} />
       </Routes>
 
       {/* Floating Button Apply */}
