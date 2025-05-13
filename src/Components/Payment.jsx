@@ -10,8 +10,8 @@ const BillingForm = () => {
     city: "",
     state: "",
     pinCode: "",
-    restaurantName: "",
-    restaurantAddress: "",
+    restName: "",
+    restAdd: "",
     gst: "",
     discountCode: "",
     countryCode: "+91"
@@ -79,8 +79,8 @@ const BillingForm = () => {
               
 
               <input type="email" name="email" placeholder="Email" value={formData.email} onChange={(e) => restrictInput(e, "normal")} required />
-              <input type="text" name="restaurantName" placeholder="Restaurant Name" value={formData.restaurantName} onChange={(e) => restrictInput(e, "normal")} required />
-              <input type="text" name="restaurantAddress" placeholder="Restaurant Address" value={formData.restaurantAddress} onChange={(e) => restrictInput(e, "normal")} required />
+              <input type="text" name="restName" placeholder="Restaurant Name" value={formData.restName} onChange={(e) => restrictInput(e, "normal")} required />
+              <input type="text" name="restAdd" placeholder="Restaurant Address" value={formData.restAdd} onChange={(e) => restrictInput(e, "normal")} required />
               <input type="text" name="city" placeholder="City" value={formData.city} onChange={(e) => restrictInput(e, "letters")} required />
               <input type="text" name="state" placeholder="State" value={formData.state} onChange={(e) => restrictInput(e, "letters")} required />
               <input type="text" name="pinCode" placeholder="Pin Code" value={formData.pinCode} onChange={(e) => restrictInput(e, "digits")} required />
@@ -95,7 +95,7 @@ const BillingForm = () => {
         <div className="popup-overlay">
           <div className="popup-box">
             <div className="popup-header">
-              <button className="back-button" onClick={handleBack}>← Back</button>
+              <button className="back-button" onClick={handleBack}>←</button>
             </div>
 
             <div className="popup-content">
@@ -103,8 +103,8 @@ const BillingForm = () => {
               <p><strong>Name:</strong> {formData.firstName} {formData.lastName}</p>
               <p><strong>Phone:</strong> {formData.countryCode} {formData.phone}</p>
               <p><strong>Email:</strong> {formData.email}</p>
-              <p><strong>Restaurant:</strong> {formData.restaurantName}</p>
-              <p><strong>Address:</strong> {formData.restaurantAddress}</p>
+              <p><strong>Restaurant:</strong> {formData.restName}</p>
+              <p><strong>Address:</strong> {formData.restAdd}</p>
               <p><strong>City/State:</strong> {formData.city}, {formData.state}</p>
               <p><strong>Pin Code:</strong> {formData.pinCode}</p>
               {formData.gst && <p><strong>GST:</strong> {formData.gst}</p>}
