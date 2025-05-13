@@ -32,10 +32,10 @@ import Pricing from "./Components/Pricing";
 import ScrollToTop from "./ScrollToTop";
 import Vision from "./Components/Vision";
 import Mission from "./Components/Mission";
-import Privacy from "./Components/Legel/Privacy";
 import Terms from "./Components/Legel/Terms";
 import Return from "./Components/Legel/Return";
 import Payment from "./Components/Payment";
+import Privacy from "./Components/PrivacyPolicy";
 
 function App() {
   return (
