@@ -1,97 +1,107 @@
-import React from 'react';
+import React, { useState } from 'react';
 import './Pricing.css';
-import demoImage from "../assets/demo-image.png"
+import demoImage from "../assets/demo-image.png";
+import BillingForm from './Payment'; // Import the popup component
+
 const Pricing = () => {
-  
+  const [showPaymentPopup, setShowPaymentPopup] = useState(false);
+
+  const handleOpenPopup = () => {
+    setShowPaymentPopup(true);
+  };
+
+  const handleClosePopup = () => {
+    setShowPaymentPopup(false);
+  };
+
   return (
     <div className="pricing-page">
-
       <div className="highlights-section2">
-          <div className="highlights-container">
-            <div className="highlight-text">
-              <h2>We want your restaurant to be profitable</h2>
-              <p className="highlight-subtitle">Flexible and affordable pricing. Made for every growing business.</p>
+        <div className="highlights-container">
+          <div className="highlight-text">
+            <h2>We want your restaurant to be profitable</h2>
+            <p className="highlight-subtitle">Flexible and affordable pricing. Made for every growing business.</p>
+          </div>
+        </div>
+      </div>
+
+      <div className="pricing-section">
+        <div className="pricing-header">
+          <h2>Our Pricing</h2>
+        </div>
+
+        <div className="pricing-columns">
+          <div className="pricing-column">
+            <div className="pricing-content">
+              <h3>First Year</h3>
+              <ul>
+                <li>KOT Based Billing</li>
+                <li>Quick Billing</li>
+                <li>Cloud-based Billing</li>
+                <li>Menu Management</li>
+                <li>Inventory Management</li>
+                <li>Mobile, Tablet, Desktop Support</li>
+                <li>Technical Support 24X7</li>
+              </ul>
+              <p className="price">₹19,999*</p>
+              <p className="note">First year/per outlet charges *including GST</p>
+              <button className="pricing-button" onClick={handleOpenPopup}>Pay Now</button>
+            </div>
+          </div>
+
+          <div className="pricing-column">
+            <div className="pricing-content">
+              <h3>Annual Renewal</h3>
+              <ul>
+                <li>KOT Based Billing</li>
+                <li>Quick Billing</li>
+                <li>Cloud-based Billing</li>
+                <li>Menu Management</li>
+                <li>Inventory Management</li>
+                <li>Mobile, Tablet, Desktop Support</li>
+                <li>Technical Support 24X7</li>
+              </ul>
+              <p className="price">₹7,499*</p>
+              <p className="note">Year/per outlet charges for renewal *including GST</p>
+              <button className="pricing-button">Renew</button>
             </div>
           </div>
         </div>
+      </div>
 
-        <div className="pricing-section">
-          <div className="pricing-header">
-            <h2>Our Pricing</h2>
+      <div className="contact-page">
+        <div className="con-container">
+          <div className="form-container">
+            <h3 className="form-heading">Request Free Demo</h3>
+            <form className="demo-form">
+              <input type="text" placeholder="Restaurant Name" required />
+              <input type="text" placeholder="Owner Name" required />
+              <input type="email" placeholder="Email" required />
+
+              <div className="mobile-group">
+                <select required>
+                  <option value="+91">INDIA (+91)</option>
+                  <option value="+1">USA (+1)</option>
+                  <option value="+44">UK (+44)</option>
+                </select>
+                <input type="tel" placeholder="Owner Mobile" required />
+              </div>
+
+              <input type="text" placeholder="Enter city" required />
+              <input type="text" placeholder="Enter Address" required />
+
+              <button type="submit">Submit</button>
+            </form>
           </div>
 
-          <div className="pricing-columns">
-            <div className="pricing-column">
-              <div className="pricing-content">
-                <h3>First Year</h3>
-                <ul>
-                  <li>KOT Based Billing</li>
-                  <li>Quick Billing</li>
-                  <li>Cloud-based Billing</li>
-                  <li>Menu Management</li>
-                  <li>Inventory Management</li>
-                  <li>Mobile, Tablet, Desktop Support</li>
-                  <li>Technical Support 24X7</li>
-                </ul>
-                <p className="price">₹19,999*</p>
-                <p className="note">First year/per outlet charges *including GST</p>
-                <button className="pricing-button" >Pay Now</button>
-              </div>
-            </div>
-
-            <div className="pricing-column">
-              <div className="pricing-content">
-                <h3>Annual Renewal</h3>
-                <ul>
-                  <li>KOT Based Billing</li>
-                  <li>Quick Billing</li>
-                  <li>Cloud-based Billing</li>
-                  <li>Menu Management</li>
-                  <li>Inventory Management</li>
-                  <li>Mobile, Tablet, Desktop Support</li>
-                  <li>Technical Support 24X7</li>
-                </ul>
-                <p className="price">₹7,499*</p>
-                <p className="note">Year/per outlet charges for renewal *including GST</p>
-                <button className="pricing-button">Renew</button>
-              </div>
-            </div>
+          <div className="image-container">
+            <img src={demoImage} alt="Request Demo" />
           </div>
         </div>
+      </div>
 
-
-       <div className="contact-page">
-              <div className="con-container">
-                {/* Left Form Section */}
-                <div className="form-container">
-                <h3 className="form-heading">Request Free Demo</h3> {/* Added heading */}
-                  <form className="demo-form">
-                    <input type="text" placeholder="Restaurant Name" required />
-                    <input type="text" placeholder="Owner Name" required />
-                    <input type="email" placeholder="Email" required />
-        
-                    <div className="mobile-group">
-                      <select required>
-                        <option value="+91">INDIA (+91)</option>
-                        <option value="+1">USA (+1)</option>
-                        <option value="+44">UK (+44)</option>
-                      </select>
-                      <input type="tel" placeholder="Owner Mobile" required />
-                    </div>
-        
-                    <input type="text" placeholder="Enter city" required />
-                    <input type="text" placeholder="Enter Address" required />
-        
-                    <button type="submit">Submit</button>
-                  </form>
-                </div>
-        
-                {/* Right Side Image & Text */}
-                <div className="image-container">
-                  <img src={demoImage} alt="Request Demo" />
-                </div>
-              </div>
-            </div>
+      {/* Payment Popup Component */}
+      <BillingForm open={showPaymentPopup} onClose={handleClosePopup} />
     </div>
   );
 };
