@@ -1,5 +1,5 @@
 .pricing-page {
-    padding: 60px 20px;
+    padding: 60px 0px;
     font-family: 'Poppins', sans-serif;
     background-color: #f9f9f9;
     text-align: center;
@@ -7,11 +7,12 @@
   
   /*Highlight Section*/
   .highlights-section2 {
-  background: linear-gradient(rgba(65, 65, 65, 0.3), rgba(127, 127, 127, 0.3)),
+  background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
     url("/src/assets/billing2.jpg") fixed center center;
   background-size: cover;
+  width: 100%;
   color: white;
-  padding: 45px 40px;
+  padding: 50px 20px;
 }
 
 .highlights-container {
@@ -25,6 +26,7 @@
 
 .highlight-text {
   flex: 1;
+  margin-top: 10px;
   min-width: 300px;
 }
 

@@ -1,9 +1,8 @@
 .billing-form-page {
   display: flex;
-  justify-content: center;
-  width: 1200px;
-  align-items: center;
-  min-height: 100vh; /* Ensure it takes full screen height */
+  justify-content: center;  /* Centers content horizontally */
+  align-items: center;  /* Centers content vertically */
+  min-height: 100vh;  /* Takes full viewport height */
   padding: 60px 20px;
   background-color: #fff;
   font-family: "Poppins", sans-serif;
@@ -11,20 +10,15 @@
 
 .billing-form-container {
   width: 100%;
-  max-width: 1440px;
+  max-width: 800px;  /* Adjusted to make the form more narrow */
   background-color: white;
   border-radius: 12px;
   box-shadow: 0 0px 0px rgba(0, 0, 0, 0) !important;
   overflow: hidden;
   padding: 20px;
-  gap: 40px;
-  flex-wrap: wrap;
-}
-
-.billing-form-left {
-  flex: 1;
-  margin-left: 80px;
-  min-width: 500px;
+  display: flex;
+  flex-direction: column;  /* Stack form elements vertically */
+  justify-content: flex-start;  /* Ensure content starts from the top */
 }
 
 .billing-form-heading {
@@ -33,15 +27,13 @@
   color: #1d1d1d;
   margin-bottom: 20px;
   text-align: center;
+  padding-top: 20px;
 }
 
 .billing-form {
-  justify-self: center;
-  width: 500px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  margin-right: 20px;
+  gap: 20px;  /* Add space between form elements */
 }
 
 .billing-form input,
@@ -62,19 +54,6 @@
   background-color: #fff;
 }
 
-.billing-mobile-group {
-  display: flex;
-  gap: 10px;
-}
-
-.billing-mobile-group select {
-  flex: 1;
-}
-
-.billing-mobile-group input {
-  flex: 2;
-}
-
 .billing-form button {
   padding: 10px 25px;
   border: none;
@@ -92,4 +71,112 @@
   background-color: #28a745;
   color: white;
   border-color: #28a745;
+}
+
+.error {
+  color: red;
+  font-size: 0.85rem;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .billing-form-container {
+    padding: 15px;  /* Adjust padding for smaller screens */
+  }
+
+  .billing-form {
+    width: 100%;  /* Make the form take up full width */
+  }
+
+  .billing-form input,
+  .billing-form select {
+    font-size: 0.9rem;  /* Smaller input font for mobile */
+    padding: 12px 14px;  /* Adjust padding for smaller devices */
+  }
+
+  .billing-form button {
+    width: 100%;  /* Make the button full width on smaller screens */
+    padding: 12px;
+  }
+}
+/* Popup Styles */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup-box {
+  background: white;
+  width: 400px;
+  border-radius: 8px;
+  padding: 20px;
+  position: relative;
+}
+
+.popup-header {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.back-button {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #007bff;
+  cursor: pointer;
+}
+
+.popup-content {
+  padding: 10px 0;
+}
+
+.popup-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.edit-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Media Query for Responsiveness */
+@media (max-width: 768px) {
+  .billing-form-container {
+    padding: 15px;  /* Adjust padding for smaller screens */
+  }
+
+  .billing-form-left {
+    min-width: 100%;
+    margin: 0 auto;  /* Center content */
+  }
+
+  .billing-form {
+    width: 100%;  /* Make the form take up full width */
+  }
+
+  .billing-form input,
+  .billing-form select {
+    font-size: 0.9rem;  /* Smaller input font for mobile */
+    padding: 12px 14px;  /* Adjust padding for smaller devices */
+  }
+
+  .billing-form button {
+    width: 100%;  /* Make the button full width on smaller screens */
+    padding: 12px;
+  }
 }
