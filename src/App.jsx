@@ -35,6 +35,7 @@ import Mission from "./Components/Mission";
 import Privacy from "./Components/Legel/Privacy";
 import Terms from "./Components/Legel/Terms";
 import Return from "./Components/Legel/Return";
+import Payment from "./Components/Payment";
 
 function App() {
   return (
@@ -78,6 +79,7 @@ function App() {
           <Route exact path="/privacy" element={<Privacy />} />
           <Route exact path="/terms" element={<Terms />} />
           <Route exact path="/return" element={<Return />} />
+          <Route exact path="/payment" element={<Payment />} />
       </Routes>
 
       {/* Floating Button Apply */}
