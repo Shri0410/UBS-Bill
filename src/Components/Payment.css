@@ -15,7 +15,7 @@
   border-radius: 12px;
   box-shadow: 0 0px 0px rgba(0, 0, 0, 0) !important;
   overflow: hidden;
-  padding: 20px;
+  padding: 10px;
   display: flex;
   flex-direction: column;  /* Stack form elements vertically */
   justify-content: flex-start;  /* Ensure content starts from the top */
@@ -33,7 +33,7 @@
 .billing-form {
   display: flex;
   flex-direction: column;
-  gap: 20px;  /* Add space between form elements */
+  gap: 5px;  /* Add space between form elements */
 }
 
 .billing-form input,
@@ -116,19 +116,52 @@
   justify-content: center;
   align-items: center;
   z-index: 999;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto; /* Ensures full page scroll if needed */
 }
 
 .popup-box {
   background: white;
-  width: 400px;
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
   border-radius: 8px;
   padding: 20px;
   position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
 }
-
 .popup-header {
   display: flex;
-  justify-content: flex-start;
+  align-items: center;
+  justify-content: flex-start; /* Align everything to the left */
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+
+.popup-content {
+  padding: 10px 0;
+}
+
+.popup-title {
+  text-align: center;
+  font-weight: 600;
+  margin: 5px 0 15px;
+  font-size: 1.2rem;
+}
+
+.billing-form input,
+.billing-form select {
+  padding: 12px;
+  font-size: 1rem;
+}
+
+.popup-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
 }
 
 .back-button {
@@ -137,24 +170,40 @@
   font-size: 16px;
   color: #007bff;
   cursor: pointer;
+  padding: 0;
+  margin-bottom: 10px;
+  display: inline-block;
+  text-align: left; /* Ensures it's not centered inside a flex container */
 }
 
-.popup-content {
-  padding: 10px 0;
-}
-
-.popup-footer {
-  display: flex;
-  justify-content: flex-end;
-}
-
-.edit-button {
-  background-color: #007bff;
+.next-button {
+  padding: 14px 28px;         /* Bigger button */
+  font-size: 18px;            /* Larger text */
+  background-color: #007BFF;  /* Customize as needed */
   color: white;
   border: none;
-  padding: 8px 16px;
-  border-radius: 5px;
+  border-radius: 6px;
   cursor: pointer;
+  margin-top: 20px;
+  align-self: flex-end;       /* Aligns to right inside flex column */
+}
+
+.next-button:hover {
+  background-color: #28a745;
+}
+
+
+/* Responsive Popup */
+@media (max-width: 768px) {
+  .popup-box {
+    max-width: 95%;
+    max-height: 95vh;
+    padding: 15px;
+  }
+
+  .popup-title {
+    font-size: 1rem;
+  }
 }
 
 /* Media Query for Responsiveness */
@@ -183,3 +232,39 @@
     padding: 12px;
   }
 }
+
+.billing-summary-box {
+  border: 2px solid #000;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+  background-color: #f9f9f9;
+  position: relative;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #333;
+    text-align: left; /* ✅ Ensures all text is aligned to the left */
+}
+
+.billing-summary-box p {
+  margin: 8px 0;
+}
+
+.billing-summary-box .edit-button {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  background-color: white;
+  color: black;
+  border: 1px solid black;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.billing-summary-box .edit-button:hover {
+  background-color: #28a745;
+  color: white;
+}
+
