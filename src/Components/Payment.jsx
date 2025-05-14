@@ -2,9 +2,7 @@ import React, { useState } from "react";
 import "./Payment.css";
 
 const BillingForm = ({ open, onClose }) => {
-  if (!open) return null; // 🔹 Do not render if not open
-
-  // eslint-disable-next-line react-hooks/rules-of-hooks
+  // ✅ Hooks must be at the top level
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -20,8 +18,29 @@ const BillingForm = ({ open, onClose }) => {
     countryCode: "+91",
   });
 
-  // eslint-disable-next-line react-hooks/rules-of-hooks
   const [showPopup, setShowPopup] = useState(false);
+
+  // ✅ Only return null AFTER hooks
+  if (!open) return null;
+
+  const handlePayment = async () => {
+    try {
+      const response = await fetch("http://localhost:8080/api/payment/pay", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ amount: 10000, userId: "123" }),
+      });
+
+      if (!response.ok) {
+        throw new Error("Payment failed");
+      }
+
+      alert("Payment successful!");
+    } catch (error) {
+      console.error("Payment error:", error);
+      alert("Payment failed. Please try again.");
+    }
+  };
 
   const restrictInput = (e, type) => {
     const { name, value } = e.target;
@@ -47,13 +66,8 @@ const BillingForm = ({ open, onClose }) => {
     setShowPopup(true);
   };
 
-  const handleBack = () => {
-    setShowPopup(false);
-  };
-
-  const handleEdit = () => {
-    setShowPopup(false);
-  };
+  const handleBack = () => setShowPopup(false);
+  const handleEdit = () => setShowPopup(false);
 
   return (
     <div className="popup-overlay">
@@ -61,7 +75,7 @@ const BillingForm = ({ open, onClose }) => {
         {!showPopup ? (
           <div>
             <div className="popup-header">
-              <button className="back-button" onClick={onClose}>← Back</button><br></br>
+              <button className="back-button" onClick={onClose}>← Back</button>
               <h2 className="billing-form-heading" style={{ paddingTop: "0", textAlign: "left" }}>
                 Secure Payment
               </h2>
@@ -91,22 +105,23 @@ const BillingForm = ({ open, onClose }) => {
           </div>
         ) : (
           <>
-        <div className="popup-header">
-          <button className="back-button" onClick={handleBack}>← Back</button>
-          <h3 className="popup-title">Payment</h3>
-        </div>
-
-        <div className="billing-summary-box">
-          <p><strong>Billing Information</strong></p>
-          <p>{formData.firstName} {formData.lastName}</p>
-          <p>{formData.restAdd}</p>
-          <p>{formData.pinCode}</p>
-          <p>{formData.restName}</p>
-          {formData.gst && <p>GST No: <strong>{formData.gst}</strong></p>}
-
-          <button className="edit-button" onClick={handleEdit}>Edit</button>
-        </div>
-</>
+            <div className="popup-header">
+              <button className="back-button" onClick={handleBack}>← Back</button>
+              <h3 className="popup-title">Payment</h3>
+            </div>
+            <div className="billing-summary-box">
+              <p><strong>Billing Information</strong></p>
+              <p>{formData.firstName} {formData.lastName}</p>
+              <p>{formData.restAdd}</p>
+              <p>{formData.pinCode}</p>
+              <p>{formData.restName}</p>
+              {formData.gst && <p>GST No: <strong>{formData.gst}</strong></p>}
+              <button className="edit-button" onClick={handleEdit}>Edit</button>
+            </div>
+            <div className="button-wrapper">
+              <button className="proceed-payment-button" onClick={handlePayment}>Proceed to Pay</button>
+            </div>
+          </>
         )}
       </div>
     </div>
