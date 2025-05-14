@@ -1,6 +1,8 @@
 import React, { useState } from "react";
 import "./Payment.css";
-import { CgClose } from "react-icons/cg";
+import { CgClose, CgPlayBackwards } from "react-icons/cg";
+import { FaGreaterThan } from "react-icons/fa";
+import { PiGreaterThanLight, PiLessThanLight } from "react-icons/pi";
 
 const BillingForm = ({ open, onClose }) => {
   // ✅ Hooks must be at the top level
@@ -218,17 +220,15 @@ const BillingForm = ({ open, onClose }) => {
                 value={formData.discountCode}
                 onChange={(e) => restrictInput(e, "normal")}
               />
-              <button type="submit" className="next-button">
-                Next
-              </button>
+              <button className="next-button">Next</button>
             </form>
           </div>
         ) : (
           <>
+            <button className="back-button" onClick={handleBack}>
+              <PiLessThanLight /> Back
+            </button>
             <div className="popup-header">
-              <button className="back-button" onClick={handleBack}>
-                ← Back
-              </button>
               <h3 className="popup-title">Payment</h3>
             </div>
             <div className="billing-summary-box">
