@@ -25,9 +25,9 @@
   font-size: 1.8rem;
   font-weight: 700;
   color: #1d1d1d;
-  margin-bottom: 20px;
+  margin-bottom: 15px;
   text-align: center;
-  padding-top: 20px;
+  padding-top: 15px;
 }
 
 .billing-form {
@@ -73,6 +73,31 @@
   border-color: #28a745;
 }
 
+.close-button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #000;
+  cursor: pointer;
+  margin-right: auto;
+}
+
+.billing-info-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.billing-form button,
+.next-button,
+.proceed-payment-button,
+.edit-button {
+  box-sizing: border-box;
+}
+.next-button:hover {
+  background-color: #28a745;
+}
 .error {
   color: red;
   font-size: 0.85rem;
