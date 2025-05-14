@@ -76,12 +76,12 @@ const BillingForm = ({ open, onClose }) => {
           <div>
             <div className="popup-header">
               <button className="back-button" onClick={onClose}>← Back</button>
-              <h2 className="billing-form-heading" style={{ paddingTop: "0", textAlign: "left" }}>
+              <h2 className="billing-form-heading" style={{ paddingTop: "0", textAlign: "center" }}>
                 Secure Payment
               </h2>
             </div>
             <form className="billing-form" onSubmit={handleSubmit}>
-              <h3 style={{ marginBottom: "10px", textAlign: "left" }}>Billing Information</h3>
+              <h3 className="billing-info-title">Billing Information</h3>
               <input type="text" name="firstName" placeholder="First Name" value={formData.firstName} onChange={(e) => restrictInput(e, "letters")} required />
               <input type="text" name="lastName" placeholder="Last Name" value={formData.lastName} onChange={(e) => restrictInput(e, "letters")} required />
               <select name="countryCode" value={formData.countryCode} onChange={(e) => restrictInput(e, "normal")} required>
@@ -106,7 +106,7 @@ const BillingForm = ({ open, onClose }) => {
         ) : (
           <>
             <div className="popup-header">
-              <button className="back-button" onClick={handleBack}>← Back</button>
+              <button className="back-button" onClick={handleBack}>✕</button>
               <h3 className="popup-title">Payment</h3>
             </div>
             <div className="billing-summary-box">
