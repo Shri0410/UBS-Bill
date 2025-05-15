@@ -2,17 +2,18 @@ import React, { useState } from 'react';
 import './Pricing.css';
 import demoImage from "../assets/demo-image.png";
 import BillingForm from './Payment'; // Import the popup component
+import RenewForm from './RenewForm'; // New popup for Renew
 
 const Pricing = () => {
   const [showPaymentPopup, setShowPaymentPopup] = useState(false);
+  const [showRenewPopup, setShowRenewPopup] = useState(false);
 
-  const handleOpenPopup = () => {
-    setShowPaymentPopup(true);
-  };
+  const handleOpenPaymentPopup = () => setShowPaymentPopup(true);
+  const handleClosePaymentPopup = () => setShowPaymentPopup(false);
 
-  const handleClosePopup = () => {
-    setShowPaymentPopup(false);
-  };
+  const handleOpenRenewPopup = () => setShowRenewPopup(true);
+  const handleCloseRenewPopup = () => setShowRenewPopup(false);
+
 
   return (
     <div className="pricing-page">
@@ -45,7 +46,7 @@ const Pricing = () => {
               </ul>
               <p className="price">₹19,999*</p>
               <p className="note">First year/per outlet charges *including GST</p>
-              <button className="pricing-button" onClick={handleOpenPopup}>Pay Now</button>
+              <button className="pricing-button" onClick={handleOpenPaymentPopup}>Pay Now</button>
             </div>
           </div>
 
@@ -63,7 +64,7 @@ const Pricing = () => {
               </ul>
               <p className="price">₹7,499*</p>
               <p className="note">Year/per outlet charges for renewal *including GST</p>
-              <button className="pricing-button">Renew</button>
+              <button className="pricing-button" onClick={handleOpenRenewPopup}>Renew</button>
             </div>
           </div>
         </div>
@@ -101,8 +102,8 @@ const Pricing = () => {
       </div>
 
       {/* Payment Popup Component */}
-      <BillingForm open={showPaymentPopup} onClose={handleClosePopup} />
-    </div>
+      <BillingForm open={showPaymentPopup} onClose={handleClosePaymentPopup} />
+      <RenewForm open={showRenewPopup} onClose={handleCloseRenewPopup} />    </div>
   );
 };
 

@@ -1,0 +1,289 @@
+/* Overlay and popup box */
+
+.renew-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.renew-popup-box {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 8px;
+  padding: 20px;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  font-family: "Poppins", sans-serif;
+}
+
+.renew-popup-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.close-button {
+  position: absolute;
+  right: 0px;
+  background: none;
+  border: none;
+  font-size: 30px;
+  color: #000;
+  cursor: pointer;
+}
+
+.renew-form-heading {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1d1d1d;
+  margin-bottom: 5px;
+  text-align: center;
+  padding-top: 10px;
+}
+
+.billing-info-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.renew-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.renew-form input,
+.renew-form select {
+  padding: 14px 16px;
+  font-size: 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #fafafa;
+  color: #333;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.renew-form input:focus,
+.renew-form select:focus {
+  border-color: #007bff;
+  background-color: #fff;
+}
+
+.verify-button {
+  padding: 9px 20px;
+  border: none;
+  background-color: #ffffff;
+  color: black;
+  width: max-content;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid #000000;
+  align-self: center;
+  margin-top: 5px;
+}
+
+.verify-button:hover {
+  background-color: #1da63c;
+  color: white;
+  border-color: #1da63c;
+}
+
+/* OTP section styling */
+.otp-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.otp-section input {
+  flex: 1;
+  padding: 14px 16px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.input-error {
+  border-color: red !important;
+}
+
+.check-otp-button {
+  padding: 9px 20px;
+  background-color: #ffffff;
+  color: black;
+  border: 1px solid #000000;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.check-otp-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.check-otp-button:hover:not(:disabled) {
+  background-color: #1da63c;
+  color: white;
+  border-color: #1da63c;
+}
+
+/* OTP status icons */
+.otp-status-icon {
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.green-check {
+  color: green;
+}
+
+.red-cross {
+  color: red;
+}
+
+/* Submit button */
+.submit-button {
+  padding: 9px 20px;
+  border: none;
+  background-color: #ffffff;
+  color: black;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid #000000;
+  margin-top: 10px;
+  align-self: flex-end;
+}
+
+.submit-button:hover {
+  background-color: #1da63c;
+  color: white;
+  border-color: #1da63c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .renew-popup-box {
+    max-width: 95%;
+    max-height: 95vh;
+    padding: 15px;
+  }
+
+  .renew-form input,
+  .renew-form select,
+  .verify-button,
+  .check-otp-button,
+  .submit-button {
+    font-size: 1rem;
+  }
+
+  .otp-section {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .submit-button {
+    width: 100%;
+    align-self: center;
+  }
+}
+
+/* Container for OTP inputs + icon */
+.otp-inputs-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.otp-inputs-container input {
+  width: 40px;
+  height: 45px;
+  text-align: center;
+  font-size: 1.5rem;
+  padding: 0;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  background-color: #fafafa;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.otp-inputs-container input:focus {
+  border-color: #007bff;
+  background-color: #fff;
+}
+
+/* Make status icon align vertically centered next to OTP inputs */
+.otp-status-icon {
+  font-size: 28px;
+  width: 20px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 5px;
+}
+
+/* Center Proceed To Pay button */
+.centered-button {
+  align-self: center !important;
+  width: 50%;
+  min-width: 180px;
+}
+
+/* Adjust check OTP button margin to be below OTP inputs */
+.check-otp-button {
+  margin-top: 0;
+  margin-bottom: 10px;
+  width: 90%;
+}
+
+/* Responsive: stack OTP inputs vertically on small screens */
+@media (max-width: 480px) {
+  .otp-inputs-container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .otp-inputs-container input {
+    width: 35px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+
+  .otp-status-icon {
+    height: 40px;
+    font-size: 24px;
+  }
+}
