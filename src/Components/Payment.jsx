@@ -1,8 +1,9 @@
 import React, { useState } from "react";
 import "./Payment.css";
-import { CgClose, CgPlayBackwards } from "react-icons/cg";
-import { FaGreaterThan } from "react-icons/fa";
-import { PiGreaterThanLight, PiLessThanLight } from "react-icons/pi";
+import { CgClose } from "react-icons/cg";
+import { PiLessThanLight } from "react-icons/pi";
+import axios from "axios";
+import baseUrl from "../BaseUrls/Api";
 
 const BillingForm = ({ open, onClose }) => {
   // ✅ Hooks must be at the top level
@@ -26,40 +27,33 @@ const BillingForm = ({ open, onClose }) => {
   // ✅ Only return null AFTER hooks
   if (!open) return null;
 
+  // const baseUrl = "http://localhost:9000";
+
+  //for Backend api testing
+
+  // const handlePayment = async () => {
+  //   try {
+  //     const response = await axios.post(`${baseUrl}/paymentform/pay`, formData);
+  //     console.log("Form submitted successfully:", response.data);
+  //     alert("Form submitted successfully.");
+  //   } catch (error) {
+  //     console.error("Form submission error:", error);
+  //     alert("Form submission failed.");
+  //   }
+  // };
+
   const handlePayment = async () => {
     try {
-      const response = await fetch(
-        "http://localhost:8080/api/payment/initiate",
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ amount: 1, userId: "123" }),
-        }
-      );
+      // 1. Submit form data
+      await axios.post(`${baseUrl}/paymentform/pay`, formData);
 
-      if (!response.ok) {
-        throw new Error("Payment failed");
-      }
+      // 2. Then initiate payments
+      const { data } = await axios.post(`${baseUrl}/api/payment/initiate`, {
+        amount: 1,
+        userId: "123",
+      });
 
-      const data = await response.json();
-
-      // Assuming backend gives a redirect URL for payment gateway
       if (data.redirectUrl) {
-        // 👉 Before redirect, save billing data
-        const saveResponse = await fetch(
-          "http://localhost:8080/api/billing/save",
-          {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(formData),
-          }
-        );
-
-        if (!saveResponse.ok) {
-          throw new Error("Failed to save billing information");
-        }
-
-        // Redirect to payment gateway
         window.location.href = data.redirectUrl;
       } else {
         alert("Invalid payment response.");
@@ -220,8 +214,27 @@ const BillingForm = ({ open, onClose }) => {
                 value={formData.discountCode}
                 onChange={(e) => restrictInput(e, "normal")}
               />
+              <select
+                name="referredBy"
+                value={formData.referredBy}
+                onChange={(e) => restrictInput(e, "normal")}
+                required
+              >
+                <option value="" disabled>
+                  Referred By
+                </option>
+                <option value="Sales Person">Sales Person</option>
+                <option value="Existing Customer">Existing Customer</option>
+                <option value="LinkedIn">LinkedIn</option>
+                <option value="Instagram">Instagram</option>
+                <option value="Facebook">Facebook</option>
+                <option value="Google">Google</option>
+                <option value="Website">Website</option>
+                <option value="None of these">None of these</option>
+              </select>
+
               <button className="next-button">Next</button>
-            </form>
+            </form>{" "}
           </div>
         ) : (
           <>
