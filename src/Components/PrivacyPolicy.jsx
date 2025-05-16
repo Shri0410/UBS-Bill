@@ -1,16 +1,17 @@
 import React from "react";
 import "./PrivacyPolicy.css";
 import Privacy from "../assets/Privacy Policy.jpg";
+import { div } from "framer-motion/client";
 
 const PrivacyPolicy = () => {
   return (
-    <div className="privacy-policy-container">
+    <div>
       <div class="banner-container">
         <img src={Privacy} alt="banner" class="banner-image" />
       </div>
-
-      <pre className="privacy-text">
-        {`
+      <div className="privacy-policy-container">
+        <pre className="privacy-text">
+          {`
 PRIVACY POLICY 
 Last Updated : November 08,2024
 We, UBS Bill ("We", "Us", "Our", “Company”), respect the privacy of everyone who visits this website, uses the desktop application and/or uses our mobile applications (the website, desktop application and the mobile application are collectively called, the “UBS Bill Platforms”). The Company has created the UBS Bill Platforms and licensed the use of the same, as part of its business operations. The services are rendered by the Company through the UBS Bill Platforms.
@@ -98,7 +99,8 @@ Contact Us - Additional Contact Details
 If you have any questions or concerns, you may reach out to our customer service team via phone at +919104369797 or email us at support@ubsbill.com We are here to assist you with any inquiries regarding your personal information or this Privacy Policy.
 By using the App and/or the Services, you agree to Terms enlisted under this Privacy Policy.
 `}
-      </pre>
+        </pre>
+      </div>
     </div>
   );
 };
