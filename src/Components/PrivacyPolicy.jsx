@@ -1,11 +1,16 @@
 import React from "react";
-import './PrivacyPolicy.css';
+import "./PrivacyPolicy.css";
+import Privacy from "../assets/Privacy Policy.jpg";
 
 const PrivacyPolicy = () => {
   return (
     <div className="privacy-policy-container">
+      <div class="banner-container">
+        <img src={Privacy} alt="banner" class="banner-image" />
+      </div>
+
       <pre className="privacy-text">
-{`
+        {`
 PRIVACY POLICY 
 Last Updated : November 08,2024
 We, UBS Bill ("We", "Us", "Our", “Company”), respect the privacy of everyone who visits this website, uses the desktop application and/or uses our mobile applications (the website, desktop application and the mobile application are collectively called, the “UBS Bill Platforms”). The Company has created the UBS Bill Platforms and licensed the use of the same, as part of its business operations. The services are rendered by the Company through the UBS Bill Platforms.
