@@ -1,6 +1,7 @@
 import React from "react";
 import "./PrivacyPolicy.css";
 import Privacy from "../assets/Privacy Policy.jpg";
+// eslint-disable-next-line no-unused-vars
 import { div } from "framer-motion/client";
 
 const PrivacyPolicy = () => {

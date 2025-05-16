@@ -20,7 +20,7 @@ import Payu from "../assets/PayU-logo.png";
 import demoImage from "../assets/demo-image.png";
 import RetailPOS from "../assets/RetailPOS1.png";
 
-import QSR from "../assets/qsr.png";
+import QSR from "../assets/outlets/qsr.png";
 import CloudKitchen from "../assets/outlets/CloudKitchen.png";
 import Cafe from "../assets/outlets/Cafe.png";
 import FoodCourt from "../assets/outlets/FoodCourt.png";
