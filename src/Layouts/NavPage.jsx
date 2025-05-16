@@ -1,5 +1,4 @@
-import React from "react";
-import { useState } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { Link } from "react-router-dom";
 import "../App.css";
 import "./Navbar.css";
@@ -8,83 +7,91 @@ import Products from "../Components/Product";
 import Outlettype from "../Components/Outlettype";
 import Resource from "../Components/Resourse";
 import AssociateDrop from "../Components/AssociateDrop";
-import { CgArrowDown, CgChevronDown, CgMoveDown, CgPushDown } from "react-icons/cg";
+import { CgChevronDown } from "react-icons/cg";
 
 const NavPage = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const navRef = useRef(null);
 
-  // eslint-disable-next-line no-empty-pattern
-  const [] = useState(false);
+  // Close navbar on click outside
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (navRef.current && !navRef.current.contains(event.target)) {
+        setIsOpen(false);
+      }
+    };
+
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => {
+      document.removeEventListener("mousedown", handleClickOutside);
+    };
+  }, []);
+
+  const handleMenuClick = () => {
+    setIsOpen(false);
+  };
 
   return (
     <>
-      <nav className="navbar navbar-toggler" style={{ maxWidth: "100vw" }}>
+      <nav className="navbar navbar-toggler" style={{ maxWidth: "100vw" }} ref={navRef}>
         <div className="container" style={{ margin: "0", flexWrap: "nowrap" }}>
-          {/* Menu Items */}
-
           <div
             className="logo-text-wrapper"
-            onClick={() => window.location.reload()}
+            onClick={() => {
+              window.location.reload();
+              handleMenuClick();
+            }}
           >
             <img src={Logo} alt="logo" className="img-fluid-logo logo" />
           </div>
 
           <ul className={`nav-links ${isOpen ? "open" : ""}`}>
             <li>
-              <Link to="/">Home</Link>
+              <Link to="/" onClick={handleMenuClick}>Home</Link>
             </li>
+
             <li className="nav-item">
               <span className="courses">
-                Products 
-                <CgChevronDown style={{ color: "black" }} />
+                Products <CgChevronDown style={{ color: "black" }} />
               </span>
-
-              {/* {showCourses && ( */}
-              <div className="course-dropdown active">
+              <div className="course-dropdown active" onClick={handleMenuClick}>
                 <Products />
               </div>
-              {/* )} */}
             </li>
 
             <li className="nav-item">
-              <span className="courses">Outlet Type
-                <CgChevronDown style={{ color: "black" }} />
-                
+              <span className="courses">
+                Outlet Type <CgChevronDown style={{ color: "black" }} />
               </span>
-
-              {/* {showCourses && ( */}
-              <div className="course-dropdown active">
+              <div className="course-dropdown active" onClick={handleMenuClick}>
                 <Outlettype />
               </div>
-              {/* )} */}
             </li>
-            <li>
-              <Link to="/pricing">Pricing</Link>
-            </li>
-            <li className="nav-item">
-              <span className="courses">Associate
-                <CgChevronDown style={{ color: "black" }} />
-              </span>
 
-              {/* {showCourses && ( */}
-              <div className="course-dropdown active">
+            <li>
+              <Link to="/pricing" onClick={handleMenuClick}>Pricing</Link>
+            </li>
+
+            <li className="nav-item">
+              <span className="courses">
+                Associate <CgChevronDown style={{ color: "black" }} />
+              </span>
+              <div className="course-dropdown active" onClick={handleMenuClick}>
                 <AssociateDrop />
               </div>
-              {/* )} */}
             </li>
-            <li>
-              <Link to="/ubsbill">UBS Cart</Link>
-            </li>
-            <li className="nav-item">
-              <span className="courses">Resources
-                <CgChevronDown style={{ color: "black" }} />
-              </span>
 
-              {/* {showCourses && ( */}
-              <div className="course-dropdown active">
+            <li>
+              <Link to="/ubsbill" onClick={handleMenuClick}>Cart</Link>
+            </li>
+
+            <li className="nav-item">
+              <span className="courses">
+                Resources <CgChevronDown style={{ color: "black" }} />
+              </span>
+              <div className="course-dropdown active"  onClick={handleMenuClick}>
                 <Resource />
               </div>
-              {/* )} */}
             </li>
           </ul>
 

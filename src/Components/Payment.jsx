@@ -220,8 +220,8 @@ const BillingForm = ({ open, onClose }) => {
                 onChange={(e) => restrictInput(e, "normal")}
                 required
               >
-                <option value="" disabled>
-                  Referred By
+                <option value="Where did you hear about us?" disabled>
+                  Where did you hear about us?
                 </option>
                 <option value="Sales Person">Sales Person</option>
                 <option value="Existing Customer">Existing Customer</option>

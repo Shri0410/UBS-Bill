@@ -81,7 +81,7 @@
   }
 
 .courses:hover + .active, .active:hover{
-
+  margin-left: -30px;
   justify-self: flex-start;
       display: block;
       z-index: 2000;
