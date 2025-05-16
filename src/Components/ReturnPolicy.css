@@ -1,0 +1,17 @@
+.privacy-policy-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  text-align: left;           
+}
+
+.privacy-text {
+  white-space: pre-wrap;     
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333;
+  margin: 0;
+  text-align: left;          
+}
