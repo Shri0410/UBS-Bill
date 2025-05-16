@@ -152,6 +152,11 @@ const Footer = () => {
                 Landing Page
               </Link>
             </li>
+             <li>
+              <Link to="/" className="footer-link">
+                Admin Panel
+              </Link>
+            </li>
           </ul>
         </div>
 

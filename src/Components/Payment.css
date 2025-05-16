@@ -332,3 +332,8 @@
   border: 1px solid #1da63c;
 }
 
+@media (max-width: 320px) {
+  .billing-form-heading {
+    font-size: 1.2rem; 
+  }
+}

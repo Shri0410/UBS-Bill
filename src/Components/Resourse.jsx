@@ -15,6 +15,10 @@ const courses = [
   {
     name: "Career",
     path: "/career"
+  },
+  {
+    name: "Login",
+    path: "/login"
   }
 ];
 
