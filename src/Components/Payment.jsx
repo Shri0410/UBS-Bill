@@ -6,7 +6,6 @@ import axios from "axios";
 import baseUrl from "../BaseUrls/Api";
 
 const BillingForm = ({ open, onClose }) => {
-  // ✅ Hooks must be at the top level
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -20,34 +19,23 @@ const BillingForm = ({ open, onClose }) => {
     gst: "",
     discountCode: "",
     countryCode: "+91",
+    referredBy: "",
+    salesPersonName: "",
+    salesPersonRefId: "",
+    salesPersonMobile: "",
+    existingCustomerName: "",
+    existingCustomerStore: "",
+    existingCustomerMobile: "",
+    existingCustomerEmail: "",
   });
 
   const [showPopup, setShowPopup] = useState(false);
 
-  // ✅ Only return null AFTER hooks
   if (!open) return null;
-
-  // const baseUrl = "http://localhost:9000";
-
-  //for Backend api testing
-
-  // const handlePayment = async () => {
-  //   try {
-  //     const response = await axios.post(`${baseUrl}/paymentform/pay`, formData);
-  //     console.log("Form submitted successfully:", response.data);
-  //     alert("Form submitted successfully.");
-  //   } catch (error) {
-  //     console.error("Form submission error:", error);
-  //     alert("Form submission failed.");
-  //   }
-  // };
 
   const handlePayment = async () => {
     try {
-      // 1. Submit form data
       await axios.post(`${baseUrl}/paymentform/pay`, formData);
-
-      // 2. Then initiate payments
       const { data } = await axios.post(`${baseUrl}/api/payment/initiate`, {
         amount: 1,
         userId: "123",
@@ -75,11 +63,7 @@ const BillingForm = ({ open, onClose }) => {
         setFormData({ ...formData, [name]: value });
       } else if (name === "pinCode" && /^\d{0,6}$/.test(value)) {
         setFormData({ ...formData, [name]: value });
-      } else if (
-        name !== "phone" &&
-        name !== "pinCode" &&
-        /^\d*$/.test(value)
-      ) {
+      } else if (name !== "phone" && name !== "pinCode" && /^\d*$/.test(value)) {
         setFormData({ ...formData, [name]: value });
       }
     } else {
@@ -116,111 +100,27 @@ const BillingForm = ({ open, onClose }) => {
             </div>
             <form className="billing-form" onSubmit={handleSubmit}>
               <h3 style={{ marginBottom: "10px" }}>Billing Information</h3>
-              <input
-                type="text"
-                name="firstName"
-                placeholder="First Name"
-                value={formData.firstName}
-                onChange={(e) => restrictInput(e, "letters")}
-                required
-              />
-              <input
-                type="text"
-                name="lastName"
-                placeholder="Last Name"
-                value={formData.lastName}
-                onChange={(e) => restrictInput(e, "letters")}
-                required
-              />
-              <select
-                name="countryCode"
-                value={formData.countryCode}
-                onChange={(e) => restrictInput(e, "normal")}
-                required
-              >
+              <input type="text" name="firstName" placeholder="First Name" value={formData.firstName} onChange={(e) => restrictInput(e, "letters")} required />
+              <input type="text" name="lastName" placeholder="Last Name" value={formData.lastName} onChange={(e) => restrictInput(e, "letters")} required />
+              <select name="countryCode" value={formData.countryCode} onChange={(e) => restrictInput(e, "normal")} required>
                 <option value="+91">India (+91)</option>
                 <option value="+1">USA (+1)</option>
                 <option value="+44">UK (+44)</option>
                 <option value="+61">Australia (+61)</option>
                 <option value="+971">UAE (+971)</option>
               </select>
-              <input
-                type="tel"
-                name="phone"
-                placeholder="Phone Number"
-                value={formData.phone}
-                onChange={(e) => restrictInput(e, "digits")}
-                required
-              />
-              <input
-                type="email"
-                name="email"
-                placeholder="Email"
-                value={formData.email}
-                onChange={(e) => restrictInput(e, "normal")}
-                required
-              />
-              <input
-                type="text"
-                name="restName"
-                placeholder="Restaurant Name"
-                value={formData.restName}
-                onChange={(e) => restrictInput(e, "normal")}
-                required
-              />
-              <input
-                type="text"
-                name="restAdd"
-                placeholder="Restaurant Address"
-                value={formData.restAdd}
-                onChange={(e) => restrictInput(e, "normal")}
-                required
-              />
-              <input
-                type="text"
-                name="city"
-                placeholder="City"
-                value={formData.city}
-                onChange={(e) => restrictInput(e, "letters")}
-                required
-              />
-              <input
-                type="text"
-                name="state"
-                placeholder="State"
-                value={formData.state}
-                onChange={(e) => restrictInput(e, "letters")}
-                required
-              />
-              <input
-                type="text"
-                name="pinCode"
-                placeholder="Pin Code"
-                value={formData.pinCode}
-                onChange={(e) => restrictInput(e, "digits")}
-                required
-              />
-              <input
-                type="text"
-                name="gst"
-                placeholder="GST (Optional)"
-                value={formData.gst}
-                onChange={(e) => restrictInput(e, "normal")}
-              />
-              <input
-                type="text"
-                name="discountCode"
-                placeholder="Discount Code"
-                value={formData.discountCode}
-                onChange={(e) => restrictInput(e, "normal")}
-              />
-              <select
-                name="referredBy"
-                value={formData.referredBy}
-                onChange={(e) => restrictInput(e, "normal")}
-                required
-              >
-                <option value="Where did you hear about us?" disabled>
+              <input type="tel" name="phone" placeholder="Phone Number" value={formData.phone} onChange={(e) => restrictInput(e, "digits")} required />
+              <input type="email" name="email" placeholder="Email" value={formData.email} onChange={(e) => restrictInput(e, "normal")} required />
+              <input type="text" name="restName" placeholder="Restaurant Name" value={formData.restName} onChange={(e) => restrictInput(e, "normal")} required />
+              <input type="text" name="restAdd" placeholder="Restaurant Address" value={formData.restAdd} onChange={(e) => restrictInput(e, "normal")} required />
+              <input type="text" name="city" placeholder="City" value={formData.city} onChange={(e) => restrictInput(e, "letters")} required />
+              <input type="text" name="state" placeholder="State" value={formData.state} onChange={(e) => restrictInput(e, "letters")} required />
+              <input type="text" name="pinCode" placeholder="Pin Code" value={formData.pinCode} onChange={(e) => restrictInput(e, "digits")} required />
+              <input type="text" name="gst" placeholder="GST (Optional)" value={formData.gst} onChange={(e) => restrictInput(e, "normal")} />
+              <input type="text" name="discountCode" placeholder="Discount Code" value={formData.discountCode} onChange={(e) => restrictInput(e, "normal")} />
+
+              <select name="referredBy" value={formData.referredBy} onChange={(e) => restrictInput(e, "normal")} required>
+                <option value="" disabled hidden>
                   Where did you hear about us?
                 </option>
                 <option value="Sales Person">Sales Person</option>
@@ -233,8 +133,25 @@ const BillingForm = ({ open, onClose }) => {
                 <option value="None of these">None of these</option>
               </select>
 
+              {formData.referredBy === "Sales Person" && (
+                <div style={{ marginTop: "10px" }}>
+                  <input type="text" name="salesPersonName" placeholder="Sales Person Name" value={formData.salesPersonName} onChange={(e) => restrictInput(e, "letters")} required />
+                  <input type="text" name="salesPersonRefId" placeholder="Sales Person Ref ID" value={formData.salesPersonRefId} onChange={(e) => restrictInput(e, "normal")} required />
+                  <input type="tel" name="salesPersonMobile" placeholder="Sales Person Mobile No" value={formData.salesPersonMobile} onChange={(e) => restrictInput(e, "digits")} required />
+                </div>
+              )}
+
+              {formData.referredBy === "Existing Customer" && (
+                <div style={{ marginTop: "10px" }}>
+                  <input type="text" name="existingCustomerName" placeholder="Customer Name" value={formData.existingCustomerName} onChange={(e) => restrictInput(e, "letters")} required />
+                  <input type="text" name="existingCustomerStore" placeholder="Customer Store Name" value={formData.existingCustomerStore} onChange={(e) => restrictInput(e, "normal")} required />
+                  <input type="tel" name="existingCustomerMobile" placeholder="Customer Mobile No" value={formData.existingCustomerMobile} onChange={(e) => restrictInput(e, "digits")} required />
+                  <input type="email" name="existingCustomerEmail" placeholder="Customer Email" value={formData.existingCustomerEmail} onChange={(e) => restrictInput(e, "normal")} required />
+                </div>
+              )}
+
               <button className="next-button">Next</button>
-            </form>{" "}
+            </form>
           </div>
         ) : (
           <>
@@ -264,10 +181,7 @@ const BillingForm = ({ open, onClose }) => {
               </button>
             </div>
             <div className="button-wrapper">
-              <button
-                className="proceed-payment-button"
-                onClick={handlePayment}
-              >
+              <button className="proceed-payment-button" onClick={handlePayment}>
                 Proceed to Pay
               </button>
             </div>
