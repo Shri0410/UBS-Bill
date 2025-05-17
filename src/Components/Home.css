@@ -856,14 +856,14 @@
 .demo-form button {
   padding: 10px 25px;
   border: none; /* Removed border */
-  background-color: #ffffff;
-  color: black;
+  background-color: #fff;
+  color: #2b2b2b;
   width: max-content;
   border-radius: 6px;
   font-size: 1rem;
   cursor: pointer;
   transition: all 0.3s ease;
-  border: 2px solid #000000; /* optional if you want a border before hover */
+  border: 2px solid #000000; 
 }
 
 .demo-form button:hover {

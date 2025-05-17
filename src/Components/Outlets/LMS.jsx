@@ -1,13 +1,13 @@
 import React from "react";
 import Template from "./Template";
-import cafeMenu from "../../assets/outlets/OutletP/lms.jpg";
+import cafeMenu from "../../assets/outlets/OutletP/lms.png";
 
 export default function LMS() {
   return (
     <div>
       <div className="system-container" style={{marginTop : "50px"}}>
         <div className="system-image">
-          <img src={cafeMenu} alt="Cafe Menu" />
+          <img src={cafeMenu} alt="Cafe Menu" style={{height : "100%"}}/>
         </div>
 
         <div className="system-content">

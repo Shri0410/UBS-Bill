@@ -45,7 +45,7 @@ const Footer = () => {
           </p>
           <h2>Sales Office</h2>
           <p>
-            27 41st St - Sharaf DG Metro Station, Bur, Dubai, UAE
+            27 41st St - Sharaf DG Metro Station, BUR, Dubai, UAE
           </p>
         </div>
 

@@ -1,7 +1,7 @@
 import React from "react";
 import Template from "./Template";
 import BakeryImg from "../../assets/outlets/flaticons/ice.png"
-import iceBanner from "../../assets/OutletBaner/icecream1.jpg"
+import iceBanner from "../../assets/OutletBaner/ice.png"
 
 export default function Icecreame() {
   return (

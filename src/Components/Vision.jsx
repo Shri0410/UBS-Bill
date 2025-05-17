@@ -13,10 +13,10 @@ const info = [
 const Vision = () => {
   return (
     <section>
-      <section
+      {/* <section
         className="vision-hero"
         style={{ backgroundImage: `url(${Vi1})` }}
-      ></section>
+      ></section> */}
 
       <section className="vision-section">
         {info.map((item, index) => (

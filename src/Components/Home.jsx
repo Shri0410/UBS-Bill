@@ -374,7 +374,7 @@ const Home = () => {
                 <input type="text" placeholder="Enter city" required />
                 <input type="text" placeholder="Enter Address" required />
 
-                <button type="submit">Submit</button>
+                <button >Submit</button>
               </form>
             </div>
 

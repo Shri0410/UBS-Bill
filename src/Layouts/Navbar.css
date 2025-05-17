@@ -6,6 +6,8 @@
   position: fixed;
   top: 0;
   width: 100%;
+  
+  align-items: center;
   background: rgb(255, 255, 255); /* translucent background */
   /*backdrop-filter: blur(10px);*/
   box-shadow: 0 4px 6px #a7a7a7;
@@ -16,6 +18,7 @@
 
   .container {
     display: flex;
+    height: 4rem;
     justify-content: space-evenly;
     align-items: center;
     max-width: 1400px;
@@ -33,7 +36,7 @@
   padding: 0px;
   font-size: 24px;
   margin-right: 20px;
-  margin-left: -45px;
+  margin-left: -75px;
   font-weight: bold;
   color: #212121;
   display: flex;
