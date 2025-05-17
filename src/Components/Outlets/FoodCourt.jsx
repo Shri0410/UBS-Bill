@@ -5,7 +5,7 @@ import BakeryImg from "../../assets/outlets/OutletP/fcourt.png"
 export default function FoodCourt() {
   return (
     <div>
-            <style>{`
+        <style>{`
         .highlights-section5 {
           background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
                       url("/src/assets/OutletBaner/foodCourt.jpg") center center;
