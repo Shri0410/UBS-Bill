@@ -1,10 +1,6 @@
 import React from "react";
 import Template from "./Template";
-<<<<<<< HEAD
-import BakeryImg from "../../assets/outlets/flaticons/qsr1.png";
-=======
-import BakeryImg from "../../assets/qsrD.png";
->>>>>>> c3018ac35cf12b1b9e9c77ae51e56962bf5b41f4
+import BakeryImg from "../../assets/outlets/flaticons/qsr.png";
 
 export default function Qsr() {
   return (

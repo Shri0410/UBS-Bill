@@ -1,11 +1,16 @@
 import React from "react";
-import './ReturnPolicy.css';
+import "./ReturnPolicy.css";
+import Return from "../assets/Return.jpg";
 
 const PrivacyPolicy = () => {
   return (
-    <div className="privacy-policy-container">
-      <pre className="privacy-text">
-{`
+    <div>
+      <div class="banner-container">
+        <img src={Return} alt="banner" class="banner-image" />
+      </div>
+      <div className="privacy-policy-container">
+        <pre className="privacy-text">
+          {`
 Return & Refund Policy – UBS Bill
 At UBS Bill, we strive to provide the highest quality of service and customer satisfaction. This Return & Refund Policy outlines the conditions under which refunds may be issued for subscriptions or services purchased through our platform.
 
@@ -52,7 +57,8 @@ For all refund or cancellation-related queries, please reach out to:
 UBS Bill – Customer Support
 📧 Email: support@ubsbill.com
 `}
-      </pre>
+        </pre>
+      </div>
     </div>
   );
 };

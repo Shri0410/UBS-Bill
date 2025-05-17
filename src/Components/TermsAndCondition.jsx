@@ -1,11 +1,15 @@
 import React from "react";
-import './TermsAndCondition.css';
-
+import "./TermsAndCondition.css";
+import Terms from "../assets/Terms.jpg";
 const PrivacyPolicy = () => {
   return (
-    <div className="privacy-policy-container">
-      <pre className="privacy-text">
-{`
+    <div>
+      <div class="banner-container">
+        <img src={Terms} alt="banner" class="banner-image" />
+      </div>
+      <div className="privacy-policy-container">
+        <pre className="privacy-text">
+          {`
 TERMS AND CONDITIONS – UBS Bill
 Introduction
 Welcome to UBS Bill. These Terms and Conditions (the "Terms") govern your access to and use of our website www.ubsbill.com (the “Site”) and any associated mobile or web-based applications (collectively, the “Platform”), which are operated by UBS Bill ("we", "our", or "us"). By using our services or accessing the Platform, you agree to comply with and be bound by these Terms and our Privacy Policy. If you do not agree to these Terms, you must immediately stop using our services..
@@ -85,7 +89,8 @@ If you have any questions or concerns regarding these Terms, please contact us a
 UBS Bill Support Team
 Email: support@ubsbill.com
 `}
-      </pre>
+        </pre>
+      </div>
     </div>
   );
 };

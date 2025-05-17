@@ -1,4 +1,4 @@
-home.jsx : import React from "react";
+import React from "react";
 import cafeMenu from "../assets/cafeMenu.jpg";
 import Banner from "../assets/HomeMain.png";
 import "../Components/Home.css";
