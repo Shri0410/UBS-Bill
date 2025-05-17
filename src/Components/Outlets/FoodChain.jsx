@@ -46,8 +46,9 @@ export default function FoodChain() {
       <div className="highlights-section6">
         <div className="highlights-container">
           <div className="highlight-text">
-            <h2>Food Chain</h2>
+            <h2>Bill Smarter, Grow Faster.</h2>
             <p className="highlight-subtitle">
+              Standardize billing across all locations and gain real-time insights to scale your food chain effortlessly.
             </p>
           </div>
         </div>

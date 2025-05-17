@@ -46,8 +46,9 @@ export default function FoodCourt() {
       <div className="highlights-section5">
         <div className="highlights-container">
           <div className="highlight-text">
-            <h2>Food Court</h2>
+            <h2>One Platform, Multiple Counters.</h2>
             <p className="highlight-subtitle">
+              Streamline billing across vendors in your food court with unified, easy-to-use software.
             </p>
           </div>
         </div>
