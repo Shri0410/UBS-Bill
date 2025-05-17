@@ -6,14 +6,15 @@ export default function Cafe() {
   return (
     <div>
       <style>{`
-        .highlights-section3 {
+        .highlights-section11 {
           background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
-                      url("/src/assets/billing2.jpg") center center;
+                      url("/src/assets/OutletBaner/cafeBanner.jpg") center center;
           background-size: cover;
           width: 100%;
+          height: 250px;
           color: white;
           padding: 50px 20px;
-          margin-top : 40px;
+          margin-top : 50px;
         }
 
         .highlights-container {
@@ -27,7 +28,7 @@ export default function Cafe() {
 
         .highlight-text {
           flex: 1;
-          margin-top: 10px;
+          margin-top: 40px;
           min-width: 300px;
         }
 
@@ -42,12 +43,11 @@ export default function Cafe() {
         }
       `}</style>
             {/* Highlight Section */}
-      <div className="highlights-section3">
+      <div className="highlights-section11">
         <div className="highlights-container">
           <div className="highlight-text">
-            <h2>We want your restaurant to be profitable</h2>
+            <h2>Cafe</h2>
             <p className="highlight-subtitle">
-              Flexible and affordable pricing. Made for every growing business.
             </p>
           </div>
         </div>

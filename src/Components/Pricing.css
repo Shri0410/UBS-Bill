@@ -68,7 +68,7 @@
   min-height: 500px; /* Helps align content in both columns */
 }
 
-.pricing-column {
+.pricing-column{
   flex: 1 1 45%;
   display: flex;
   justify-content: center;
