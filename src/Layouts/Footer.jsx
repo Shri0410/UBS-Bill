@@ -5,11 +5,14 @@ import {
   FaHome,
   FaInstagram,
   FaLinkedin,
+  FaLocationArrow,
   FaYoutube,
 } from "react-icons/fa";
 import Logo from "../assets/FLogo.png";
 import { Link } from "react-router-dom";
 import { CgMail, CgPhone } from "react-icons/cg";
+import { CiLocationArrow1 } from "react-icons/ci";
+import { FaLocationPin } from "react-icons/fa6";
 
 const Footer = () => {
   // const mail = () => {
@@ -29,16 +32,20 @@ const Footer = () => {
             </div>
           </div>
           <p>
-            Complete Billing & Invoicing Management System — Billing, CRM, Inventory & More.
+            Complete Billing & Invoicing Management System — Billing, POS, LMS, CRM & Inventory.
           </p>
 
-          <div className="footer-icon">
+          {/* <div className="footer-icon">
             <FaHome className="blue-text" />
-          </div>
-          <h2 className="blue-text">Address</h2>
+          </div> */}
+          <h2 className="blue-text">Head Office</h2>
           <p>
             Shree Ganesh Building,First floor No-101, Gurudwara Chowk, Akurdi,
             Pune Maharashtra-411033.
+          </p>
+          <h2>Sales Office</h2>
+          <p>
+            27 41st St - Sharaf DG Metro Station, Bur, Dubai, UAE
           </p>
         </div>
 
@@ -182,7 +189,7 @@ const Footer = () => {
             </li>
             <li>
               <Link to="/b2bpartner" className="footer-link">
-                B2BPartner
+                B2B Partner
               </Link>
             </li>
             <li>
