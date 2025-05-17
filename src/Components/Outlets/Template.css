@@ -14,7 +14,7 @@
 }
 
 .content-text p {
-  font-size: 1.1rem;
+  font-size: 1rem;
   color: #333;
   line-height: 1.6;
   text-align: left;
@@ -22,7 +22,7 @@
 
 .image-pair {
   flex: 1;
-  max-width: 50%;
+  max-width: 40%;
   display: flex;
   justify-content: center;
   flex-wrap: wrap;

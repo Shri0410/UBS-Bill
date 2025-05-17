@@ -1,6 +1,6 @@
 import React from "react";
 import Template from "./Template";
-import BakeryImg from "../../assets/outlets/OutletP/Bakery.jpg"
+import BakeryImg from "../../assets/outlets/flaticons/bakery.png"
 
 export default function Bakery() {
   return (

@@ -1,4 +1,4 @@
-import React from "react";
+home.jsx : import React from "react";
 import cafeMenu from "../assets/cafeMenu.jpg";
 import Banner from "../assets/HomeMain.png";
 import "../Components/Home.css";
@@ -20,7 +20,7 @@ import Payu from "../assets/PayU-logo.png";
 import demoImage from "../assets/demo-image.png";
 import RetailPOS from "../assets/RetailPOS1.png";
 
-import QSR from "../assets/qsr.png";
+import QSR from "../assets/outlets/qsr.png";
 import CloudKitchen from "../assets/outlets/CloudKitchen.png";
 import Cafe from "../assets/outlets/Cafe.png";
 import FoodCourt from "../assets/outlets/FoodCourt.png";
@@ -291,7 +291,7 @@ const Home = () => {
             </div>
             <div className="highlight-stats">
               <div className="stat-card">
-                <div className="icon">🍽️</div>
+                <div className="icon">🍽</div>
                 <div className="count">1200+</div>
                 <div className="label">Happy Restaurants</div>
               </div>
@@ -389,4 +389,4 @@ const Home = () => {
   );
 };
 
-export default Home;
+export default Home;

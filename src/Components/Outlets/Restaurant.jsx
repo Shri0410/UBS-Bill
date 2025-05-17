@@ -1,6 +1,6 @@
 import React from "react";
 import Template from "./Template";
-import BakeryImg from "../../assets/outlets/OutletP/Rest.jpg"
+import BakeryImg from "../../assets/outlets/flaticons/Rest.png"
 
 export default function Restaurant() {
   return (
