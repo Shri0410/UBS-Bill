@@ -1,6 +1,7 @@
 import React from "react";
 import Template from "./Template";
 import BakeryImg from "../../assets/outlets/flaticons/hotel.png"
+import HotelBanner from "../../assets/OutletBaner/hotelBanner.jpg"
 
 export default function Hotel() {
   return (
@@ -8,7 +9,7 @@ export default function Hotel() {
             <style>{`
         .highlights-section13 {
           background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
-                      url("/src/assets/OutletBaner/hotelBanner.jpg") center center;
+                      url(${HotelBanner}) center center;
           background-size: cover;
           width: 100%;
           height: 250px
