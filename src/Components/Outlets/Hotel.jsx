@@ -6,7 +6,7 @@ export default function Hotel() {
   return (
     <div>
             <style>{`
-        .highlights-section12 {
+        .highlights-section13 {
           background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
                       url("/src/assets/OutletBaner/hotelBanner.jpg") center center;
           background-size: cover;
@@ -27,6 +27,7 @@ export default function Hotel() {
         }
 
         .highlight-text {
+          color: white;
           flex: 1;
           margin-top: 40px;
           min-width: 300px;
@@ -43,11 +44,12 @@ export default function Hotel() {
         }
       `}</style>
             {/* Highlight Section */}
-      <div className="highlights-section12">
+      <div className="highlights-section13">
         <div className="highlights-container">
           <div className="highlight-text">
-            <h2>Hotel</h2>
+            <h2>Fast, Accurate Billing</h2>
             <p className="highlight-subtitle">
+              Manage guest bills, room services, and multi-department charges effortlessly with our all-in-one billing solution.
             </p>
           </div>
         </div>

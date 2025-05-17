@@ -46,8 +46,9 @@ export default function Juicery() {
       <div className="highlights-section3">
         <div className="highlights-container">
           <div className="highlight-text">
-            <h2>Juices</h2>
+            <h2>Fresh Juices, Fresh Billing.</h2>
             <p className="highlight-subtitle">
+              Serve health in a glass while we take care of fast, smooth, and efficient billing.
             </p>
           </div>
         </div>

@@ -46,8 +46,9 @@ export default function Cafe() {
       <div className="highlights-section11">
         <div className="highlights-container">
           <div className="highlight-text">
-            <h2>Cafe</h2>
+            <h2>Brew, Serve, and Bill with Ease</h2>
             <p className="highlight-subtitle">
+              Simplify your cafe’s billing and order management so you can focus on crafting the perfect cup every time.
             </p>
           </div>
         </div>

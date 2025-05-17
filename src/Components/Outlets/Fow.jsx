@@ -46,9 +46,9 @@ export default function Fow() {
       <div className="highlights-section7">
         <div className="highlights-container">
           <div className="highlight-text">
-            <h2>Food On Wheels</h2>
+            <h2>Billing on the Move</h2>
             <p className="highlight-subtitle">
-              
+              Run your food truck business with mobile-friendly billing that’s as flexible as you are.
             </p>
           </div>
         </div>

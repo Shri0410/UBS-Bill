@@ -46,8 +46,9 @@ export default function Icecreame() {
       <div className="highlights-section8">
         <div className="highlights-container">
           <div className="highlight-text">
-            <h2>Ice Cream And Desert</h2>
+            <h2>Scoop, Serve, and Settle with Ease</h2>
             <p className="highlight-subtitle">
+              Delight customers and simplify billing with a system designed for frozen treats and sweet indulgences.
             </p>
           </div>
         </div>
