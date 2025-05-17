@@ -1,6 +1,7 @@
 import React from "react";
 import Template from "./Template";
 import BakeryImg from "../../assets/outlets/flaticons/ck.png"
+import cktBanner from "../../assets/OutletBaner/cloudKitchen.jpg"
 
 export default function CloudKitchen() {
   return (
@@ -8,7 +9,7 @@ export default function CloudKitchen() {
             <style>{`
         .highlights-section4 {
           background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
-                      url("/src/assets/OutletBaner/cloudKitchen.jpg") center center;
+                      url(${cktBanner}) center center;
           background-size: cover;
           width: 100%;
           height: 250px;

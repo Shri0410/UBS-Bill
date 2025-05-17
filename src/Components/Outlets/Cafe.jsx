@@ -1,6 +1,7 @@
 import React from "react";
 import Template from "./Template";
 import BakeryImg from "../../assets/outlets/flaticons/cafe.png"
+import cafeBanner from "../../assets/OutletBaner/cafeBanner.jpg"
 
 export default function Cafe() {
   return (
@@ -8,7 +9,7 @@ export default function Cafe() {
       <style>{`
         .highlights-section11 {
           background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
-                      url("/src/assets/OutletBaner/cafeBanner.jpg") center center;
+                      url(${cafeBanner}) center center;
           background-size: cover;
           width: 100%;
           height: 250px;

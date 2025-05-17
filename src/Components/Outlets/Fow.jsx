@@ -1,6 +1,7 @@
 import React from "react";
 import Template from "./Template";
-import BakeryImg from "../../assets/outlets/flaticons/fow.png"
+import BakeryImg from "../../assets/outlets/flaticons/fc.png"
+import fowBanner from "../../assets/OutletBaner/foodTruck.jpg"
 
 export default function Fow() {
   return (
@@ -8,7 +9,7 @@ export default function Fow() {
             <style>{`
         .highlights-section7 {
           background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
-                      url("/src/assets/OutletBaner/foodTruck.jpg") center center;
+                      url(${fowBanner}) center center;
           background-size: cover;
           width: 100%;
           height: 250px;
