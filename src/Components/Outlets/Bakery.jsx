@@ -46,8 +46,9 @@ export default function Bakery() {
       <div className="highlights-section9">
         <div className="highlights-container">
           <div className="highlight-text">
-            <h2>Bakery</h2>
+            <h2>Bake Profit into Every Sale</h2>
             <p className="highlight-subtitle">
+              Effortless billing and inventory management designed to keep your bakery running smoothly and customers coming back.
             </p>
           </div>
         </div>

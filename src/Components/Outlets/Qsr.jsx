@@ -47,8 +47,9 @@ export default function Qsr() {
       <div className="highlights-section3">
         <div className="highlights-container">
           <div className="highlight-text">
-            <h2>Quick Service Restaurant</h2>
+            <h2>Simplify Orders, Speed Up Service.</h2>
             <p className="highlight-subtitle">
+              Power your quick service restaurant with fast, reliable billing software built for peak efficiency.            
             </p>
           </div>
         </div>

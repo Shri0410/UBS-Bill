@@ -46,8 +46,9 @@ export default function CloudKitchen() {
       <div className="highlights-section4">
         <div className="highlights-container">
           <div className="highlight-text">
-            <h2>Cloud Kitchen</h2>
+            <h2>Smart Billing for Smart Kitchens</h2>
             <p className="highlight-subtitle">
+              Optimize delivery operations and manage multi-brand menus with our seamless billing solution.
             </p>
           </div>
         </div>

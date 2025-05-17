@@ -46,8 +46,9 @@ export default function Restaurant() {
       <div className="highlights-section10">
         <div className="highlights-container">
           <div className="highlight-text">
-            <h2>Restaurant</h2>
+            <h2>Serve Faster, Bill Smarter</h2>
             <p className="highlight-subtitle">
+              Streamline your restaurant’s billing process with our easy-to-use software — from table orders to takeaway.
             </p>
           </div>
         </div>
