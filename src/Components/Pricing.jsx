@@ -91,7 +91,7 @@ const Pricing = () => {
               <input type="text" placeholder="Enter city" required />
               <input type="text" placeholder="Enter Address" required />
 
-              <button type="submit">Submit</button>
+              <button className='proceed-payment-button'>Submit</button>
             </form>
           </div>
 

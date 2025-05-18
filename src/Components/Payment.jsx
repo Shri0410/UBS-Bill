@@ -70,7 +70,10 @@ const BillingForm = ({ open, onClose }) => {
           setFormData({ ...formData, [name]: value });
         } else if (name === "pinCode" && /^\d{0,6}$/.test(value)) {
           setFormData({ ...formData, [name]: value });
-        } else if (!["phone", "pinCode"].includes(name) && /^\d*$/.test(value)) {
+        } else if (
+          !["phone", "pinCode"].includes(name) &&
+          /^\d*$/.test(value)
+        ) {
           setFormData({ ...formData, [name]: value });
         }
         break;
@@ -125,26 +128,34 @@ const BillingForm = ({ open, onClose }) => {
                 onChange={(e) => restrictInput(e, "letters")}
                 required
               />
-              <select
-                name="countryCode"
-                value={formData.countryCode}
-                onChange={(e) => restrictInput(e, "normal")}
-                required
+              <div
+                style={{ display: "flex", gap: "8px", alignItems: "center" }}
               >
-                <option value="+91">India (+91)</option>
-                <option value="+1">USA (+1)</option>
-                <option value="+44">UK (+44)</option>
-                <option value="+61">Australia (+61)</option>
-                <option value="+971">UAE (+971)</option>
-              </select>
-              <input
-                type="tel"
-                name="phone"
-                placeholder="Phone Number"
-                value={formData.phone}
-                onChange={(e) => restrictInput(e, "digits")}
-                required
-              />
+                <select
+                  name="countryCode"
+                  value={formData.countryCode}
+                  onChange={(e) => restrictInput(e, "normal")}
+                  required
+                  // style={{ height: "38px" }} // Optional: to match input height
+                >
+                  <option value="+91">India (+91)</option>
+                  <option value="+61">Australia (+61)</option>
+                  <option value="+977">Nepal (+977)</option>
+                  <option value="+971">UAE (+971)</option>
+                  <option value="+1">USA (+1)</option>
+                  <option value="+44">UK (+44)</option>
+                </select>
+
+                <input
+                  type="tel"
+                  name="phone"
+                  placeholder="Phone Number"
+                  value={formData.phone}
+                  onChange={(e) => restrictInput(e, "digits")}
+                  required
+                />
+              </div>
+
               <input
                 type="email"
                 name="email"
@@ -325,20 +336,30 @@ const BillingForm = ({ open, onClose }) => {
               <h3 className="popup-title">Payment</h3>
             </div>
             <div className="billing-summary-box">
-              <p><strong>Billing Information</strong></p>
-              <p>{formData.firstName} {formData.lastName}</p>
+              <p>
+                <strong>Billing Information</strong>
+              </p>
+              <p>
+                {formData.firstName} {formData.lastName}
+              </p>
               <p>{formData.restAdd}</p>
+              <p>{formData.city} {formData.state}</p>
               <p>{formData.pinCode}</p>
               <p>{formData.restName}</p>
               {formData.gst && (
-                <p>GST No: <strong>{formData.gst}</strong></p>
+                <p>
+                  GST No: <strong>{formData.gst}</strong>
+                </p>
               )}
               <button className="edit-button" onClick={handleEdit}>
                 Edit
               </button>
             </div>
             <div className="button-wrapper">
-              <button className="proceed-payment-button" onClick={handlePayment}>
+              <button
+                className="proceed-payment-button"
+                onClick={handlePayment}
+              >
                 Proceed to Pay
               </button>
             </div>
