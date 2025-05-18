@@ -225,7 +225,7 @@
     top: 65%;
 }
   .img-fluid-logo {
-      width: 100%;
+      width: 140%;
       max-width: 190px;
   }
 
@@ -297,5 +297,31 @@
   .bar {
       width: 25px;
       height: 3px;
+  }
+}
+
+/* Hide vertical dots by default */
+.vertical-dots {
+  display: none;
+}
+
+/* Show only on mobile and tablet (max-width: 991px) */
+@media (max-width: 991px) {
+  .vertical-dots {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 30px;
+    height: 40px;
+    cursor: pointer;
+  }
+
+  .vertical-dots .dot {
+    width: 6px;
+    height: 6px;
+    background-color: black;
+    border-radius: 50%;
   }
 }

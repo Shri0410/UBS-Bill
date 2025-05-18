@@ -33,7 +33,11 @@ const NavPage = () => {
 
   return (
     <>
-      <nav className="navbar navbar-toggler" style={{ maxWidth: "100vw" }} ref={navRef}>
+      <nav
+        className="navbar navbar-toggler"
+        style={{ maxWidth: "100vw" }}
+        ref={navRef}
+      >
         <div className="container" style={{ margin: "0", flexWrap: "nowrap" }}>
           <div
             className="logo-text-wrapper"
@@ -47,12 +51,14 @@ const NavPage = () => {
 
           <ul className={`nav-links ${isOpen ? "open" : ""}`}>
             <li>
-              <Link to="/" onClick={handleMenuClick}>Home</Link>
+              <Link to="/" onClick={handleMenuClick}>
+                Home
+              </Link>
             </li>
 
             <li className="nav-item">
               <span className="courses">
-                Products <CgChevronDown style={{ color: "black" }} />
+                Products {/*  <CgChevronDown style={{ color: "black" }} /> */}
               </span>
               <div className="course-dropdown active" onClick={handleMenuClick}>
                 <Products />
@@ -61,7 +67,7 @@ const NavPage = () => {
 
             <li className="nav-item">
               <span className="courses">
-                Outlet Type <CgChevronDown style={{ color: "black" }} />
+                Outlet Type{/*  <CgChevronDown style={{ color: "black" }} /> */}
               </span>
               <div className="course-dropdown active" onClick={handleMenuClick}>
                 <Outlettype />
@@ -69,12 +75,14 @@ const NavPage = () => {
             </li>
 
             <li>
-              <Link to="/pricing" onClick={handleMenuClick}>Pricing</Link>
+              <Link to="/pricing" onClick={handleMenuClick}>
+                Pricing
+              </Link>
             </li>
 
             <li className="nav-item">
               <span className="courses">
-                Associate <CgChevronDown style={{ color: "black" }} />
+                Associate {/*  <CgChevronDown style={{ color: "black" }} /> */}
               </span>
               <div className="course-dropdown active" onClick={handleMenuClick}>
                 <AssociateDrop />
@@ -82,24 +90,26 @@ const NavPage = () => {
             </li>
 
             <li>
-              <Link to="/ubsbill" onClick={handleMenuClick}>Cart</Link>
+              <Link to="/ubsbill" onClick={handleMenuClick}>
+                Cart
+              </Link>
             </li>
 
             <li className="nav-item">
               <span className="courses">
-                Resources <CgChevronDown style={{ color: "black" }} />
+                Resources {/*  <CgChevronDown style={{ color: "black" }} /> */}
               </span>
-              <div className="course-dropdown active"  onClick={handleMenuClick}>
+              <div className="course-dropdown active" onClick={handleMenuClick}>
                 <Resource />
               </div>
             </li>
           </ul>
 
           {/* Hamburger Menu */}
-          <div className="hamburger" onClick={() => setIsOpen(!isOpen)}>
-            <div className={isOpen ? "bar open" : "bar"}></div>
-            <div className={isOpen ? "bar open" : "bar"}></div>
-            <div className={isOpen ? "bar open" : "bar"}></div>
+          <div className="vertical-dots" onClick={() => setIsOpen(!isOpen)}>
+            <span className="dot"></span>
+            <span className="dot"></span>
+            <span className="dot"></span>
           </div>
         </div>
       </nav>
