@@ -18,7 +18,7 @@ import Paytm from "../assets/Paytm-logo.png";
 import Razorpay from "../assets/RazorPay-logo.png";
 import Payu from "../assets/PayU-logo.png";
 import demoImage from "../assets/demo-image.png";
-import RetailPOS from "../assets/RetailPOS1.png";
+import RetailPOS from "../assets/retail.png";
 
 import QSR from "../assets/outlets/qsr.png";
 import CloudKitchen from "../assets/outlets/CloudKitchen.png";
@@ -33,7 +33,7 @@ import Hotel from "../assets/outlets/Hotel.png";
 import ZomatoLogo from "../assets/Zomato.png";
 import SwiggyLogo from "../assets/Swiggy.png";
 import UberEatsLogo from "../assets/Uber.png";
-import KFC from "../assets/KFC.png";
+import KFC from "../assets/KFC.png"
 import Aroma from "../assets/Aroma.png";
 import BurgerKing from "../assets/BurgerKing.png";
 import GraceIndia from "../assets/GraceIndia.png";
