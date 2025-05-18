@@ -1,24 +1,30 @@
-import React from "react";
 import "./UBSBill.css";
-import Footer from "../Layouts/Footer";
-import UBSImage from "../assets/UBSCart.png";
-
+import Cart from "../assets/cart.png";
 
 const UBSBill = () => {
-    return (
-      <div className="ubsbill-wrapper">
+  return (
+    <div className="ubsbill-wrapper" style={{alignItems:"center",
+      justifyContent : "center"
+    }}>
+      <img  style={{
         
-  
-        <div className="ubsbill-image-container">
-          <img
-            src={UBSImage}
-            alt="UBSBill Preview"
-            className="ubsbill-main-image"
-          />
-        </div>
-        
-      </div>
-    );
-  };
-  
-  export default UBSBill;
+          width : "15rem",
+          height : "15rem"
+        }}
+     
+      alt="cart" src={Cart}></img>
+
+      <h3
+        style={{
+          // padding: "15rem 15rem 15rem 15rem",
+          // justifyContent : "center",
+          // alignItems: "center"
+        }}
+      >
+        Page Under Development
+      </h3>
+    </div>
+  );
+};
+
+export default UBSBill;

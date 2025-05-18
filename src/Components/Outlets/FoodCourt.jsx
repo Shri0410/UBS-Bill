@@ -1,6 +1,7 @@
 import React from "react";
 import Template from "./Template";
 import BakeryImg from "../../assets/outlets/flaticons/fc.png"
+import fcourtBanner from "../../assets/OutletBaner/foodCourt.jpg"
 
 export default function FoodCourt() {
   return (
@@ -8,7 +9,11 @@ export default function FoodCourt() {
         <style>{`
         .highlights-section5 {
           background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
+<<<<<<< HEAD
                       url("/src/assets/OutletBaner/QSRP.jpg") center center;
+=======
+                      url(${fcourtBanner}) center center;
+>>>>>>> 814e09fba905b8fbec29f35e62f38111c76c11e6
           background-size: cover;
           width: 100%;
           height: auto;

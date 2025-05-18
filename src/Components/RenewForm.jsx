@@ -90,7 +90,7 @@ const RenewForm = ({ open, onClose, onProceedToBilling }) => {
         <form className="renew-form" onSubmit={handleSubmit}>
           <input
             type="text"
-            placeholder="Customer ID"
+            placeholder="Existing Customer i'd"
             value={custID}
             onChange={(e) => {
               if (/^\d*$/.test(e.target.value)) setCustID(e.target.value);

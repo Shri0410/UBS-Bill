@@ -28,8 +28,10 @@ export default function RetailPOS() {
             </p>
           </div>
 
-          <div className="system-image">
-            <img src={Retail} alt="Retail Billing Software" />
+          <div className="system-image" >
+            <img src={Retail} alt="Retail Billing Software" style={{
+            height : "100%"
+          }}/>
           </div>
         </div>
       </div>

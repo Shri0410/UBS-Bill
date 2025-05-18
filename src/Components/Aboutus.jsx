@@ -5,12 +5,16 @@ import Mission from "./Mission";
 import Vision from "./Vision";
 import Values from "./Values";
 import Softwares from "./Softwares";
+import aboutBanner from "../assets/About/aboutbanner.png";
 
 const Aboutus = () => {
   return (
     <div className="about-container">
       <div className="about-intro">
         <h2 className="about-heading">
+          <div style={{ maxWidth: "1400px" }}>
+            <img alt="aboutbanner" src={aboutBanner}></img>
+          </div>
           Simplifying Restaurant Operations with Smart POS Solutions
         </h2>
         <p className="about-description">
@@ -23,7 +27,7 @@ const Aboutus = () => {
 
       {/* Mission Vision Values */}
       <Vision />
-      <Mission/>
+      <Mission />
       <Values />
 
       {/* Overlay Image */}
