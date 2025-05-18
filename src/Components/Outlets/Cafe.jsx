@@ -8,38 +8,68 @@ export default function Cafe() {
       <style>{`
         .highlights-section11 {
           background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
-                      url("/src/assets/OutletBaner/cafeBanner.jpg") center center;
+                      url("/src/assets/OutletBaner/QSRP.jpg") center center;
           background-size: cover;
           width: 100%;
-          height: 250px;
+          height: auto;
           color: white;
-          padding: 50px 20px;
-          margin-top : 50px;
+          padding: 60px 20px;
+          margin-top: 50px;
         }
 
         .highlights-container {
           max-width: 1200px;
           margin: 0 auto;
           display: flex;
+          flex-direction: row;
           flex-wrap: wrap;
           align-items: center;
-          gap: 0px;
         }
 
         .highlight-text {
           flex: 1;
-          margin-top: 40px;
           min-width: 300px;
         }
 
         .highlight-text h2 {
-          font-size: 45px;
+          font-size: 40px;
           font-weight: 600;
           margin-bottom: 10px;
         }
 
         .highlight-subtitle {
-          font-size: 20px;
+          font-size: 18px;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+          .highlights-section3 {
+            padding: 40px 15px;
+            text-align: center;
+          }
+
+          .highlights-container {
+            flex-direction: column;
+            align-items: center;
+          }
+
+          .highlight-text h2 {
+            font-size: 28px;
+          }
+
+          .highlight-subtitle {
+            font-size: 16px;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .highlight-text h2 {
+            font-size: 24px;
+          }
+
+          .highlight-subtitle {
+            font-size: 15px;
+          }
         }
       `}</style>
             {/* Highlight Section */}
@@ -57,9 +87,13 @@ export default function Cafe() {
         header="Cafe Management"
         imageOne={BakeryImg}
         altOne="Food Court Management"
-        content="Crafted for cozy cafés and coffee houses, our Café Management Software simplifies day-to-day operations, from order processing to inventory tracking — so you can focus on creating great experiences for your customers.
+        content="Create a relaxed yet efficient customer experience with cafe billing software tailored for fast, frequent orders. Handle table service, counter billing, and takeaway seamlessly through an intuitive POS.
 
-Seamlessly handle dine-in, takeaway, and digital menu orders with an intuitive POS interface. Enable quick billing, manage loyalty programs, and offer personalized discounts — all while syncing with kitchen orders in real-time.
+Support loyalty programs, coffee combos, and snack modifiers effortlessly. The system also manages shift timings, employee roles, and supplier restocking.
+
+Get real-time reports on peak hours, item-wise sales, and inventory usage to make better decisions.
+
+Perfect for indie cafes, chains, and kiosks, our solution ensures smooth operations behind every cup served.
 
 Track stock levels of ingredients, monitor best-selling items, and get smart analytics to guide menu decisions. Our solution supports you in reducing wait times, minimizing waste, and delivering consistent service."
       />

@@ -11,35 +11,65 @@ export default function Qsr() {
                       url("/src/assets/OutletBaner/QSRP.jpg") center center;
           background-size: cover;
           width: 100%;
-          height: 250px;
+          height: auto;
           color: white;
-          padding: 50px 20px;
-          margin-top : 50px;
+          padding: 60px 20px;
+          margin-top: 50px;
         }
 
         .highlights-container {
           max-width: 1200px;
           margin: 0 auto;
           display: flex;
+          flex-direction: row;
           flex-wrap: wrap;
           align-items: center;
-          gap: 0px;
         }
 
         .highlight-text {
           flex: 1;
-          margin-top: 40px;
           min-width: 300px;
         }
 
         .highlight-text h2 {
-          font-size: 45px;
+          font-size: 40px;
           font-weight: 600;
-          margin-bottom: 1px;
+          margin-bottom: 10px;
         }
 
         .highlight-subtitle {
-          font-size: 20px;
+          font-size: 18px;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+          .highlights-section3 {
+            padding: 40px 15px;
+            text-align: center;
+          }
+
+          .highlights-container {
+            flex-direction: column;
+            align-items: center;
+          }
+
+          .highlight-text h2 {
+            font-size: 28px;
+          }
+
+          .highlight-subtitle {
+            font-size: 16px;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .highlight-text h2 {
+            font-size: 24px;
+          }
+
+          .highlight-subtitle {
+            font-size: 15px;
+          }
         }
       `}</style>
 
@@ -49,7 +79,7 @@ export default function Qsr() {
           <div className="highlight-text">
             <h2>Simplify Orders, Speed Up Service.</h2>
             <p className="highlight-subtitle">
-              Power your quick service restaurant with fast, reliable billing software built for peak efficiency.            
+              Power your quick service restaurant with fast, reliable billing software built for peak efficiency.
             </p>
           </div>
         </div>
@@ -59,7 +89,11 @@ export default function Qsr() {
         header="QSR"
         imageOne={BakeryImg}
         altOne="AI Collaboration"
-        content="As strategic partners, we collaborate closely with clients, aligning our expertise with their goals. Through tailored solutions and open communication, we go beyond expectations, delivering innovative results and lasting value."
+        content={`Our QSR billing solution is designed to match the fast-paced nature of quick service environments — delivering speed, accuracy, and convenience at every step. From single-counter kiosks to high-traffic outlets, our platform ensures rapid order processing, streamlined payments, and real-time reporting.
+
+Optimize peak-hour performance with touch-friendly POS, kitchen display integration, and queue management tools. With automated combos, customizable menus, and smart modifiers, order accuracy and upselling become effortless.
+
+Manage dine-in, takeaway, and online orders from one centralized system, with instant sync across devices and locations. Integrated inventory and shift-wise tracking reduce waste and maximize efficiency.`}
       />
     </div>
   );

@@ -8,38 +8,68 @@ export default function Fow() {
             <style>{`
         .highlights-section7 {
           background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
-                      url("/src/assets/OutletBaner/foodTruck.jpg") center center;
+                      url("/src/assets/OutletBaner/QSRP.jpg") center center;
           background-size: cover;
           width: 100%;
-          height: 250px;
+          height: auto;
           color: white;
-          padding: 50px 20px;
-          margin-top : 50px;
+          padding: 60px 20px;
+          margin-top: 50px;
         }
 
         .highlights-container {
           max-width: 1200px;
           margin: 0 auto;
           display: flex;
+          flex-direction: row;
           flex-wrap: wrap;
           align-items: center;
-          gap: 0px;
         }
 
         .highlight-text {
           flex: 1;
-          margin-top: 40px;
           min-width: 300px;
         }
 
         .highlight-text h2 {
-          font-size: 45px;
+          font-size: 40px;
           font-weight: 600;
           margin-bottom: 10px;
         }
 
         .highlight-subtitle {
-          font-size: 20px;
+          font-size: 18px;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+          .highlights-section3 {
+            padding: 40px 15px;
+            text-align: center;
+          }
+
+          .highlights-container {
+            flex-direction: column;
+            align-items: center;
+          }
+
+          .highlight-text h2 {
+            font-size: 28px;
+          }
+
+          .highlight-subtitle {
+            font-size: 16px;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .highlight-text h2 {
+            font-size: 24px;
+          }
+
+          .highlight-subtitle {
+            font-size: 15px;
+          }
         }
       `}</style>
             {/* Highlight Section */}
@@ -57,9 +87,12 @@ export default function Fow() {
         header="Food On Wheels"
         imageOne={BakeryImg}
         altOne="Food Court Management"
-        content="We empower mobile food businesses with smart technology that moves with them. Our Food on Wheels solutions are crafted for food trucks, pop-up stalls, and mobile kitchens — enabling seamless operations whether you're parked at festivals, markets, or busy street corners.
+        content="Our billing software for food trucks is optimized for mobility and speed. Whether you're parked at a festival or on a rotating route, manage orders, inventory, and payments on-the-go with a compact, cloud-based solution.
 
-From order-taking and digital invoicing to real-time inventory tracking and offline billing support, our platform ensures smooth service on the go. With GPS-based reporting, route optimization tools, and integrated payment options, you can manage your mobile kitchen from anywhere."
+Accept orders quickly through touchscreen POS, digital wallets, and QR payments. Auto-calculate taxes, customize daily menus, and track sales — even in low-connectivity zones using offline sync features.
+
+Monitor ingredient usage, manage batch prep, and generate daily performance reports without needing extra staff or hardware.
+From single-truck startups to expanding fleets, our system grows with you — enabling consistency, speed, and customer satisfaction on every street."
       />
     </div>
   );

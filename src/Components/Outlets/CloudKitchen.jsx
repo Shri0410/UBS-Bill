@@ -8,38 +8,68 @@ export default function CloudKitchen() {
             <style>{`
         .highlights-section4 {
           background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
-                      url("/src/assets/OutletBaner/cloudKitchen.jpg") center center;
+                      url("/src/assets/OutletBaner/QSRP.jpg") center center;
           background-size: cover;
           width: 100%;
-          height: 250px;
+          height: auto;
           color: white;
-          padding: 50px 20px;
-          margin-top : 50px;
+          padding: 60px 20px;
+          margin-top: 50px;
         }
 
         .highlights-container {
           max-width: 1200px;
           margin: 0 auto;
           display: flex;
+          flex-direction: row;
           flex-wrap: wrap;
           align-items: center;
-          gap: 0px;
         }
 
         .highlight-text {
           flex: 1;
-          margin-top: 40px;
           min-width: 300px;
         }
 
         .highlight-text h2 {
-          font-size: 45px;
+          font-size: 40px;
           font-weight: 600;
           margin-bottom: 10px;
         }
 
         .highlight-subtitle {
-          font-size: 20px;
+          font-size: 18px;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+          .highlights-section3 {
+            padding: 40px 15px;
+            text-align: center;
+          }
+
+          .highlights-container {
+            flex-direction: column;
+            align-items: center;
+          }
+
+          .highlight-text h2 {
+            font-size: 28px;
+          }
+
+          .highlight-subtitle {
+            font-size: 16px;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .highlight-text h2 {
+            font-size: 24px;
+          }
+
+          .highlight-subtitle {
+            font-size: 15px;
+          }
         }
       `}</style>
             {/* Highlight Section */}
@@ -57,7 +87,11 @@ export default function CloudKitchen() {
         header="Cloud Kitchen"
         imageOne={BakeryImg}
         altOne="AI Collaboration"
-        content="As strategic partners to cloud kitchens, we work closely with our clients to streamline operations, optimize delivery workflows, and enhance customer experiences. With customized solutions and clear communication, we empower cloud kitchens to scale efficiently, reduce overheads, and deliver consistent, high-quality food service."
+        content="Our cloud kitchen billing solution is built for delivery-first businesses, offering full control over multi-brand kitchens through one unified system. Manage virtual menus, delivery platforms, and shared inventory with real-time visibility and accuracy.
+
+Enable fast order flow with kitchen display systems, auto-order import from aggregators, and station-level order routing. Our software simplifies multi-brand management while ensuring each outlet maintains identity and efficiency.
+
+Track item-wise costs, batch-level prep, and wastage analytics to reduce overhead and enhance profitability. With integrated reporting and centralized pricing, managing a scalable, data-driven cloud kitchen becomes seamless."
       />
 
     </div>

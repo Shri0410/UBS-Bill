@@ -8,38 +8,68 @@ export default function Juicery() {
             <style>{`
         .highlights-section3 {
           background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
-                      url("/src/assets/OutletBaner/Juice.jpg") center center;
+                      url("/src/assets/OutletBaner/QSRP.jpg") center center;
           background-size: cover;
           width: 100%;
-          height: 250px;
+          height: auto;
           color: white;
-          padding: 50px 20px;
-          margin-top : 50px;
+          padding: 60px 20px;
+          margin-top: 50px;
         }
 
         .highlights-container {
           max-width: 1200px;
           margin: 0 auto;
           display: flex;
+          flex-direction: row;
           flex-wrap: wrap;
           align-items: center;
-          gap: 0px;
         }
 
         .highlight-text {
           flex: 1;
-          margin-top: 40px;
           min-width: 300px;
         }
 
         .highlight-text h2 {
-          font-size: 45px;
+          font-size: 40px;
           font-weight: 600;
           margin-bottom: 10px;
         }
 
         .highlight-subtitle {
-          font-size: 20px;
+          font-size: 18px;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+          .highlights-section3 {
+            padding: 40px 15px;
+            text-align: center;
+          }
+
+          .highlights-container {
+            flex-direction: column;
+            align-items: center;
+          }
+
+          .highlight-text h2 {
+            font-size: 28px;
+          }
+
+          .highlight-subtitle {
+            font-size: 16px;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .highlight-text h2 {
+            font-size: 24px;
+          }
+
+          .highlight-subtitle {
+            font-size: 15px;
+          }
         }
       `}</style>
             {/* Highlight Section */}
@@ -57,9 +87,13 @@ export default function Juicery() {
         header="Juicery Management"
         imageOne={BakeryImg}
         altOne="Food Court Management"
-        content="Keep your juicery fresh and flowing with our smart management solution designed for juice bars, smoothie counters, and detox cafés. From seasonal fruits to daily sales, our system helps you stay in complete control of your operations.
+        content="Built for health-focused brands, our juicery billing software streamlines counter sales, order tracking, and recipe-level stock management. Create juices, smoothies, and detox packs with precision and speed.
 
-With features like real-time billing, customizable combos, and ingredient-based inventory tracking, you can serve up health and flavor with zero hassle. Track freshness, reduce wastage, and manage supplier stock seamlessly — all while enhancing your customer’s experience with faster checkouts and loyalty benefits."
+Customize your offerings with add-ons, dietary tags, and quick-reorder options. Enable fast billing, mobile payments, and integrations with online delivery platforms.
+
+Get real-time insights on fruit and ingredient usage, automate procurement alerts, and manage seasonal menus with ease.
+
+From high-street juice bars to multi-branch wellness brands, our solution delivers freshness, both in service and operations."
       />
     </div>
   );
