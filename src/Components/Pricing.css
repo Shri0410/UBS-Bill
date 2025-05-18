@@ -7,8 +7,6 @@
   
   /*Highlight Section*/
   .highlights-section2 {
-  background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
-    url("/src/assets/billing2.jpg") fixed center center;
   background-size: cover;
   width: 100%;
   color: white;

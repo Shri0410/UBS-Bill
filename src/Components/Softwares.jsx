@@ -1,5 +1,5 @@
 import React from "react";
-import "./MVV.css"; 
+import "./MVV.css";
 import Pos from "../assets/About/Pos.png";
 import Tracker from "../assets/About/Tracker.png";
 import Crm from "../assets/About/CRM2.png";
@@ -51,7 +51,9 @@ function Softwares() {
         {userTypes.map((userType, index) => (
           <div key={index} className="user-type">
             <img src={userType.image} alt={userType.label} />
-            <h3 style={{ fontWeight: userType.fontWeight }}>{userType.label}</h3>
+            <h3 style={{ fontWeight: userType.fontWeight }}>
+              {userType.label}
+            </h3>
           </div>
         ))}
       </div>
@@ -64,7 +66,13 @@ function Softwares() {
         <div className="why-us-text">
           <h2>Why Choose Us?</h2>
           <p>
-            Syntiaro Solution have the expertise and resources required to design, develop and manage the highly available and highly secure technology platform that you need, giving you the time and confidence to focus on running your business. Here are 4 reasons why you should choose us to build your infrastructure, support your people and systems, enhance your productivity and give you a real competitive edge.
+            UBSBill Solution have the expertise and resources required to
+            design, develop and manage the highly available and highly secure
+            technology platform that you need, giving you the time and
+            confidence to focus on running your business. Here are 4 reasons why
+            you should choose us to build your infrastructure, support your
+            people and systems, enhance your productivity and give you a real
+            competitive edge.
           </p>
         </div>
       </div>
