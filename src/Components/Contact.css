@@ -119,15 +119,58 @@
     font-weight: bold;
     color: #1a3d2d;
   }
-  
-  @media (max-width: 768px) {
-    .con-container {
-      flex-direction: column;
-      padding: 20px;
-    }
-  
-    .mobile-group {
-      flex-direction: column;
-    }
+ @media (max-width: 768px) {
+  .con-container {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+    box-sizing: border-box;
+    width: 100%;
+    overflow-x: hidden;
   }
-  
+
+  .form-container {
+    margin: 0 -15px;
+    min-width: 100%;
+    box-sizing: border-box;
+    padding: 0 10px;
+  }
+
+  .demo-form input,
+  .demo-form select {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .mobile-group {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .demo-form button {
+    width: 100%;
+  }
+}
+/* Tablet View: 768px to 1024px */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .con-container {
+    flex-direction: column;
+    padding: 40px;
+    align-items: center;
+  }
+
+  .form-container {
+    width: 80%; /* Make it wider than mobile */
+    max-width: 600px; /* Prevent it from being too wide */
+    margin: 0 0;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .demo-form input,
+  .demo-form select,
+  .demo-form button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
