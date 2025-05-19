@@ -37,7 +37,7 @@
   border-radius: 12px;
   object-fit: cover;
   display: block;
-  background: #eee;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9f5ff 100%);
 }
 
 @media screen and (max-width: 768px) {

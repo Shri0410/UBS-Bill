@@ -1,6 +1,6 @@
 import React from "react";
 import Template from "./Template";
-import BakeryImg from "../../assets/outlets/flaticons/qsr.png";
+import BakeryImg from "../../assets/outlets/flaticons/qsr1.png";
 import qsrbanner from "../../assets/OutletBaner/QSRP.jpg";
 
 export default function Qsr() {

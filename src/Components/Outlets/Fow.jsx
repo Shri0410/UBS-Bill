@@ -1,6 +1,6 @@
 import React from "react";
 import Template from "./Template";
-import BakeryImg from "../../assets/outlets/flaticons/fc.png"
+import BakeryImg from "../../assets/outlets/flaticons/fow1.png"
 import fowBanner from "../../assets/OutletBaner/foodTruck.jpg"
 
 export default function Fow() {

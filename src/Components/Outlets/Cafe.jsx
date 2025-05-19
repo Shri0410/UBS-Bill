@@ -1,7 +1,7 @@
 import React from "react";
 import Template from "./Template";
-import BakeryImg from "../../assets/outlets/flaticons/cafe.png"
-import cafeBanner from "../../assets/OutletBaner/cafeBanner.jpg"
+import BakeryImg from "../../assets/outlets/flaticons/cafe1.png";
+import cafeBanner from "../../assets/OutletBaner/cafeBanner.jpg";
 
 export default function Cafe() {
   return (

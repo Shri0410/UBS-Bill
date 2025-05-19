@@ -1,6 +1,6 @@
 import React from "react";
 import Template from "./Template";
-import BakeryImg from "../../assets/outlets/flaticons/ck.png"
+import BakeryImg from "../../assets/outlets/flaticons/ck1.png"
 import cktBanner from "../../assets/OutletBaner/cloudKitchen.jpg"
 
 export default function CloudKitchen() {
