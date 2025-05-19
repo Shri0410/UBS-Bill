@@ -153,6 +153,11 @@ const Home = () => {
               alt="Cafe Menu"
               style={{ width: "70%", height: "auto" }}
             />
+            <img
+              src={cafeMenu}
+              alt="Cafe Menu"
+              style={{ width: "70%", height: "auto" }}
+            />
           </div>
 
           <div className="system-content">
@@ -365,7 +370,7 @@ const Home = () => {
                 <input type="text" placeholder="Restaurant Name" required />
                 <input type="text" placeholder="Owner Name" required />
                 <input type="email" placeholder="Email" required />
-
+                
                 <div className="mobile-group" >
                   <select required >
                     <option value="+91">INDIA (+91)</option>
@@ -373,13 +378,14 @@ const Home = () => {
                     <option value="+44">UK (+44)</option>
                   </select>
                   <input type="tel" placeholder="Owner Mobile" required />
+                
                 </div>
 
                 <input type="text" placeholder="Enter city" required />
                 <input type="text" placeholder="Enter Address" required />
 
                 <button className="dfbtn">Submit</button>
-              </form>
+              </form > 
             </div>
 
             {/* Right Side Image & Text */}
@@ -394,3 +400,4 @@ const Home = () => {
 };
 
 export default Home;
+
