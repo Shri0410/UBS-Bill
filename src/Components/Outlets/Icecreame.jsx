@@ -1,6 +1,6 @@
 import React from "react";
 import Template from "./Template";
-import BakeryImg from "../../assets/outlets/flaticons/ice.png"
+import BakeryImg from "../../assets/outlets/flaticons/ice1.png"
 import iceBanner from "../../assets/OutletBaner/ice.png"
 
 export default function Icecreame() {

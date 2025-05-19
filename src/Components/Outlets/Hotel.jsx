@@ -1,6 +1,6 @@
 import React from "react";
 import Template from "./Template";
-import BakeryImg from "../../assets/outlets/flaticons/hotel.png"
+import BakeryImg from "../../assets/outlets/flaticons/hotel1.png"
 import HotelBanner from "../../assets/OutletBaner/hotelBanner.jpg"
 
 export default function Hotel() {

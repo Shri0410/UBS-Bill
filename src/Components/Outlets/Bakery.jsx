@@ -1,7 +1,7 @@
 import React from "react";
 import Template from "./Template";
-import BakeryImg from "../../assets/outlets/flaticons/bakery.png"
-import bakerybanner from "../../assets/OutletBaner/BakeryBanner.jpg"
+import BakeryImg from "../../assets/outlets/flaticons/bakery2.png";
+import bakerybanner from "../../assets/OutletBaner/BakeryBanner.jpg";
 
 
 export default function Bakery() {

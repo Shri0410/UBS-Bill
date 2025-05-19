@@ -18,7 +18,7 @@ export default function Template({
         <div className="content-text">
           <h2>{header}</h2>
           <p>{content}</p>
-          <button className="proceed-payment-button" onClick={onButtonClick} style={{float : "right"}}>
+          <button className="proceed-payment-button" onClick={onButtonClick}>
             {buttonText}
           </button>
         </div>

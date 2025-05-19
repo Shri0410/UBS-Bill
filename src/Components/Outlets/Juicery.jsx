@@ -30,7 +30,6 @@ export default function Juicery() {
           flex: 1;
           min-width: 300px;
         }
-
         .highlight-text h2 {
           font-size: 40px;
           font-weight: 600;
