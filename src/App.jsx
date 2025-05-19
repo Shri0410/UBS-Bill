@@ -37,8 +37,10 @@ import Privacy from "./Components/PrivacyPolicy";
 import ProceedPay from "./Components/ProceedPay";
 import Terms from "./Components/TermsAndCondition";
 import ReturnPolicy from "./Components/ReturnPolicy";
+import InvoiceGenerator from './Components/PdfGeneration/InvoiceGenerator';
 
 function App() {
+  const userId = 'user123'; 
   return (
     <>
       {/* Navbar */}
@@ -83,7 +85,10 @@ function App() {
           <Route exact path="/return" element={<ReturnPolicy />} />
           <Route exact path="/terms" element={<Terms />} />
       </Routes>
-
+      <div>
+        <h1 style={{ textAlign: 'center', marginTop: '20px' }}>UBS Bill</h1>
+        <InvoiceGenerator userId={userId} />
+      </div>
       {/* Floating Button Apply */}
 
       <EnquiryPopup />
