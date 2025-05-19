@@ -15,7 +15,7 @@ const Aboutus = () => {
           <img
             alt="aboutbanner"
             src={aboutBanner}
-            style={{ maxWidth: "1300px" }}
+            className="about-banner-img"
           ></img>
         </div>
         <h2 className="about-heading">
