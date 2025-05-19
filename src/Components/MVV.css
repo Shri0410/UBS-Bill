@@ -59,8 +59,13 @@
     padding: 20px;
   }
 
-  .mission-left,
+  /* Reorder image to come first */
   .mission-right {
+    order: -1; 
+    padding: 10px;
+  }
+
+  .mission-left {
     padding: 10px;
   }
 
@@ -68,12 +73,13 @@
     font-size: 26px;
   }
 }
+
 /* Mission End */
 /* Vision */
 
 .vision-hero {
-  width: 100%;
-  height: 70vh;
+  width: 90%;
+  height: 40vh;
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
@@ -124,9 +130,18 @@
 
 /* Responsive Design */
 @media (max-width: 768px) {
-  .vision-hero {
-    height: 40vh;
-    background-size: cover;
+  .vision-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .vision-left,
+  .vision-right {
+    padding: 10px;
+  }
+
+  .vision-title {
+    font-size: 26px;
   }
 
   @media (max-width: 425px) {
@@ -191,6 +206,30 @@
   padding: 10px 0;
   line-height: 1.4;
   text-align: justify;
+}
+@media (max-width: 768px) {
+  .values-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .values-left,
+  .values-right {
+    padding: 10px;
+  }
+
+  .values-title {
+    font-size: 26px;
+  }
+
+  @media (max-width: 425px) {
+  .values-section {
+    height: 57rem;
+  }
+  }
+  .values-title {
+    font-size: 24px;
+  }
 }
 
 /* Values */

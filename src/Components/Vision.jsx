@@ -1,7 +1,6 @@
 import React from "react";
 import "./MVV.css";
 import VisionData from "../assets/About/mission.png";
-import Vi1 from "../assets/About/vis.PNG";
 
 const info = [
   {
