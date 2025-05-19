@@ -153,11 +153,6 @@ const Home = () => {
               alt="Cafe Menu"
               style={{ width: "70%", height: "auto" }}
             />
-            <img
-              src={cafeMenu}
-              alt="Cafe Menu"
-              style={{ width: "70%", height: "auto" }}
-            />
           </div>
 
           <div className="system-content">
