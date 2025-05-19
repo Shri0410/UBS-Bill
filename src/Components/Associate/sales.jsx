@@ -1,6 +1,6 @@
 import React from "react";
 import "./sales.css";
-import salesImage from "../../assets/Sales.jpg";
+import salesImage from "../../assets/salesperson.png";
 import billingImage from "./Associate.png"
 
 const Sales = () => {
