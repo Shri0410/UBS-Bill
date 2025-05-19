@@ -1,31 +1,70 @@
-import React from "react";
+import React, { useState } from "react";
 
-export default function ProceedPay() {
-  const handlePayment = async () => {
+export default function PaymentForm() {
+  const [amount, setAmount] = useState("");
+  const [loading, setLoading] = useState(false);
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+
+    const paymentData = {
+      amount: parseInt(amount) * 100,
+      redirectUrl: "http://localhost:3000/payment-status"
+    };
+
     try {
-      const response = await fetch("http://localhost:8080/api/payment/initiate", {
+      setLoading(true);
+
+      const response = await fetch("http://localhost:9000/api/payment/initiate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ amount: 1, userId: "123" }),
+        body: JSON.stringify(paymentData)
       });
 
-      if (!response.ok) {
-        throw new Error("Payment failed");
+      const data = await response.json();
+      console.log("Payment response:", data);
+
+      // 🔁 Optionally redirect if a URL is returned:
+      if (data.paymentUrl) {
+        window.location.href = data.paymentUrl;
       }
 
-      const data = await response.json();
-      window.location.href = data.redirectUrl;
     } catch (error) {
-      console.error("Payment error:", error);
-      alert("Payment failed. Please try again.");
+      console.error("Payment initiation failed:", error);
+    } finally {
+      setLoading(false);
     }
   };
 
   return (
-    <div className="button-wrapper" style={{ margin: "5rem" }}>
-      <button className="proceed-payment-button" onClick={handlePayment}>
-        Proceed to Pay
+    <form onSubmit={handleSubmit} style={formStyle}>
+      <h2>Pay with PhonePe</h2>
+
+      <label>
+        Amount (Rs):
+        <input
+          type="number"
+          value={amount}
+          onChange={(e) => setAmount(e.target.value)}
+          required
+          placeholder="e.g., 500"
+        />
+      </label>
+
+      <button type="submit" disabled={loading || !amount}>
+        {loading ? "Processing..." : "Pay Now"}
       </button>
-    </div>
+    </form>
   );
 }
+
+const formStyle = {
+  maxWidth: "400px",
+  margin: "20px auto",
+  padding: "20px",
+  border: "1px solid #ccc",
+  borderRadius: "8px",
+  display: "flex",
+  flexDirection: "column",
+  gap: "12px"
+};

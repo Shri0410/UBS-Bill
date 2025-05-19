@@ -1,5 +1,5 @@
 import React from "react";
-import cafeMenu from "../assets/cafeMenu.jpg";
+import cafeMenu from "../assets/rest.jpg";
 import Banner from "../assets/HomeMain.png";
 import "../Components/Home.css";
 import Software from "../assets/software.png";
@@ -17,8 +17,8 @@ import Gpay from "../assets/gpay-logo.png";
 import Paytm from "../assets/Paytm-logo.png";
 import Razorpay from "../assets/RazorPay-logo.png";
 import Payu from "../assets/PayU-logo.png";
-import demoImage from "../assets/demo-image.png";
-import RetailPOS from "../assets/RetailPOS1.png";
+import demoImage from "../assets/contact1.png";
+import RetailPOS from "../assets/retail.png";
 
 import QSR from "../assets/outlets/qsr.png";
 import CloudKitchen from "../assets/outlets/CloudKitchen.png";
@@ -148,7 +148,11 @@ const Home = () => {
       <div className="restaurant-system-section">
         <div className="system-container">
           <div className="system-image">
-            <img src={cafeMenu} alt="Cafe Menu" />
+            <img
+              src={cafeMenu}
+              alt="Cafe Menu"
+              style={{ width: "70%", height: "auto" }}
+            />
           </div>
 
           <div className="system-content">
@@ -362,8 +366,8 @@ const Home = () => {
                 <input type="text" placeholder="Owner Name" required />
                 <input type="email" placeholder="Email" required />
 
-                <div className="mobile-group">
-                  <select required>
+                <div className="mobile-group" >
+                  <select required >
                     <option value="+91">INDIA (+91)</option>
                     <option value="+1">USA (+1)</option>
                     <option value="+44">UK (+44)</option>
@@ -374,7 +378,7 @@ const Home = () => {
                 <input type="text" placeholder="Enter city" required />
                 <input type="text" placeholder="Enter Address" required />
 
-                <button className="dfbtn" >Submit</button>
+                <button className="dfbtn">Submit</button>
               </form>
             </div>
 
