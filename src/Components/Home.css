@@ -841,17 +841,12 @@
 }
 
 .mobile-group select {
-  flex: 1;
+  flex: 0;
 }
 
 .mobile-group input {
-  flex: 2;
+  flex: 0;
 }
-
-.recaptcha {
-  margin-top: 10px;
-}
-
 
 .dfbtn {
   padding: 10px 25px;

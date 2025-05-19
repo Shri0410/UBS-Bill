@@ -1,6 +1,6 @@
 import React from "react";
 import Template from "./Template";
-import cafeMenu from "../../assets/cafeMenu.jpg";
+import cafeMenu from "../../assets/rest.jpg";
 
 export default function RestaurantPOS() {
   return (
@@ -9,7 +9,7 @@ export default function RestaurantPOS() {
 
          <div className="system-container" style={{marginTop : "50px"}}>
                   <div className="system-image">
-                    <img src={cafeMenu} alt="Cafe Menu" />
+                    <img src={cafeMenu} alt="Cafe Menu" style={{width : "70%", height : "auto"}}/>
                   </div>
         
                   <div className="system-content">

@@ -32,10 +32,6 @@ const Contact = () => {
               <input type="text" placeholder="Enter city" required />
               <input type="text" placeholder="Enter Address" required />
 
-              <div className="recaptcha">
-                <p>[Recaptcha]</p>
-              </div>
-
               <button type="submit">Submit</button>
             </form>
           </div>

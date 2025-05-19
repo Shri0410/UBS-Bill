@@ -175,16 +175,13 @@
   }
   
   .mobile-group select {
-    flex: 1;
+    flex: 0;
   }
   
   .mobile-group input {
     flex: 2;
   }
   
-  .recaptcha {
-    margin-top: 10px;
-  }
   
   .demo-form button {
     background-color: #144c2f;
