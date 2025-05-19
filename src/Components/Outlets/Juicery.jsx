@@ -17,7 +17,6 @@ export default function Juicery() {
           padding: 60px 20px;
           margin-top: 50px;
         }
-
         .highlights-container {
           max-width: 1200px;
           margin: 0 auto;
@@ -31,7 +30,6 @@ export default function Juicery() {
           flex: 1;
           min-width: 300px;
         }
-
         .highlight-text h2 {
           font-size: 40px;
           font-weight: 600;

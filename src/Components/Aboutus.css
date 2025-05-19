@@ -51,29 +51,13 @@
   .benefit-card {
     flex: 1;
     min-width: 250px;
-    background-color: #fafafa;
+    background-color: #fff;
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
   }
   
-  /* Gift Section */
-  .gift {
-    background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(148, 148, 148, 0.6)),
-      url("/src/assets/about.jpeg") fixed center center;
-    background-size: auto, auto;
-    background-size: cover;
-    padding: 60px;
-    color: white;
-  }
 
-  .gift h2 {
-    font-weight: 600;
-    font-size: 24px;
-    color: #ffffff;
-    overflow: hidden;
-  }
-  
 
   
 /* Tablet */

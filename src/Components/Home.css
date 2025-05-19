@@ -823,7 +823,7 @@
   font-size: 1rem;
   border: 1px solid #e0e0e0;
   border-radius: 8px;
-  background-color: #fafafa;
+  background-color: #fff;
   color: #333;
   outline: none;
   transition: border 0.3s ease;
@@ -841,19 +841,14 @@
 }
 
 .mobile-group select {
-  flex: 1;
+  flex: 0;
 }
 
 .mobile-group input {
-  flex: 2;
+  flex: 0;
 }
 
-.recaptcha {
-  margin-top: 10px;
-}
-
-
-.demo-form button {
+.dfbtn {
   padding: 10px 25px;
   border: none; /* Removed border */
   background-color: #fff;
@@ -866,7 +861,7 @@
   border: 2px solid #000000; 
 }
 
-.demo-form button:hover {
+.dfbtn:hover {
   background-color: #1da63c; /* Bootstrap success color */
   color: white;
   border-color: #1da63c;

@@ -1,4 +1,5 @@
 .pricing-page {
+<<<<<<< HEAD
   padding: 60px 0px;
   font-family: 'Poppins', sans-serif;
   background-color: #f9f9f9;
@@ -9,6 +10,16 @@
 .highlights-section2 {
   background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)),
     url("/src/assets/billing2.jpg") fixed center center;
+=======
+    padding: 60px 0px;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f9f9;
+    text-align: center;
+  }
+  
+  /*Highlight Section*/
+  .highlights-section2 {
+>>>>>>> e7cfc321ca42874e208c987da68310b092c3f583
   background-size: cover;
   width: 100%;
   color: white;
@@ -73,7 +84,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #f9f9f9;
+  background-color: #fff;
   border-radius: 10px;
   padding: 25px;
   min-width: 300px;
@@ -175,6 +186,7 @@
     flex: none;           /* reset flex grow/shrink */
   }
 }
+<<<<<<< HEAD
 
 /* Contact Form */
 .contact-page {
@@ -291,3 +303,128 @@
   font-weight: bold;
   color: #1a3d2d;
 }
+=======
+  /* Contact Form */
+  .contact-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 20px;
+    background-color: #fff;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .con-container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    padding: 40px;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .form-container {
+    flex: 1;
+    min-width: 300px;
+  }
+  
+  .form-heading {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1d1d1d;
+    margin-bottom: 25px;
+    text-align: center;
+  }
+  
+  .demo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .demo-form input,
+  .demo-form select {
+    padding: 14px 16px;
+    font-size: 1rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #333;
+    outline: none;
+    transition: border 0.3s ease;
+  }
+  
+  .demo-form input:focus,
+  .demo-form select:focus {
+    border-color: #007bff;
+    background-color: #fff;
+  }
+  
+  .mobile-group {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .mobile-group select {
+    flex: 0;
+  }
+  
+  .mobile-group input {
+    flex: 2;
+  }
+  
+  .demo-form button {
+    background-color: #144c2f;
+    color: #fff;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(20, 76, 47, 0.3);
+    transition: background 0.3s ease;
+  }
+  
+  .demo-form button:hover {
+    background-color: #0f3d25;
+  }
+  
+  /* Right Image Section */
+  .image-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-width: 300px;
+    text-align: center;
+  }
+  
+  .image-container img {
+    max-width: 85%;
+    height: auto;
+  }
+  
+  .image-container p {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1a3d2d;
+  }
+  
+  @media (max-width: 768px) {
+    .con-container {
+      flex-direction: column;
+      padding: 20px;
+    }
+  
+    .mobile-group {
+      flex-direction: column;
+    }
+  }
+  
+>>>>>>> e7cfc321ca42874e208c987da68310b092c3f583

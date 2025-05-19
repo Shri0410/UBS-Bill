@@ -1,6 +1,7 @@
 import React from "react";
 import Template from "./Template";
-import Retail from "../../assets/RetailPOS1.png";
+// import Retail from "../../assets/RetailPOS1.png";
+import Retail from "../../assets/retail.png";
 
 export default function RetailPOS() {
   return (

@@ -11,10 +11,14 @@ const Aboutus = () => {
   return (
     <div className="about-container">
       <div className="about-intro">
+        <div>
+          <img
+            alt="aboutbanner"
+            src={aboutBanner}
+            style={{ maxWidth: "1300px" }}
+          ></img>
+        </div>
         <h2 className="about-heading">
-          <div style={{ maxWidth: "1400px" }}>
-            <img alt="aboutbanner" src={aboutBanner}></img>
-          </div>
           Simplifying Restaurant Operations with Smart POS Solutions
         </h2>
         <p className="about-description">
@@ -51,7 +55,7 @@ const Aboutus = () => {
           <div className="text-box">
             <h2 className="text-title">What We Do ?</h2>
             <p className="text-content">
-              Syntiaro is an IT Solution based company looking to provide a more
+               UBSBill is an IT Solution based company looking to provide a more
               personal touch to an increasingly less personal industry. We aim
               to provide you with all the information you need and assist you
               with each step in the process. It provides IT Solutions with

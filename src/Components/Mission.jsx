@@ -41,7 +41,7 @@ const Mission = () => {
       <div className="mission-left">
         <h2 className="mission-title">Mission</h2>
         <p className="mission-intro">
-          At Syntiaro, our mission is to deliver smart POS software tailored for
+          At UBSBill, our mission is to deliver smart POS software tailored for
           restaurants, garment stores, supermarkets, educational institutions,
           salons/spas, and sales teams. We simplify operations, improve
           management, and help businesses grow in the digital era. Our goals include:

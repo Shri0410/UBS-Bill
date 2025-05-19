@@ -1,8 +1,9 @@
-import React, { useState } from 'react';
-import './Pricing.css';
+import React, { useState } from "react";
+import "./Pricing.css";
 import demoImage from "../assets/demo-image.png";
-import BillingForm from './Payment'; // Import the popup component
-import RenewForm from './RenewForm'; // New popup for Renew
+import BillingForm from "./Payment"; // Import the popup component
+import RenewForm from "./RenewForm"; // New popup for Renew
+import billingImage from "../assets/billing.jpg";
 
 const Pricing = () => {
   const [showPaymentPopup, setShowPaymentPopup] = useState(false);
@@ -14,18 +15,27 @@ const Pricing = () => {
   const handleOpenRenewPopup = () => setShowRenewPopup(true);
   const handleCloseRenewPopup = () => setShowRenewPopup(false);
 
-
   return (
     <div className="pricing-page">
-      <div className="highlights-section2">
+      <div
+        className="highlights-section2"
+        style={{
+          backgroundImage: `linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.3)), url(${billingImage})`,
+          backgroundAttachment: "fixed",
+          backgroundPosition: "center center",
+          backgroundRepeat: "no-repeat",
+          backgroundSize: "cover",
+        }}
+      >
         <div className="highlights-container">
           <div className="highlight-text">
             <h2>We want your restaurant to be profitable</h2>
-            <p className="highlight-subtitle">Flexible and affordable pricing. Made for every growing business.</p>
+            <p className="highlight-subtitle">
+              Flexible and affordable pricing. Made for every growing business.
+            </p>
           </div>
         </div>
       </div>
-
       <div className="pricing-section">
         <div className="pricing-header">
           <h2>Our Pricing</h2>
@@ -45,8 +55,15 @@ const Pricing = () => {
                 <li>Technical Support 24X7</li>
               </ul>
               <p className="price">₹19,999*</p>
-              <p className="note">First year/per outlet charges *including GST</p>
-              <button className="pricing-button" onClick={handleOpenPaymentPopup}>Pay Now</button>
+              <p className="note">
+                First year/per outlet charges *including GST
+              </p>
+              <button
+                className="pricing-button"
+                onClick={handleOpenPaymentPopup}
+              >
+                Pay Now
+              </button>
             </div>
           </div>
 
@@ -63,13 +80,16 @@ const Pricing = () => {
                 <li>Technical Support 24X7</li>
               </ul>
               <p className="price">₹7,499*</p>
-              <p className="note">Year/per outlet charges for renewal *including GST</p>
-              <button className="pricing-button" onClick={handleOpenRenewPopup}>Renew</button>
+              <p className="note">
+                Year/per outlet charges for renewal *including GST
+              </p>
+              <button className="pricing-button" onClick={handleOpenRenewPopup}>
+                Renew
+              </button>
             </div>
           </div>
         </div>
       </div>
-
       <div className="contact-page">
         <div className="con-container">
           <div className="form-container">
@@ -91,7 +111,7 @@ const Pricing = () => {
               <input type="text" placeholder="Enter city" required />
               <input type="text" placeholder="Enter Address" required />
 
-              <button type="submit">Submit</button>
+              <button className="proceed-payment-button">Submit</button>
             </form>
           </div>
 
@@ -100,10 +120,10 @@ const Pricing = () => {
           </div>
         </div>
       </div>
-
       {/* Payment Popup Component */}
       <BillingForm open={showPaymentPopup} onClose={handleClosePaymentPopup} />
-      <RenewForm open={showRenewPopup} onClose={handleCloseRenewPopup} />    </div>
+      <RenewForm open={showRenewPopup} onClose={handleCloseRenewPopup} />{" "}
+    </div>
   );
 };
 

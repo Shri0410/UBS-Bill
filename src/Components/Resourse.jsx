@@ -17,9 +17,10 @@ const courses = [
     path: "/career"
   },
   {
-    name: "Login",
-    path: "/login"
-  }
+  name: "Login",
+  path: "https://billing.ubsbill.com/login"
+}
+
 ];
 
 const Resource = () => {
