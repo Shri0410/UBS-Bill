@@ -227,6 +227,9 @@
       flex-direction: column;
       padding: 20px;
     }
+    .pricing-card h3{
+      margin-top: 5px;
+    }
   
     .mobile-group {
       flex-direction: column;

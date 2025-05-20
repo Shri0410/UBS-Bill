@@ -1,5 +1,5 @@
 import "./UBSBill.css";
-import Cart from "../assets/cart.png";
+import Cart from "../assets/cart1.png";
 
 const UBSBill = () => {
   return (
