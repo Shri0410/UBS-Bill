@@ -39,6 +39,8 @@ import Terms from "./Components/TermsAndCondition";
 import ReturnPolicy from "./Components/ReturnPolicy";
 import PaymentSuccess from "./Components/Payments/PaymentSuccess";
 import InvoiceGenerator from './Components/PdfGeneration/InvoiceGenerator';
+import PaymentFailed from "./Components/Payments/PaymentFailed";
+import CheckPaymentStatus from "./Components/Payments/CheckPaymentStatus";
 
 function App() {
   const userId = 'user123'; 
@@ -85,12 +87,11 @@ function App() {
           <Route exact path="/testpay" element={<ProceedPay />} />
           <Route exact path="/return" element={<ReturnPolicy />} />
           <Route exact path="/terms" element={<Terms />} />
-          <Route exact path="/payment-success" element={<PaymentSuccess />} />
+          <Route exact path="/paymentsuccess" element={<PaymentSuccess />} />
+          <Route exact path="/paymentfailed" element={<PaymentFailed />} />
+          <Route exact path="/paymentstatus" element={<CheckPaymentStatus />} />
       </Routes>
-      <div>
-        <h1 style={{ textAlign: 'center', marginTop: '20px' }}>UBS Bill</h1>
-        <InvoiceGenerator userId={userId} />
-      </div>
+     
       {/* Floating Button Apply */}
 
       <EnquiryPopup />
