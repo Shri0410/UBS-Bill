@@ -1,0 +1,19 @@
+.download-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.download-button {
+  background-color: #0097a7;
+  color: white;
+  padding: 14px 30px;
+  font-size: 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.download-button:hover {
+  background-color: #007c91;
+}
