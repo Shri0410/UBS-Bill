@@ -7,6 +7,7 @@ import baseUrl from "../BaseUrls/Api";
 import { useNavigate } from "react-router-dom";
 
 const BillingForm = ({ open, onClose }) => {
+  const navigate = useNavigate();
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -34,8 +35,6 @@ const BillingForm = ({ open, onClose }) => {
   const [showPopup, setShowPopup] = useState(false);
 
   if (!open) return null;
-
-   const navigate = useNavigate();
 
   const MakePayment = () => {
     navigate("/testpay");

@@ -5,6 +5,7 @@ import BillingForm from "./Payment"; // Import the popup component
 import RenewForm from "./RenewForm"; // New popup for Renew
 import billingImage from "../assets/billing.jpg";
 
+
 const Pricing = () => {
   const [showPaymentPopup, setShowPaymentPopup] = useState(false);
   const [showRenewPopup, setShowRenewPopup] = useState(false);
@@ -121,8 +122,12 @@ const Pricing = () => {
         </div>
       </div>
       {/* Payment Popup Component */}
-      <BillingForm open={showPaymentPopup} onClose={handleClosePaymentPopup} />
-      <RenewForm open={showRenewPopup} onClose={handleCloseRenewPopup} />{" "}
+
+        <BillingForm
+          open={showPaymentPopup}
+          onClose={handleClosePaymentPopup}
+        />
+        <RenewForm open={showRenewPopup} onClose={handleCloseRenewPopup} />{" "}
     </div>
   );
 };
