@@ -2,11 +2,12 @@ import React, { useState } from "react";
 import "./Payment.css";
 import { CgClose } from "react-icons/cg";
 import { PiLessThanLight } from "react-icons/pi";
-import axios from "axios";
-import baseUrl from "../BaseUrls/Api";
+// import axios from "axios";
+// import baseUrl from "../BaseUrls/Api";
 import { useNavigate } from "react-router-dom";
 
 const BillingForm = ({ open, onClose }) => {
+  const navigate = useNavigate();
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -35,7 +36,6 @@ const BillingForm = ({ open, onClose }) => {
 
   if (!open) return null;
 
-   const navigate = useNavigate();
 
   const MakePayment = () => {
     navigate("/testpay");
