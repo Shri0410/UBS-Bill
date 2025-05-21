@@ -213,6 +213,11 @@ const Footer = () => {
                 Career
               </Link>
             </li>
+                        <li>
+              <Link to="/career" className="footer-link">
+                Webmail
+              </Link>
+            </li>
           </ul>
         </div>
 {/* Quick Links */}

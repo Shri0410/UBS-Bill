@@ -1,5 +1,5 @@
 import React from "react";
-import cafeMenu from "../assets/cafeMenu.jpg";
+import cafeMenu from "../assets/rest.png";
 import Banner from "../assets/HomeMain.png";
 import "../Components/Home.css";
 import Software from "../assets/software.png";
@@ -18,7 +18,7 @@ import Paytm from "../assets/Paytm-logo.png";
 import Razorpay from "../assets/RazorPay-logo.png";
 import Payu from "../assets/PayU-logo.png";
 import demoImage from "../assets/demo-image.png";
-import RetailPOS from "../assets/RetailPOS1.png";
+import RetailPOS from "../assets/retail.png";
 
 import QSR from "../assets/outlets/qsr.png";
 import CloudKitchen from "../assets/outlets/CloudKitchen.png";

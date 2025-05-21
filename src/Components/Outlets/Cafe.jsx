@@ -44,7 +44,7 @@ export default function Cafe() {
 
         /* Responsive Styles */
         @media (max-width: 768px) {
-          .highlights-section3 {
+          .highlights-section11 {
             padding: 40px 15px;
             text-align: center;
           }
@@ -64,6 +64,9 @@ export default function Cafe() {
         }
 
         @media (max-width: 480px) {
+          .highlights-section11 {
+            height: 150px;
+          }
           .highlight-text h2 {
             font-size: 24px;
           }
