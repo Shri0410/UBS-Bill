@@ -33,7 +33,7 @@ const Career = () => {
               <li>🤝 Networking: Connect with tech professionals.</li>
               <li>🚀 Career Opportunities: Perform well & get hired.</li>
 
-              <Button variant="primary" onClick={toggleModel}>
+              <Button variant="primary" onClick={toggleModel} className="open-button">
                 See Current Opportunities <FaArrowRight />
               </Button>
             </ul>

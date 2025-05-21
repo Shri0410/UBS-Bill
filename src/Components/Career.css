@@ -109,6 +109,11 @@
   margin-top: 1rem;
 }
 
+.open-button{
+  margin-top: 20px;
+  margin-bottom: -25px;
+}
+
 /* Close Button */
 .close-btn {
   position: absolute;

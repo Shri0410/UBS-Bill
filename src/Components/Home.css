@@ -94,8 +94,7 @@
   margin-top: 10px;
 }
 
-.demo-button,
-.youtube-button {
+.demo-button{
   padding: 12px 28px;
   font-size: 1.1rem;
   border: none;
@@ -223,8 +222,8 @@
 
 @media (max-width: 768px) {
   .main-container {
-    padding: 40px 20px;
-    gap: 40px;
+    padding: 30px 20px;
+    gap: 20px;
   }
 
   .headline {
@@ -238,7 +237,7 @@
 
 /* Restaurant System Section */
 .restaurant-system-section {
-  padding: 30px 0;
+  padding: 0px 0;
   background-color: #fff;
 }
 
@@ -283,7 +282,7 @@
 
 .system-image img {
   width: 100%;
-  max-width: 580px;
+  max-width: 520px;
   height: 460px;
   border-radius: 8px;
 }
@@ -961,7 +960,7 @@
 @media (max-width: 1024px) {
   .main-container,
   .system-container {
-    gap: 30px;
+    gap: 20px;
   }
 
   .outlets-grid {
@@ -1039,6 +1038,64 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+@media (max-width: 480px) {
+  .highlights-section {
+    padding: 10px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .highlight-text h2 {
+    font-size: 0.7rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .highlight-subtitle {
+    font-size: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .highlight-stats {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 0rem;
+    padding: 0 0px;
+    scrollbar-width: none; /* Firefox */
+  }
+
+  .highlight-stats::-webkit-scrollbar {
+    display: none; /* Chrome, Safari */
+  }
+
+  .stat-card {
+    flex: 0 0 auto;
+    width: 95px;
+    height: 110px;
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .stat-card .icon {
+    font-size: 1.5rem;
+    margin-bottom: 4px;
+  }
+
+  .stat-card .count {
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .stat-card .label {
+    font-size: 0.75rem;
+  }
+}
+
 
 @media (max-width: 600px) {
   .main-container {
