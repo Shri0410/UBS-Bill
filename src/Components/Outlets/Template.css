@@ -55,3 +55,19 @@
     text-align: center;
   }
 }
+
+@media screen and (max-width: 480px) {
+  .content-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .content-text,
+  .image-pair {
+    max-width: 100%;
+  }
+
+  .content-text p {
+    text-align: center;
+  }
+}

@@ -65,7 +65,7 @@
 }
 
 .highlight {
-  background: linear-gradient(90deg, #148f8b, #70e4d9);
+  background: linear-gradient(90deg, #148f8b);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -222,7 +222,9 @@
 
 @media (max-width: 768px) {
   .main-container {
-    padding: 30px 20px;
+    padding: 0px 20px;
+    margin-top: 60px;
+    margin-bottom: -15px;
     gap: 20px;
   }
 
@@ -231,7 +233,8 @@
   }
 
   .summary {
-    font-size: 1.1rem;
+    font-size: 1.5rem;
+    min-width: 740px;
   }
 }
 
@@ -288,9 +291,9 @@
 }
 .retail-image img {
   width: 100%;
-  max-width: 600px;
+  max-width: 570px;
   margin-right: 20px;
-  height: 530px;
+  height: 450px;
   border-radius: 8px;
 }
 
@@ -758,6 +761,8 @@
 .outlet-subtitle {
   font-size: 20px;
   margin-bottom: 20px;
+  text-align: justify;
+  padding: 20px;
 }
 
 /*Contact Fomr*/
@@ -1012,6 +1017,7 @@
 
   .hero-content,
   .system-content {
+    min-width: 600px;
     order: 1;
     text-align: center;
   }
@@ -1122,6 +1128,7 @@
 @media (max-width: 480px) {
   .summary {
     font-size: 1.2rem;
+    text-align: left;
   }
 
   .feature-item {

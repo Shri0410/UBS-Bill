@@ -333,7 +333,7 @@ const Home = () => {
           <div className="outlets-section">
             <h2>Outlet Types</h2>
             <p className="outlet-subtitle">
-              UBSBill's Restaurant Management POS is built for all types of
+              UBS Bill's Restaurant Management POS is built for all types of
               restaurant sizes and formats from single outlets to 100+ outlet
               chains. Select your format to see how UBSBill can help you run
               better.

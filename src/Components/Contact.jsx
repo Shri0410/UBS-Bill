@@ -1,6 +1,6 @@
 import React from 'react';
 import './Contact.css';
-import ContactImage from "../assets/ContactImage.png"; // Make sure this path and image name is correct
+import ContactImage from "../assets/contact4.png"; // Make sure this path and image name is correct
 import demoImage from '../assets/demo-image.png'; // Replace with your actual image path
 
 const Contact = () => {
