@@ -1,59 +1,58 @@
 .sales-page {
-    padding: 60px 20px;
-    font-family: 'Poppins', sans-serif;
-    background-color: #f8f8f8;
-    min-height: 100vh;
-  }
-  
-  .sales-container {
-    display: flex;
-    flex-direction: column;
-    background-color: #fff;
-    border-radius: 15px;
-    padding: 40px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-    max-width: 1300px;
-    margin: auto;
-    gap: 40px;
-    opacity: 0;
-    transform: translateY(20px);
-    animation: fadeInUp 0.8s ease-out forwards;
-  }
-  
-  .sales-content-section {
-    text-align: center;
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-  
-  .sales-content-section h2 {
-    font-size: 2.2rem;
-    margin-bottom: 20px;
-    color: #144c2f;
-    position: relative;
-    display: inline-block;
-  }
-  
-  /* .sales-content-section h2::after {
-    content: '';
-    position: absolute;
-    bottom: -10px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 80px;
-    height: 3px;
-    background-color: #144c2f;
-  } */
-  
-  .sales-content-section p {
-    font-size: 1.1rem;
-    width: 1000px;
-    text-align: start;
-    line-height: 1.8;
-    color: #555;
-    margin-bottom: 10px;
-  }
-  
+  padding: 60px 20px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f8f8;
+  min-height: 100vh;
+}
+
+.sales-container {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 0px 0px rgba(0, 0, 0, 0.08);
+  max-width: 1300px;
+  margin: auto;
+  gap: 40px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.sales-content-section {
+  text-align: center;
+  max-width: 100%;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.sales-content-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #144c2f;
+  position: relative;
+  display: inline-block;
+}
+
+.sales-content-section p {
+  font-size: 1.1rem;
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 10px;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+.sales-form select{
+  background-color: white;
+  color: #555;
+  padding: 15px;
+  border-radius: 8px;
+}
+
   .sales-form-image-wrapper {
     display: flex;
     align-items: flex-start;
@@ -80,6 +79,10 @@
     color: #144c2f;
     text-align: center;
   }
+  .sales-form experience{
+    background-color: white;
+    padding: 10px;
+  }
   
   .sales-form {
     display: flex;
@@ -88,7 +91,6 @@
   }
   
   .sales-form input,
-  .sales-form select,
   .sales-form textarea {
     padding: 14px 16px;
     font-size: 1rem;
@@ -100,7 +102,6 @@
   }
   
   .sales-form input:focus,
-  .sales-form select:focus,
   .sales-form textarea:focus {
     border-color: #144c2f;
     box-shadow: 0 0 0 2px rgba(20, 76, 47, 0.2);
@@ -112,10 +113,7 @@
   }
   
   .sales-form button {
-    background-color: #19af9b;
-    width: 190px;
-    height: 60px;
-    align-self: center;
+    background-color: #144c2f;
     color: white;
     padding: 14px;
     font-size: 1.1rem;
@@ -148,64 +146,40 @@
   
   .sales-image-section img {
     width: 100%;
-    margin-top: -20px;
-    max-width: 1000px;
+    max-width: 500px;
     height: auto;
     border-radius: 12px;
     object-fit: cover;
+    box-shadow: 0 0px 0px rgba(0, 0, 0, 0.1);
     transition: transform 0.5s ease;
   }
   
   .sales-image-section:hover img {
     transform: scale(1.03);
   }
-  
-  /* Keyframe animations */
-  @keyframes fadeInUp {
-    from {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-  
-  @keyframes slideInRight {
-    from {
-      opacity: 0;
-      transform: translateX(50px);
-    }
-    to {
-      opacity: 1;
-      transform: translateX(0);
-    }
-  }
-  
-  @keyframes slideInLeft {
-    from {
-      opacity: 0;
-      transform: translateX(-50px);
-    }
-    to {
-      opacity: 1;
-      transform: translateX(0);
-    }
-  }
-  
-  @media (max-width: 768px) {
-    .sales-page {
+
+.sales-image-section {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 12px;
+  animation: slideInLeft 0.8s ease-out 0.3s forwards;
+  opacity: 0;
+  transform: translateX(-50px);
+}
+
+/* Tablet Styles (768px and below) */
+ @media (max-width: 768px) {
+    .sales-partner-page {
       padding: 40px 15px;
     }
     
     .sales-container {
       padding: 25px;
       gap: 30px;
-    }
-
-    .sales-content-section {
-      max-width: 700px;
     }
     
     .sales-content-section h2 {
@@ -236,114 +210,76 @@
     }
   }
 
-  /* Base Styles */
-.sales-page {
-  padding: 60px 80px;
-  background-color: #f9f9f9;
-  font-family: 'Segoe UI', sans-serif;
+/* Mobile Styles (425px and below) */
+@media (max-width: 425px) {
+  .sales-page {
+    padding: 30px 10px;
+  }
+  
+  .sales-container {
+    padding: 20px;
+    gap: 25px;
+  }
+
+  .sales-content-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+  
+  .sales-content-section p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    text-align: center;
+  }
+  
+  .sales-form-section {
+    padding: 20px;
+  }
+  
+  .sales-form input,
+  .sales-form select,
+  .sales-form textarea {
+    padding: 12px 14px;
+    font-size: 0.9rem;
+  }
+  
+  .sales-form button {
+    width: 100%;
+    height: 50px;
+    font-size: 1rem;
+  }
 }
 
-.sales-container {
-  display: flex;
-  flex-direction: column;
-  gap: 40px;
-  padding: 40px;
-  background-color: #ffffff;
-  border-radius: 10px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-}
-
-.sales-content-section {
-  max-width: 900px;
-  margin: 0 auto;
-  text-align: left;
-}
-
-.sales-content-section h2 {
-  font-size: 2.5rem;
-  margin-bottom: 20px;
-  color: #222;
-}
-
-.sales-content-section p {
-  font-size: 1.125rem;
-  line-height: 1.8;
-  color: #555;
-}
-
-/* Form and Image Section */
-.sales-form-image-wrapper {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 40px;
-}
-
-.sales-form-section {
-  flex: 1;
-  animation: fadeInUp 0.8s ease-out 0.3s forwards;
-  transform: translateY(20px);
-}
-
-.sales-image-section {
-  flex: 1;
-  animation: fadeInUp 0.8s ease-out 0.3s forwards;
-  transform: translateY(20px);
-}
-
-.sales-image-section img {
-  width: 100%;
-  max-width: 500px;
-  height: auto;
-  display: block;
-  border-radius: 8px;
-}
-
-/* Animation */
+/* Keyframe animations */
 @keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
   to {
     opacity: 1;
     transform: translateY(0);
   }
-}/* Responsive Styles for Mobile */
-@media (max-width: 425px) {
-  .sales-page {
-    padding: 40px 15px;
-  }
-  
-  .sales-container {
-    padding: 25px;
-    gap: 30px;
-  }
+}
 
-  .sales-content-section {
-    text-align: center;
-    max-width: 400px;
-    margin: 0 auto;
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
   }
-
-  .sales-content-section h2 {
-    font-size: 1rem;
+  to {
+    opacity: 1;
+    transform: translateX(0);
   }
+}
 
-  .sales-content-section p {
-    max-width: 300px;
-    font-size: 0.5rem;
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
   }
-
-  .sales-form-image-wrapper {
-    flex-direction: column-reverse;
-    gap: 30px;
-  }
-
-  .sales-form-section,
-  .sales-image-section {
-    animation: fadeInUp 0.8s ease-out 0.3s forwards;
-    transform: translateY(20px);
-    width: 100%;
-  }
-
-  .sales-image-section {
-    margin: 0 auto;
+  to {
+    opacity: 1;
+    transform: translateX(0);
   }
 }

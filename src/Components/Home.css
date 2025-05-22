@@ -250,9 +250,9 @@
   align-items: center;
   justify-content: space-between;
   gap: 40px;
-  max-width: 1350px;
+  max-width: 1400px;
   margin: 0px;
-  padding: 0 20px;
+  padding: 10px 20px;
 }
 
 .system-content {
@@ -1051,6 +1051,14 @@
     background-position: center;
   }
 
+  .hero-content,
+  .system-content {
+    min-width: 400px;
+    order: 1;
+    text-align: center;
+  }
+
+
   .highlight-text h2 {
     font-size: 0.7rem;
     margin-bottom: 0.4rem;
@@ -1105,7 +1113,7 @@
 
 @media (max-width: 600px) {
   .main-container {
-    margin-top: 20px;
+    margin-top: 60px;
   }
 
   .parallelogram-box,
@@ -1128,7 +1136,8 @@
 @media (max-width: 480px) {
   .summary {
     font-size: 1.2rem;
-    text-align: left;
+    text-align: justify;
+    min-width: 400px;
   }
 
   .feature-item {

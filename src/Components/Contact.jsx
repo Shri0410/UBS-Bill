@@ -1,19 +1,20 @@
 import React from 'react';
 import './Contact.css';
-import ContactImage from "../assets/contact4.png"; // Make sure this path and image name is correct
-import demoImage from '../assets/demo-image.png'; // Replace with your actual image path
+import ContactImage from "../assets/Contact.png";
+import demoImage from '../assets/demo-image.png';
 
 const Contact = () => {
   return (
-    <div>
+    <>
       {/* Top Full-Width Image */}
       <div className="contact-top-image">
         <img src={ContactImage} alt="Contact Banner" />
       </div>
 
-      {/* Contact Form Section */}
+      {/* Contact Page Layout */}
       <div className="contact-page">
         <div className="con-container">
+          {/* Form on the Left */}
           <div className="form-container">
             <form className="demo-form">
               <input type="text" placeholder="Restaurant Name" required />
@@ -36,13 +37,13 @@ const Contact = () => {
             </form>
           </div>
 
-          {/* Optional right image/text */}
+          {/* Image on the Right */}
           <div className="image-container">
             <img src={demoImage} alt="Request Demo" />
           </div>
         </div>
       </div>
-    </div>
+    </>
   );
 };
 
