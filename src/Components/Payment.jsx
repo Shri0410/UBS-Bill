@@ -36,7 +36,6 @@ const BillingForm = ({ open, onClose }) => {
 
   if (!open) return null;
 
-
   const MakePayment = () => {
     navigate("/testpay");
   };

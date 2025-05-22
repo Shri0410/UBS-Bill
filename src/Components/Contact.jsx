@@ -1,6 +1,6 @@
 import React from 'react';
 import './Contact.css';
-import ContactImage from "../assets/Contact.png";
+import ContactImage from "../assets/Contact5.png";
 import demoImage from '../assets/demo-image.png';
 
 const Contact = () => {

@@ -4,7 +4,7 @@ import Cart from "../assets/cart1.png";
 const UBSBill = () => {
   return (
     <div className="ubsbill-wrapper">
-      <img alt="cart" src={Cart}></img>
+      <img alt="cart" className="cartimage" src={Cart}></img>
     </div>
   );
 };
