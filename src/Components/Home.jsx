@@ -1,5 +1,5 @@
 import React from "react";
-import cafeMenu from "../assets/cafeMenu.jpg";
+import cafeMenu from "../assets/rest.png";
 import Banner from "../assets/HomeMain.png";
 import "../Components/Home.css";
 import Software from "../assets/software.png";
@@ -18,7 +18,7 @@ import Paytm from "../assets/Paytm-logo.png";
 import Razorpay from "../assets/RazorPay-logo.png";
 import Payu from "../assets/PayU-logo.png";
 import demoImage from "../assets/demo-image.png";
-import RetailPOS from "../assets/RetailPOS1.png";
+import RetailPOS from "../assets/retail.png";
 
 import QSR from "../assets/outlets/qsr.png";
 import CloudKitchen from "../assets/outlets/CloudKitchen.png";
@@ -333,7 +333,7 @@ const Home = () => {
           <div className="outlets-section">
             <h2>Outlet Types</h2>
             <p className="outlet-subtitle">
-              UBSBill's Restaurant Management POS is built for all types of
+              UBS Bill's Restaurant Management POS is built for all types of
               restaurant sizes and formats from single outlets to 100+ outlet
               chains. Select your format to see how UBSBill can help you run
               better.

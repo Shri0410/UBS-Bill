@@ -21,7 +21,7 @@ const courses = [
     path: "/foodchain",
   },
   {
-    name: "Food on Wheels",
+    name: "Food Truck",
     path: "/fow",
   },
   {

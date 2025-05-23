@@ -82,7 +82,7 @@ const NavPage = () => {
 
             <li className="nav-item">
               <span className="courses">
-                Associate {/*  <CgChevronDown style={{ color: "black" }} /> */}
+                Associate {/*<CgChevronDown style={{ color: "black" }} /> */}
               </span>
               <div className="course-dropdown active" onClick={handleMenuClick}>
                 <AssociateDrop />

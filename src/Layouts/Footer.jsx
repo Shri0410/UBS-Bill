@@ -34,7 +34,7 @@ const Footer = () => {
           <p>
             Complete Billing & Invoicing Management System — Billing, POS, LMS, CRM & Inventory.
           </p>
-
+          <p>CIN U62099PN2024PTC227004</p>
           {/* <div className="footer-icon">
             <FaHome className="blue-text" />
           </div> */}
@@ -212,6 +212,16 @@ const Footer = () => {
               <Link to="/career" className="footer-link">
                 Career
               </Link>
+            </li>
+            <li>
+             <a
+              href="https://sg2plzcpnl508788.prod.sin2.secureserver.net:2096/"
+              className="footer-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >
+               Webmail
+             </a>
             </li>
           </ul>
         </div>

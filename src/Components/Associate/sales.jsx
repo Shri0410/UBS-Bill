@@ -51,7 +51,7 @@ const Sales = () => {
                 <input type="text" placeholder="Name" required />
                 <input type="text" placeholder="Contact" required />
                 <input type="email" placeholder="Email" required />
-                <select required>
+                <select required className="experience">
                   <option value="">Experience Duration</option>
                   <option value="0-1">0-1</option>
                   <option value="1-3">1-3</option>

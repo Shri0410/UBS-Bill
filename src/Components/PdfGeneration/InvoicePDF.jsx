@@ -126,7 +126,9 @@ const InvoicePDF = ({ data }) => (
         <View style={styles.leftColumn}>
           <Image src={logo} style={styles.logo} />
           <Text style={styles.sectionLabel}>RESTAURENT NAME:</Text>
-          <Text>{data.restaurantName}</Text>
+          <Image src={logo} style={styles.logo} />
+          <Text style={styles.sectionLabel}>RESTAURENT ID:</Text>
+          <Text>{data.restaurantID}</Text>
           <Text style={styles.sectionLabel}>OWNER NAME:</Text>
           <Text>{data.ownerName}</Text>
           <Text style={styles.sectionLabel}>MOB NO.:</Text>
@@ -138,13 +140,13 @@ const InvoicePDF = ({ data }) => (
         </View>
         <View style={styles.rightColumn}>
           <Text style={{ color: '#0097a7' }}>
-            INVOICE NO: <Text style={{ fontWeight: 'bold' }}>{data.invoiceNumber}</Text>
+            INVOICE NO: <Text style={{ }}>{data.invoiceNumber}</Text>
           </Text>
           <Text>Date: {data.date}</Text>
           <Text>PCMC Pune</Text>
           <Text>Maharashtra - 411033</Text>
           <Text>support@ubsbill.com</Text>
-          <Text>+91 911-211-6622</Text>
+          <Text>+91 911-211-3322</Text>
         </View>
       </View>
 

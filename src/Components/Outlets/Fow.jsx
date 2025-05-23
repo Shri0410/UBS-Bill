@@ -85,7 +85,7 @@ export default function Fow() {
         </div>
       </div>
       <Template
-        header="Food On Wheels"
+        header="Food Truck"
         imageOne={BakeryImg}
         altOne="Food Court Management"
         content="Our billing software for food trucks is optimized for mobility and speed. Whether you're parked at a festival or on a rotating route, manage orders, inventory, and payments on-the-go with a compact, cloud-based solution.

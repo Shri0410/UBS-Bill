@@ -1,6 +1,6 @@
 import React from 'react';
 import './b2bpartner.css';
- import partnerImage from '../../assets/b2bperson.png'; 
+ import partnerImage from '../../assets/b2bperson2.png'; 
  import billingImage from "./Associate.png"
 
 const B2BPartner = () => {

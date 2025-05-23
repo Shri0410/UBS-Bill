@@ -43,7 +43,6 @@ import PaymentFailed from "./Components/Payments/PaymentFailed";
 import CheckPaymentStatus from "./Components/Payments/CheckPaymentStatus";
 
 function App() {
-  const userId = 'user123'; 
   return (
     <>
       {/* Navbar */}

@@ -17,9 +17,11 @@ const Pricing = () => {
             <li>KOT Based Billing</li>
             <li>Quick Billing</li>
             <li>Cloud-based Billing</li>
+            <li>E-Billing</li>
             <li>Menu Management</li>
             <li>Inventory Management</li>
             <li>Mobile, Tablet, Desktop Support</li>
+            <li>Supported in Android, IOS, Window, Linux</li>
             <li>Technical Support 24X7</li>
           </ul>
           <br></br>

@@ -1,6 +1,6 @@
 import React from "react";
 import Template from "./Template";
-import cafeMenu from "../../assets/rest.jpg";
+import cafeMenu from "../../assets/rest.png";
 
 export default function RestaurantPOS() {
   return (

@@ -1,176 +1,147 @@
-/* Base Styles */
-
-.career-container {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 2rem;
-  padding: 0 2rem 2rem 2rem ;
-  background-color: #ffffff;
-  border-radius: 12px;
-  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
-  margin: 2rem auto;
-  max-width: 1200px;
+/* Top banner */
+.career-banner img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
 }
 
-/* Tablet and below */
-@media (max-width: 992px) {
-  .career-container {
-    flex-direction: column;
-    padding: 1.5rem;
-    gap: 1.5rem;
-  }
-}
-
-/* Mobile */
-@media (max-width: 576px) {
-  .career-container {
-    padding: 1rem;
-    gap: 1rem;
-  }
-}
-
-.why {
-  background-color: #f8f9fa;
-  padding: 1rem;
-  border-radius: 10px;
-}
-
-.mar-top {
-  margin-top: 2rem;
-}
-
-/* List styles */
-.career-list {
-  list-style-type: none;
-  padding-left: 0;
-}
-
-.career-list li {
-  margin-bottom: 10px;
-  color: #444;
-  font-size: 1rem;
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-  line-height: 1.5;
-}
-
-/* Modal Container */
-.model {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
+/* Main layout */
+.career-content {
   display: flex;
   justify-content: center;
+  background-color: #f4f4f4;
+}
+
+.career-wrapper {
+  display: flex;
+  max-width: 1400px;
+  width: 100%;
+  background: #fff;
+  overflow: hidden;
+}
+
+/* Left image */
+.career-image {
+  flex: 1;
+  display: flex;
   align-items: center;
-  z-index: 1050;
+  justify-content: center;
 }
 
-/* Overlay */
-.overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  background-color: rgba(0, 0, 0, 0.6);
-  z-index: 1040;
+.career-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
-/* Modal Content */
-.model-content {
-  position: relative;
-  background: #ffffff;
-  padding: 2rem;
-  width: 90%;
-  max-width: 25rem;
-  border-radius: 12px;
-  box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.3);
-  z-index: 1051;
-  animation: fadeIn 0.3s ease-in-out;
-  text-align: center;
+/* Right form */
+.career-form-section {
+  flex: 1;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
 }
 
-.model-title {
-  font-size: 1.8rem;
-  color: #333;
-  margin-bottom: 1rem;
+.career-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
 }
 
-/* Modal Image */
-.img-why {
-  max-width: 15rem;
-  height: auto;
-  border-radius: 10px;
-  margin-top: 1rem;
+.career-form input,
+.career-form textarea,
+.career-form select {
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background-color: white;
 }
 
-/* Close Button */
-.close-btn {
-  position: absolute;
-  top: 15px;
-  right: 15px;
+.career-form input[type="file"] {
+  padding: 5px;
+}
+
+.career-form button {
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #114b2d;
+  color: white;
   border: none;
-  background: transparent;
-  font-size: 1.2rem;
+  border-radius: 5px;
   cursor: pointer;
-  z-index: 1060;
-  color: #555;
 }
 
-/* Animations */
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: scale(0.95);
+.career-form button:hover {
+  background-color: #11440d;
+}
+
+/* Success popup */
+.career-popup {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #4BB543;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 5px;
+  z-index: 1000;
+  display: none;
+}
+
+.career-popup.show {
+  display: block;
+}
+
+/* Responsive - Tablet */
+@media screen and (max-width: 1024px) {
+  .career-wrapper {
+    flex-direction: column;
   }
-  to {
-    opacity: 1;
-    transform: scale(1);
+
+  .career-image,
+  .career-form-section {
+    width: 100%;
+  }
+
+  .career-image img {
+    height: 300px;
+  }
+
+  .career-form-section {
+    padding: 20px;
+  }
+
+  .career-form input,
+  .career-form textarea {
+    font-size: 16px;
   }
 }
 
-/* Responsive Layout */
-@media (max-width: 768px) {
-  .model-content {
-    padding: 1.5rem;
+/* Responsive - Mobile */
+@media screen and (max-width: 768px) {
+  .career-form input,
+  .career-form textarea {
+    font-size: 14px;
+    padding: 10px;
   }
 
-  .model-title {
-    font-size: 1.5rem;
+  .career-form button {
+    font-size: 14px;
+    padding: 10px;
   }
 
-  .why p.fs-1 {
-    font-size: 1.8rem !important;
+  .career-image img {
+    height: 200px;
   }
 
-  .career-list li {
-    font-size: 0.95rem;
-  }
-
-  .img-why {
-    height: auto;
-  }
-}
-
-@media (max-width: 480px) {
-  .model-content {
-    padding: 1.2rem;
-  }
-
-  .model-title {
-    font-size: 1.3rem;
-  }
-
-  .career-list li {
-    font-size: 0.9rem;
-  }
-
-  .why p.fs-1 {
-    font-size: 1.5rem !important;
+  .career-popup {
+    top: 10px;
+    right: 10px;
+    font-size: 14px;
+    padding: 10px 15px;
   }
 }
