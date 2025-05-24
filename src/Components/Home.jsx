@@ -177,7 +177,7 @@ const Home = () => {
         <div className="retail-system-section">
           <div className="system-container">
             <div className="system-content">
-              <h2>Retail Billing Software</h2>
+              <h2>Retail & Grocery</h2>
               <p>
                 Our advanced Retail Billing Software simplifies daily operations
                 for supermarkets, convenience stores, fashion outlets,
