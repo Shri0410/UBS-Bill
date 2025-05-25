@@ -1157,7 +1157,8 @@
   .system-content p {
     font-size: 1rem;
     width: 100%;
-    max-width: 400px;
+    max-width: 380px;
+    text-align: justify;
   }
 
   .users-grid {
