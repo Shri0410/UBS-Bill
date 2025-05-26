@@ -236,6 +236,26 @@
     font-size: 1.5rem;
     min-width: 720px;
   }
+  
+  .hero-content {
+    order: 1;
+    flex: 1;
+    text-align: left;
+  }
+  
+  .hero-image {
+    order: 2;
+    flex: 1;
+    margin-bottom: 0;
+  }
+  
+  .headline {
+    font-size: 32px;
+  }
+  
+  .summary {
+    font-size: 18px;
+  }
 }
 
 /* Restaurant System Section */
@@ -274,6 +294,7 @@
   text-align: start;
   line-height: 1.7;
   color: #555;
+  text-align: justify;
 }
 
 .system-image {
@@ -1017,7 +1038,7 @@
 
   .hero-content,
   .system-content {
-    min-width: 600px;
+    min-width: 400px;
     order: 1;
     text-align: center;
   }
