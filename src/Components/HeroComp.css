@@ -1,0 +1,114 @@
+/* Wrapper without bottom padding */
+.hero-wrapper {
+  background: white;
+  padding: 40px 0 0 0;
+  text-align: center;
+}
+
+/* Main container */
+.hero-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1400px;
+  margin-top: 60px;
+  margin-bottom: 20px;
+  padding: 0px 40px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  position: relative;
+  z-index: 2;
+  backdrop-filter: blur(4px);
+}
+
+/* Left side text */
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  text-align: center;
+}
+
+/* Title and highlight */
+.hero-title {
+  font-size: 2.8rem;
+  line-height: 1.2;
+  color: #222;
+  font-weight: 700;
+  margin: 0;
+}
+
+.hero-highlight {
+  background: linear-gradient(90deg, #148f8b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Paragraph */
+.hero-description {
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: #555;
+  font-weight: 400;
+  max-width: 600px;
+}
+
+/* Right side image */
+.hero-img-wrapper {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-banner-img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 12px;
+  z-index: 2;
+}
+
+/* Keep same layout for tablet */
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+}
+
+/* Change layout for mobile */
+@media (max-width: 767px) {
+  .hero-container {
+    flex-direction: column;
+    padding: 20px 10px 0 10px;
+  }
+
+  .hero-text {
+    order: 2;
+    text-align: center;
+  }
+
+  .hero-img-wrapper {
+    order: 1;
+    margin-bottom: 20px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    max-width: 100%;
+  }
+}

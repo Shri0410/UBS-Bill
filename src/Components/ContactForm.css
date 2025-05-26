@@ -1,0 +1,134 @@
+.contact-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.contact-container {
+  display: flex;
+  width: 100%;
+  max-width: 1440px;
+  background-color: white;
+  border-radius: 12px;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Left Form Section */
+.contact-form-section {
+  flex: 1;
+  min-width: 320px;
+  max-width: 550px;
+}
+
+.contact-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1d1d1d;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.contact-form input,
+.contact-form select {
+  padding: 12px 14px;
+  background-color: #fff;
+  color: lightgray;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form select:focus {
+  border-color: #007bff;
+}
+
+.contact-mobile-group {
+  display: flex;
+  gap: 10px;
+}
+
+.contact-mobile-group select,
+.contact-mobile-group input {
+  flex: 1;
+}
+
+.contact-btn {
+  padding: 12px;
+  background-color: #144c2f;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-btn:hover {
+  background-color: #1da63c;
+}
+
+/* Right Image Section */
+.contact-image-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 280px;
+}
+
+.contact-image-section img {
+  max-width: 70%;
+  height: auto;
+}
+
+/* Tablet & Mobile View */
+@media (max-width: 992px) {
+  .contact-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .contact-image-section {
+    order: -1;
+    margin-bottom: 20px;
+  }
+
+ .contact-form-section {
+    max-width: 90%; /* Increased width */
+    width: 100%;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .contact-form {
+    width: 100%;
+  }
+
+  .contact-mobile-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .contact-form input,
+  .contact-form select {
+    width: 100%;
+  }
+}

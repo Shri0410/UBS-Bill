@@ -1,9 +1,9 @@
 import React, { useState } from "react";
 import "./Pricing.css";
-import demoImage from "../assets/demo-image.png";
 import BillingForm from "./Payment"; // Import the popup component
 import RenewForm from "./RenewForm"; // New popup for Renew
 import billingImage from "../assets/billing.jpg";
+import ContactForm from "./ContactForm";
 
 
 const Pricing = () => {
@@ -52,6 +52,7 @@ const Pricing = () => {
                 <li>Cloud-based Billing</li>
                 <li>Menu Management</li>
                 <li>Inventory Management</li>
+                <li>Android, IOS, Linux Support</li>
                 <li>Mobile, Tablet, Desktop Support</li>
                 <li>Technical Support 24X7</li>
               </ul>
@@ -91,36 +92,7 @@ const Pricing = () => {
           </div>
         </div>
       </div>
-      <div className="contact-page">
-        <div className="con-container">
-          <div className="form-container">
-            <h3 className="form-heading">Request Free Demo</h3>
-            <form className="demo-form">
-              <input type="text" placeholder="Restaurant Name" required />
-              <input type="text" placeholder="Owner Name" required />
-              <input type="email" placeholder="Email" required />
-
-              <div className="mobile-group">
-                <select required>
-                  <option value="+91">INDIA (+91)</option>
-                  <option value="+1">USA (+1)</option>
-                  <option value="+44">UK (+44)</option>
-                </select>
-                <input type="tel" placeholder="Owner Mobile" required />
-              </div>
-
-              <input type="text" placeholder="Enter city" required />
-              <input type="text" placeholder="Enter Address" required />
-
-              <button className="proceed-payment-button">Submit</button>
-            </form>
-          </div>
-
-          <div className="image-container">
-            <img src={demoImage} alt="Request Demo" />
-          </div>
-        </div>
-      </div>
+        <ContactForm />
       {/* Payment Popup Component */}
 
         <BillingForm

@@ -1,6 +1,6 @@
 import React from "react";
 import "./ReturnPolicy.css";
-import Return from "../assets/RetailPOS2.jpg";
+import Return from "../assets/RetailPOS3.jpg";
 
 const PrivacyPolicy = () => {
   return (

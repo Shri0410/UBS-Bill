@@ -1,6 +1,5 @@
 import React from "react";
-import cafeMenu from "../assets/rest.png";
-import Banner from "../assets/HomeMain.png";
+
 import "../Components/Home.css";
 import Software from "../assets/software.png";
 import Crm from "../assets/crm.png";
@@ -17,8 +16,6 @@ import Gpay from "../assets/gpay-logo.png";
 import Paytm from "../assets/Paytm-logo.png";
 import Razorpay from "../assets/RazorPay-logo.png";
 import Payu from "../assets/PayU-logo.png";
-import demoImage from "../assets/demo-image.png";
-import RetailPOS from "../assets/retail.png";
 
 import QSR from "../assets/outlets/qsr.png";
 import CloudKitchen from "../assets/outlets/CloudKitchen.png";
@@ -51,7 +48,13 @@ import WindowsLogo from "../assets/Windows.png";
 import LinuxLogo from "../assets/Linux.png";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "../App.css";
-import Google from "./GoogleReview";
+// import Google from "./GoogleReview";
+
+import HeroComp from "./HeroComp";
+import RestaurantPOS from "./Outlets/RestaurantPOS";
+import RetailPOS from "./Outlets/RetailPOS";
+import CompanyHigh from "./CompanyHigh";
+import ContactForm from "./ContactForm";
 
 const Home = () => {
   const userTypes = [
@@ -121,87 +124,11 @@ const Home = () => {
 
   return (
     <div className="home-page">
-      <div className="hero-section-main">
-        <div className="main-container">
-          <div className="hero-content">
-            <h1 className="headline">
-              Revolutionize Your{" "}
-              <span className="highlight">Restaurant Management</span>
-            </h1>
-            <p className="summary">
-              The ultimate all-in-one solution designed to streamline operations
-              for QSR, Cloud Kitchen, Food Court, Restarunt, Cafe, Hotel. Boost
-              efficiency, reduce costs, and delight your customers.
-            </p>
-          </div>
+      <HeroComp />
 
-          <div className="hero-image">
-            <img
-              src={Banner}
-              alt="Restaurant Management Dashboard"
-              className="banner-img"
-            />
-          </div>
-        </div>
-      </div>
+        <RestaurantPOS />
 
-      <div className="restaurant-system-section">
-        <div className="system-container">
-          <div className="system-image">
-            <img src={cafeMenu} alt="Cafe Menu" />
-          </div>
-
-          <div className="system-content">
-            <h2>Restaurant Billing Software</h2>
-            <p>
-              UBSBill stands as a premier provider of cloud-based, comprehensive
-              technology solutions tailored for a diverse range of food
-              businesses including QSR, Cloud Kitchen, Food Court, Backery,
-              Restarunt, Cafe and Hotel.
-            </p>
-            <p>
-              Our suite of services empowers food establishments, from
-              individual outlets to expansive chains, to efficiently manage
-              crucial operations such as billing, QR Code Ordering Platform,
-              CRM, Customer Loyalty programs, Aggregator integrations,
-              Analytics, Inventory, Recipe and Wastage Management, Centralized
-              Menu Management, Vendor Management, and more.
-            </p>
-            <p>
-              With a significant footprint, UBSBill has garnered the trust of
-              over 2000+ customers across 300+ cities and 10+ countries.
-            </p>
-          </div>
-        </div>
-
-        <div className="retail-system-section">
-          <div className="system-container">
-            <div className="system-content">
-              <h2>Retail & Grocery</h2>
-              <p>
-                Our advanced Retail Billing Software simplifies daily operations
-                for supermarkets, convenience stores, fashion outlets,
-                electronic shops, and more. Designed to streamline the checkout
-                process, manage stock efficiently, and provide actionable
-                analytics — all from a centralized, easy-to-use platform.
-              </p>
-              <p>
-                With seamless POS features, inventory tracking, customer loyalty
-                tools, GST billing, barcode generation, and real-time reports,
-                UBSBill empowers retail businesses of all sizes to serve
-                customers faster and better.
-              </p>
-              <p>
-                Trusted by 2000+ retailers across the country, UBSBill is the
-                smart solution to take your retail business to the next level.
-              </p>
-            </div>
-
-            <div className="retail-image">
-              <img src={RetailPOS} alt="Retail Billing Software" />
-            </div>
-          </div>
-        </div>
+        <RetailPOS />
 
         <div className="integration-boxes">
           {/* First Container - Food Delivery */}
@@ -283,36 +210,7 @@ const Home = () => {
           </div>
         </div>
 
-        <div className="highlights-section">
-          <div className="highlights-container">
-            <div className="highlight-text">
-              <h2>Company highlights</h2>
-              <p className="highlight-subtitle">Powering 2,000+ Restaurants</p>
-            </div>
-            <div className="highlight-stats">
-              <div className="stat-card">
-                <div className="icon">🍽</div>
-                <div className="count">1200+</div>
-                <div className="label">Happy Restaurants</div>
-              </div>
-              <div className="stat-card">
-                <div className="icon">🌍</div>
-                <div className="count">30+</div>
-                <div className="label">Cities</div>
-              </div>
-              <div className="stat-card">
-                <div className="icon">💻</div>
-                <div className="count">1</div>
-                <div className="label">Platform</div>
-              </div>
-              <div className="stat-card">
-                <div className="icon">🛒</div>
-                <div className="count">10k+</div>
-                <div className="label">Daily Orders</div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <CompanyHigh />
 
         <div className="clients-section">
           <div className="clients-container">
@@ -351,41 +249,8 @@ const Home = () => {
           </div>
         </div>
 
-        <div className="contact-page">
-          <div className="con-container">
-            {/* Left Form Section */}
-            <div className="form-container">
-              <h3 className="form-heading">Request Free Demo</h3>{" "}
-              {/* Added heading */}
-              <form className="demo-form">
-                <input type="text" placeholder="Restaurant Name" required />
-                <input type="text" placeholder="Owner Name" required />
-                <input type="email" placeholder="Email" required />
-
-                <div className="mobile-group">
-                  <select required>
-                    <option value="+91">INDIA (+91)</option>
-                    <option value="+1">USA (+1)</option>
-                    <option value="+44">UK (+44)</option>
-                  </select>
-                  <input type="tel" placeholder="Owner Mobile" required />
-                </div>
-
-                <input type="text" placeholder="Enter city" required />
-                <input type="text" placeholder="Enter Address" required />
-
-                <button type="submit">Submit</button>
-              </form>
-            </div>
-
-            {/* Right Side Image & Text */}
-            <div className="image-container">
-              <img src={demoImage} alt="Request Demo" />
-            </div>
-          </div>
-        </div>
+          <ContactForm />
       </div>
-    </div>
   );
 };
 

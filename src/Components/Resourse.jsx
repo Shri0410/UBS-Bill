@@ -1,4 +1,4 @@
-import React from "react"; 
+import React from "react";
 import { Link } from "react-router-dom";
 import "../Components/Product.css";
 import "../Layouts/Navbar.css";
@@ -6,21 +6,24 @@ import "../Layouts/Navbar.css";
 const courses = [
   {
     name: "About US",
-    path: "/aboutus"
+    path: "/aboutus",
+    external: false,
   },
   {
     name: "Contact Us",
-    path: "/contact"
+    path: "/contact",
+    external: false,
   },
   {
     name: "Career",
-    path: "/career"
+    path: "/career",
+    external: false,
   },
   {
-  name: "Login",
-  path: "https://billing.ubsbill.com/login"
-}
-
+    name: "Login",
+    path: "https://billing.ubsbill.com/login",
+    external: true,
+  }
 ];
 
 const Resource = () => {
@@ -29,11 +32,19 @@ const Resource = () => {
       <div className="grid">
         {courses.map((course, index) => (
           <div key={index} className="card-container">
-            <Link to={course.path} className="card-link">
-              <div className="card">
-                <span>{course.name}</span>
-              </div>
-            </Link>
+            {course.external ? (
+              <a href={course.path} target="_blank" rel="noopener noreferrer" className="card-link">
+                <div className="card">
+                  <span>{course.name}</span>
+                </div>
+              </a>
+            ) : (
+              <Link to={course.path} className="card-link">
+                <div className="card">
+                  <span>{course.name}</span>
+                </div>
+              </Link>
+            )}
           </div>
         ))}
       </div>

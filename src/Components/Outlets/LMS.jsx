@@ -1,16 +1,16 @@
 import React from "react";
-import Template from "./Template";
 import cafeMenu from "../../assets/outlets/OutletP/lms.png";
+import "./LMS.css";
 
 export default function LMS() {
   return (
     <div>
-      <div className="system-container" style={{marginTop : "50px"}}>
-        <div className="system-image">
+      <div className="lms-container" style={{marginTop : "25px"}}>
+        <div className="lms-image">
           <img src={cafeMenu} alt="Cafe Menu" style={{height : "100%"}}/>
         </div>
 
-        <div className="system-content">
+        <div className="lms-content">
           <h2>Learning Management System (LMS)</h2>
           <p>
             Our Learning Management System is a powerful, cloud-based platform
@@ -32,13 +32,6 @@ export default function LMS() {
           </p>
         </div>
       </div>
-
-      {/* <Template
-        header="LMS Software"
-        imageOne="/src/assets/outlets/qsr.png"
-        altOne="AI Collaboration"
-        content="Our LMS Software is a comprehensive, cloud-based solution built to revolutionize the way educational institutions, coaching centers, and corporate training programs manage learning and development."
-      /> */}
     </div>
   );
 }

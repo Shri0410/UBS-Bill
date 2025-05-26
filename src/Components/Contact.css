@@ -53,7 +53,7 @@
 .demo-form input,
 .demo-form textarea,
 .demo-form select {
-  padding: 5px;
+  padding: 2px;
   margin: 8px 0;
   border-radius: 5px;
   border: 1px solid #ccc;
@@ -107,7 +107,7 @@
   }
 
   .form-container {
-    padding: 20px;
+    padding: 10px;
   }
 
   .demo-form input,
@@ -129,19 +129,20 @@
 /* Mobile view (≤ 768px) */
 @media screen and (max-width: 768px) {
   .contact-top-image img {
-    height: auto;
+    margin-top: 20px;
+    height: 140px;
   }
 
   .demo-form input,
   .demo-form textarea,
   .demo-form select {
     font-size: 14px;
-    padding: 10px;
+    padding: 5px;
   }
 
   .demo-form button {
     font-size: 14px;
-    padding: 10px;
+    padding: 5px;
   }
 
   .image-container img {

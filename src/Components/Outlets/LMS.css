@@ -1,0 +1,77 @@
+/* lms System Section */
+.lms-section {
+  padding: 0px 0;
+  background-color: #fff;
+}
+
+.lms-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1400px;
+  margin: 0px auto;
+  padding: 10px 20px;
+  margin-top: 0px !important;
+}
+
+.lms-content {
+  flex: 1;
+  min-width: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.lms-content h2 {
+  font-size: 2.2rem;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.lms-content p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #555;
+  text-align: justify;
+}
+
+.lms-image {
+    margin-top: 20px;
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.lms-image img {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+  .lms-container {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .lms-container {
+    flex-direction: column;
+  }
+
+  .lms-image {
+    margin-bottom: 20px;
+  }
+
+  .lms-image img {
+    max-width: 100%;
+    margin-top: 40px;
+    height: auto;
+  }
+}

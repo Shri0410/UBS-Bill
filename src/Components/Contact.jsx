@@ -14,6 +14,11 @@ const Contact = () => {
       {/* Contact Page Layout */}
       <div className="contact-page">
         <div className="con-container">
+          
+          {/* Image on the Right */}
+          <div className="image-container">
+            <img src={demoImage} alt="Request Demo" />
+          </div>
           {/* Form on the Left */}
           <div className="form-container">
             <form className="demo-form">
@@ -37,10 +42,6 @@ const Contact = () => {
             </form>
           </div>
 
-          {/* Image on the Right */}
-          <div className="image-container">
-            <img src={demoImage} alt="Request Demo" />
-          </div>
         </div>
       </div>
     </>

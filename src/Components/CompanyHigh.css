@@ -1,0 +1,158 @@
+.company-highlights {
+  background: linear-gradient(rgba(65, 65, 65, 0.6), rgba(127, 127, 127, 0.6)),
+    url("/src/assets/about.jpeg") fixed center center;
+  background-size: cover;
+  color: white;
+  padding: 40px 20px;
+}
+
+.highlights-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.highlights-header {
+  flex: 1;
+  min-width: 280px;
+}
+
+.highlights-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.highlights-subtitle {
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+.highlights-stats {
+  display: flex;
+  flex: 2;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.highlight-card {
+  width: 140px;
+  min-width: 140px;
+  height: 120px;
+  padding: 10px;
+  border-radius: 12px;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.highlight-icon {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.highlight-count {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.highlight-label {
+  font-size: 0.9rem;
+}
+
+/* Mobile View (max-width: 767px) */
+@media (max-width: 767px) {
+  .highlights-wrapper {
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+  }
+
+  .highlights-header {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .highlights-stats {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: nowrap;
+  }
+
+  .highlight-card {
+    width: 22%;
+    min-width: auto;
+    height: 100px;
+    padding: 8px;
+  }
+
+  .highlight-icon {
+    font-size: 1.5rem;
+  }
+
+  .highlight-count {
+    font-size: 1rem;
+  }
+
+  .highlight-label {
+    font-size: 0.8rem;
+  }
+
+  .highlights-title {
+    font-size: 1.5rem;
+  }
+
+  .highlights-subtitle {
+    font-size: 1rem;
+  }
+}
+
+/* Tablet View (768px to 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .highlights-wrapper {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .highlights-header {
+    flex: 1;
+    min-width: 200px;
+  }
+
+  .highlights-stats {
+    flex: 2;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+
+  .highlight-card {
+    width: 22%;
+    height: 110px;
+    padding: 8px;
+  }
+
+  .highlight-icon {
+    font-size: 1.7rem;
+  }
+
+  .highlight-count {
+    font-size: 1rem;
+  }
+
+  .highlight-label {
+    font-size: 0.85rem;
+  }
+}
