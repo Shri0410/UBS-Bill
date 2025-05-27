@@ -10,6 +10,7 @@ export default function Bakery() {
     const [formData, setFormData] = useState({
       restaurantName: "",
       contactNumber: "",
+      email:"",
       ownerName: "",
       restaurantAddress: ""
     });
@@ -24,6 +25,7 @@ export default function Bakery() {
       setFormData({
         restaurantName: "",
         contactNumber: "",
+        email:"",
         ownerName: "",
         restaurantAddress: ""
       });
@@ -165,9 +167,9 @@ export default function Bakery() {
         .popup-content button {
           margin-top: 15px;
           padding: 10px 20px;
-          background-color: rgb(8, 168, 13);
-          color: white;
-          border: none;
+          background-color: rgb(255, 255, 255);
+          border: 1px solid black;
+          color: black;
           border-radius: 6px;
           cursor: pointer;
           transition: background-color 0.3s ease;
@@ -245,9 +247,19 @@ Perfect for artisanal bakeries, patisseries, and growing franchises, this softwa
                 />
 
                 <input
+                  type="email"
+                  name="email"
+                  placeholder="Email"
+                  value={formData.email}
+                  onChange={handleChange}
+                  required
+                />
+
+
+                <input
                   type="tel"
                   name="contactNumber"
-                  placeholder="Contact Number"
+                  placeholder="Mobile Number"
                   value={formData.contactNumber}
                   onChange={handleChange}
                   required
@@ -256,7 +268,7 @@ Perfect for artisanal bakeries, patisseries, and growing franchises, this softwa
                 <textarea
                   name="restaurantAddress"
                   rows="3"
-                  placeholder="Address"
+                  placeholder="Enter Address"
                   value={formData.restaurantAddress}
                   onChange={handleChange}
                   required

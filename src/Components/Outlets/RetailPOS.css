@@ -47,6 +47,7 @@
 .retail-image img {
   width: 100%;
   max-width: 520px;
+  margin-top: 25px;
   height: auto;
   border-radius: 8px;
 }

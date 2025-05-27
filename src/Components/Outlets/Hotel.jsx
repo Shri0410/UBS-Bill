@@ -9,6 +9,7 @@ export default function Hotel() {
     const [formData, setFormData] = useState({
       restaurantName: "",
       contactNumber: "",
+      email:"",
       ownerName: "",
       restaurantAddress: ""
     });
@@ -23,6 +24,7 @@ export default function Hotel() {
       setFormData({
         restaurantName: "",
         contactNumber: "",
+        email:"",
         ownerName: "",
         restaurantAddress: ""
       });
@@ -164,9 +166,9 @@ export default function Hotel() {
         .popup-content button {
           margin-top: 15px;
           padding: 10px 20px;
-          background-color: rgb(8, 168, 13);
-          color: white;
-          border: none;
+          background-color: rgb(255, 255, 255);
+          border: 1px solid black;
+          color: black;
           border-radius: 6px;
           cursor: pointer;
           transition: background-color 0.3s ease;
@@ -246,9 +248,19 @@ Ideal for boutique hotels and full-service properties, our solution brings opera
                 />
 
                 <input
+                  type="email"
+                  name="email"
+                  placeholder="Email"
+                  value={formData.email}
+                  onChange={handleChange}
+                  required
+                />
+
+
+                <input
                   type="tel"
                   name="contactNumber"
-                  placeholder="Contact Number"
+                  placeholder="Mobile Number"
                   value={formData.contactNumber}
                   onChange={handleChange}
                   required
@@ -257,7 +269,7 @@ Ideal for boutique hotels and full-service properties, our solution brings opera
                 <textarea
                   name="restaurantAddress"
                   rows="3"
-                  placeholder="Address"
+                  placeholder="Enter Address"
                   value={formData.restaurantAddress}
                   onChange={handleChange}
                   required

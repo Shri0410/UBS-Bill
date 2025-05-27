@@ -8,9 +8,9 @@ export default function RetailPOS() {
       <div className="retail-container" style={{ marginTop: "25px" }}>
 
         <div className="retail-content">
-          <h2>Retail Billing Software</h2>
+          <h2>Retail & Grocery POS Software</h2>
           <p>
-            Our advanced Retail Billing Software simplifies daily operations
+            Our advanced Retail & Grocery Billing Software simplifies daily operations
             for supermarkets, convenience stores, fashion outlets, electronic
             shops, and more. Designed to streamline the checkout process,
             manage stock efficiently, and provide actionable analytics — all

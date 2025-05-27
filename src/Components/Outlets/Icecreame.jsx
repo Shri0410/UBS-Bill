@@ -9,6 +9,7 @@ export default function Icecreame() {
     const [formData, setFormData] = useState({
       restaurantName: "",
       contactNumber: "",
+      email:"",
       ownerName: "",
       restaurantAddress: ""
     });
@@ -23,6 +24,7 @@ export default function Icecreame() {
       setFormData({
         restaurantName: "",
         contactNumber: "",
+        email:"",
         ownerName: "",
         restaurantAddress: ""
       });
@@ -164,9 +166,9 @@ export default function Icecreame() {
         .popup-content button {
           margin-top: 15px;
           padding: 10px 20px;
-          background-color: rgb(8, 168, 13);
-          color: white;
-          border: none;
+          background-color: rgb(255, 255, 255);
+          border: 1px solid black;
+          color: black;
           border-radius: 6px;
           cursor: pointer;
           transition: background-color 0.3s ease;
@@ -244,9 +246,19 @@ Whether you run a single outlet or a dessert chain, our software helps you serve
                 />
 
                 <input
+                  type="email"
+                  name="email"
+                  placeholder="Email"
+                  value={formData.email}
+                  onChange={handleChange}
+                  required
+                />
+
+
+                <input
                   type="tel"
                   name="contactNumber"
-                  placeholder="Contact Number"
+                  placeholder="Mobile Number"
                   value={formData.contactNumber}
                   onChange={handleChange}
                   required
@@ -255,7 +267,7 @@ Whether you run a single outlet or a dessert chain, our software helps you serve
                 <textarea
                   name="restaurantAddress"
                   rows="3"
-                  placeholder="Address"
+                  placeholder="Enter Address"
                   value={formData.restaurantAddress}
                   onChange={handleChange}
                   required

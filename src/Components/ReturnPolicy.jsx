@@ -1,16 +1,16 @@
 import React from "react";
 import "./ReturnPolicy.css";
-import Return from "../assets/RetailPOS3.jpg";
+import Return from "../assets/Return1.png";
 
 const PrivacyPolicy = () => {
   return (
     <div>
-      <div class="banner-container">
-        <img src={Return} alt="banner" class="banner-image" />
+      <div className="banner-container">
+        <img src={Return} alt="banner" className="banner-image" />
       </div>
       <div className="privacy-policy-container">
         <pre className="privacy-text">
-          {`
+{`
 Return & Refund Policy – UBS Bill
 At UBS Bill, we strive to provide the highest quality of service and customer satisfaction. This Return & Refund Policy outlines the conditions under which refunds may be issued for subscriptions or services purchased through our platform.
 
@@ -51,6 +51,7 @@ You can cancel your subscription at any time from your account settings. Upon ca
 You will not be charged in the next billing cycle.
 Access to premium services will continue until the end of the current billing period.
 No partial refunds will be provided for unused time in the active period.
+
 7. Contact Information
 For all refund or cancellation-related queries, please reach out to:
 

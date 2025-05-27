@@ -10,7 +10,7 @@
     flex-direction: column;
     background-color: #fff;
     border-radius: 15px;
-    padding: 40px;
+    padding: 0px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
     width: 100%;
     max-width: 1300px;
@@ -84,7 +84,7 @@
   .sales-form input,
   .sales-form select,
   .sales-form textarea {
-    padding: 14px 16px;
+    padding: 10px 14px;
     font-size: 1rem;
     border: 1px solid #ddd;
     border-radius: 8px;
@@ -141,8 +141,8 @@
   }
   
   .sales-image-section img {
-    width: 100%;
-    margin-top: -20px;
+    width: 80%;
+    margin-top: 0px;
     max-width: 1000px;
     height: auto;
     border-radius: 12px;
