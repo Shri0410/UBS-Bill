@@ -35,7 +35,7 @@ const NavPage = () => {
     <>
       <nav
         className="navbar navbar-toggler"
-        style={{ maxWidth: "100vw" }}
+        style={{ maxWidth: "100%" }}
         ref={navRef}
       >
         <div className="container" style={{ margin: "0", flexWrap: "nowrap" }}>

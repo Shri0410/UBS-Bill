@@ -130,7 +130,7 @@
 }
 
 .logo-text-wrapper{
-  margin-left: 4rem;
+  margin-left: 3rem;
   justify-content: flex-start;
   justify-self: baseline;
   align-items: center;
@@ -204,7 +204,7 @@
       width: 125%;
       height: auto;
       cursor: pointer;
-      max-width: 190px;  /* Ensures logo doesn't get too large */
+      max-width: 170px; 
   }
 }
 
