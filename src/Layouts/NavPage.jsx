@@ -38,7 +38,7 @@ const NavPage = () => {
         style={{ maxWidth: "100%" }}
         ref={navRef}
       >
-        <div className="container" style={{ margin: "0", flexWrap: "nowrap" }}>
+        <div className="container" style={{ flexWrap: "nowrap" }}>
           <div
             className="logo-text-wrapper"
             onClick={() => {

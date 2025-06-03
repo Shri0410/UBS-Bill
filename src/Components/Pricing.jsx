@@ -47,7 +47,7 @@ const Pricing = () => {
             <div className="pricing-content">
               <h3>First Year</h3>
               <ul>
-                <li>KOT Based Billing</li>
+                <li>KOD Based Billing</li>
                 <li>Quick Billing</li>
                 <li>Cloud-based Billing</li>
                 <li>Menu Management</li>
@@ -73,7 +73,7 @@ const Pricing = () => {
             <div className="pricing-content">
               <h3>Annual Renewal</h3>
               <ul>
-                <li>KOT Based Billing</li>
+                <li>KOD Based Billing</li>
                 <li>Quick Billing</li>
                 <li>Cloud-based Billing</li>
                 <li>Menu Management</li>
