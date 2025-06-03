@@ -87,8 +87,8 @@ const Footer = () => {
             {[
               ["", "Home"],
               ["Aboutus", "About Us"],
-              ["b2bpartner", "B2B Partner"],
               ["sales", "Individual Sales"],
+              ["b2bpartner", "B2B Partner"],
               ["pricing", "Pricing"],
               ["contact", "Contact"],
               ["career", "Career"],
@@ -116,15 +116,19 @@ const Footer = () => {
         <div className="footer-section">
           <h2 className="blue-text">Connect With Us</h2>
           <ul>
-            <li className="blue-text">
+          <li className="blue-text">
+            <a href="tel:9112113322" className="blue-text" style={{ textDecoration: "none" }}>
               <CgPhone style={{ fontSize: "20px" }} /> +91 911 211 3322
-            </li>
+            </a>
+          </li>
             <br />
-            <li className="blue-text">
+           <li className="blue-text">
+            <a href="mailto:info@ubsbill.com" className="blue-text" style={{ textDecoration: "none" }}>
               <CgMail style={{ fontSize: "20px" }} /> info@ubsbill.com
-            </li>
+            </a>
+          </li>
           </ul>
-                  {/* Social Media Icons */}
+        {/* Social Media Icons */}
         <div className="footer-section social-icons-section">
           <h2 className="blue-text">Follow Us</h2>
           <div className="social-icons">

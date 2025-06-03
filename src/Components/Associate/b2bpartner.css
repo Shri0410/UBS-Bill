@@ -108,11 +108,13 @@
   }
   
   .b2b-form button {
-    background-color: #144c2f;
-    color: white;
-    padding: 14px;
+    width: 40%;
+    align-self: center;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    padding: 11px;
     font-size: 1.1rem;
-    border: none;
+    border: 1px solid black;
     border-radius: 8px;
     cursor: pointer;
     transition: all 0.3s ease;
@@ -121,9 +123,9 @@
   }
   
   .b2b-form button:hover {
-    background-color: #0f3d25;
+    color: white;
+    background-color: #066e38;
     transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   }
   
   .b2b-image-section {

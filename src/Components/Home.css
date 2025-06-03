@@ -352,6 +352,7 @@
   }
 }
 
+
 .outlets-grid {
   display: grid;
   grid-template-columns: repeat(
@@ -419,7 +420,12 @@
   text-align: justify;
   padding: 20px;
 }
-
+@media screen and (min-width: 1440px) {
+  .outlets-section {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+}
 /* Responsive Adjustments */
 @media (max-width: 1024px) {
   .main-container,
