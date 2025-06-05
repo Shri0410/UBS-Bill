@@ -48,10 +48,29 @@ export default function Qsr() {
     setFormData({ ...formData, [name]: value });
   };
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    setFormSubmitted(true);
-  };
+  const handleSubmit = async (e) => {
+  e.preventDefault();
+
+  try {
+    const response = await fetch("http://localhost:8080/api/qsr-form", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify(formData)
+    });
+
+    if (response.ok) {
+      setFormSubmitted(true);
+    } else {
+      const errorData = await response.json();
+      alert("Error: " + (errorData.error || "Failed to submit form"));
+    }
+  } catch (error) {
+    console.error("Submission error:", error);
+    alert("An error occurred. Please try again.");
+  }
+};
 
   return (
     <div>

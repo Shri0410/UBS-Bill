@@ -48,10 +48,27 @@ export default function Restaurant() {
         setFormData({ ...formData, [name]: value });
       };
     
-      const handleSubmit = (e) => {
-        e.preventDefault();
-        setFormSubmitted(true);
-      };
+   const handleSubmit = async (e) => {
+  e.preventDefault();
+
+  try {
+    const response = await fetch('http://localhost:8080/api/restaurant/book-restaurant-demo', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify(formData),
+    });
+
+    if (response.ok) {
+      setFormSubmitted(true);
+    } else {
+      console.error('Failed to submit form');
+    }
+  } catch (err) {
+    console.error('Error submitting form:', err);
+  }
+};
     
     
   return (

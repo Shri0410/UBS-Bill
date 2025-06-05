@@ -48,10 +48,29 @@ export default function Icecreame() {
       setFormData({ ...formData, [name]: value });
     };
   
-    const handleSubmit = (e) => {
-      e.preventDefault();
+    const handleSubmit = async (e) => {
+  e.preventDefault();
+
+  try {
+    const response = await fetch("http://localhost:8080/api/book-demo/icecream", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(formData),
+    });
+
+    if (response.ok) {
       setFormSubmitted(true);
-    };
+    } else {
+      const errorData = await response.json();
+      alert("Submission failed: " + errorData.error);
+    }
+  } catch (error) {
+    console.error("Error submitting form:", error);
+    alert("Submission error, please try again.");
+  }
+};
   
   
   return (

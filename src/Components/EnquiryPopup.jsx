@@ -5,7 +5,8 @@ import { CgClose } from "react-icons/cg";
 
 const EnquiryPopup = () => {
   const [showPopup, setShowPopup] = useState(false);
-  const [popupClosed, setPopupClosed] = useState(false); // NEW
+  const [popupClosed, setPopupClosed] = useState(false);
+  const [showSuccessPopup, setShowSuccessPopup] = useState(false);
 
   const [formData, setFormData] = useState({
     name: "",
@@ -19,18 +20,29 @@ const EnquiryPopup = () => {
       if (!popupClosed) {
         setShowPopup(true);
       }
-    }, 1000); // 10 sec
+    }, 1000); // 1 sec
 
     return () => clearTimeout(timer);
   }, [popupClosed]);
 
   const handleClose = () => {
     setShowPopup(false);
-    setPopupClosed(true); // NEW: Don't show again
+    setPopupClosed(true);
   };
 
   const handleChange = (e) => {
     const { name, value } = e.target;
+
+    if (name === "name") {
+      const regex = /^[A-Za-z\s]*$/;
+      if (!regex.test(value)) return;
+    }
+
+    if (name === "mobile") {
+      const regex = /^[0-9]{0,10}$/;
+      if (!regex.test(value)) return;
+    }
+
     setFormData((prev) => ({
       ...prev,
       [name]: value,
@@ -41,82 +53,91 @@ const EnquiryPopup = () => {
     e.preventDefault();
 
     try {
-      console.log(formData);
-      await axios.post("http://localhost:8080/mail/add", formData);
-      console.log(formData);
-      let result = await axios.post(
-        "http://localhost:8080/email/sendMail",
-        formData
-      );
-      console.log(result);
-      alert("Enquiry submitted successfully!");
+      await axios.post("http://localhost:8080/api/enquiry", formData);
+
       setFormData({
         name: "",
         mobile: "",
         email: "",
         enquiry: "",
       });
-      setShowPopup(false);
-      setPopupClosed(true);
+
+      setShowSuccessPopup(true);
+
+      setTimeout(() => {
+        setShowSuccessPopup(false);
+        setShowPopup(false);
+        setPopupClosed(true);
+      }, 2000);
     } catch (error) {
-      console.error("Error submitting inquiry:", error);
-      alert("Failed to submit inquiry. Please try again.");
+      console.error("Error submitting enquiry:", error);
+      alert("Failed to submit enquiry. Please try again later.");
     }
   };
 
-  if (!showPopup) return null;
-
   return (
-    <div className="popup-overlay">
-      <div className="popup-box">
-        <button
-          type="button"
-          className="close-btn"
-          onClick={handleClose}
-          aria-label="Close"
-          style={{top: "0px", 
-            right: "0px"}}
-        >
-          <CgClose />
-        </button>
-        <h3>Inquiry Form</h3>
-        <form onSubmit={handleSubmit}>
-          <input
-            type="text"
-            name="name"
-            placeholder="Name"
-            value={formData.name}
-            onChange={handleChange}
-            required
-          />
-          <input
-            type="tel"
-            name="mobile"
-            placeholder="Mobile Number"
-            value={formData.mobile}
-            onChange={handleChange}
-            required
-          />
-          <input
-            type="email"
-            name="email"
-            placeholder="Email"
-            value={formData.email}
-            onChange={handleChange}
-            required
-          />
-          <input
-            type="text"
-            name="enquiry"
-            placeholder="Inquiry"
-            value={formData.enquiry}
-            onChange={handleChange}
-            required
-          />
-          <button type="submit">Submit</button>
-        </form>
-      </div>
-    </div>
+    <>
+      {showPopup && (
+        <div className="popup-overlay">
+          <div className="popup-box">
+            <button
+              type="button"
+              className="close-btn"
+              onClick={handleClose}
+              aria-label="Close"
+              style={{ top: "0px", right: "0px" }}
+            >
+              <CgClose />
+            </button>
+            <h3>Enquiry Form</h3>
+            <form onSubmit={handleSubmit}>
+              <input
+                type="text"
+                name="name"
+                placeholder="Name"
+                value={formData.name}
+                onChange={handleChange}
+                required
+              />
+              <input
+                type="tel"
+                name="mobile"
+                placeholder="Mobile Number"
+                value={formData.mobile}
+                onChange={handleChange}
+                required
+              />
+              <input
+                type="email"
+                name="email"
+                placeholder="Email"
+                value={formData.email}
+                onChange={handleChange}
+                required
+              />
+              <input
+                type="text"
+                name="enquiry"
+                placeholder="Inquiry"
+                value={formData.enquiry}
+                onChange={handleChange}
+                required
+              />
+              <button type="submit">Submit</button>
+            </form>
+          </div>
+        </div>
+      )}
+
+      {showSuccessPopup && (
+        <div className="popup-overlay">
+          <div className="success-popup">
+            <h3>Thank you!</h3>
+            <p>Your enquiry has been submitted successfully.</p>
+          </div>
+        </div>
+      )}
+    </>
   );
 };
 

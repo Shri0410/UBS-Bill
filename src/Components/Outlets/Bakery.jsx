@@ -49,10 +49,29 @@ export default function Bakery() {
       setFormData({ ...formData, [name]: value });
     };
   
-    const handleSubmit = (e) => {
-      e.preventDefault();
+
+    const handleSubmit = async (e) => {
+  e.preventDefault();
+  try {
+    const response = await fetch("http://localhost:8080/api/bakery/book-bakery-demo", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(formData),
+    });
+
+    if (response.ok) {
       setFormSubmitted(true);
-    };
+    } else {
+      alert("Error submitting the form. Try again.");
+    }
+  } catch (error) {
+    console.error("Submission error:", error);
+    alert("Something went wrong!");
+  }
+};
+
   
   
   return (

@@ -48,10 +48,27 @@ export default function FoodChain() {
       setFormData({ ...formData, [name]: value });
     };
   
-    const handleSubmit = (e) => {
-      e.preventDefault();
+    const handleSubmit = async (e) => {
+  e.preventDefault();
+  try {
+    const response = await fetch('http://localhost:8080/api/food-chain/book', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(formData)
+    });
+
+    if (response.ok) {
       setFormSubmitted(true);
-    };
+    } else {
+      const errorData = await response.json();
+      alert(`Failed to submit: ${errorData.error}`);
+    }
+  } catch (err) {
+    console.error('Error submitting form:', err);
+    alert('Server error occurred. Please try again later.');
+  }
+};
+
   
   
   return (

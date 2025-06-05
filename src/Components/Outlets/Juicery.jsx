@@ -48,10 +48,24 @@ export default function Juicery() {
       setFormData({ ...formData, [name]: value });
     };
   
-    const handleSubmit = (e) => {
-      e.preventDefault();
+   const handleSubmit = async (e) => {
+  e.preventDefault();
+  try {
+    const response = await fetch("http://localhost:8080/api/book-demo/juicery", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(formData),
+    });
+
+    if (response.ok) {
       setFormSubmitted(true);
-    };
+    } else {
+      console.error("Failed to submit form");
+    }
+  } catch (error) {
+    console.error("Error submitting form:", error);
+  }
+};
   
   
   return (

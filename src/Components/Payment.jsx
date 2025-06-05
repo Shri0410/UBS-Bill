@@ -2,8 +2,6 @@ import React, { useState } from "react";
 import "./Payment.css";
 import { CgClose } from "react-icons/cg";
 import { PiLessThanLight } from "react-icons/pi";
-// import axios from "axios";
-// import baseUrl from "../BaseUrls/Api";
 import { useNavigate } from "react-router-dom";
 
 const BillingForm = ({ open, onClose }) => {
@@ -37,7 +35,31 @@ const BillingForm = ({ open, onClose }) => {
   if (!open) return null;
 
   const MakePayment = () => {
-    navigate("/testpay");
+    const options = {
+      key: "YOUR_RAZORPAY_KEY_ID", // Replace with your Razorpay key
+      amount: 19999, 
+      currency: "INR",
+      name: "Business Subscription",
+      description: "Subscription Payment",
+      handler: function (response) {
+        alert("Payment successful! Payment ID: " + response.razorpay_payment_id);
+      },
+      prefill: {
+        name: `${formData.firstName} ${formData.lastName}`,
+        email: formData.email,
+        contact: formData.phone,
+      },
+      theme: {
+        color: "#3399cc",
+      },
+      method: {
+        upi: true,
+        card: true,
+      },
+    };
+
+    const rzp = new window.Razorpay(options);
+    rzp.open();
   };
 
   const restrictInput = (e, type) => {
@@ -69,7 +91,6 @@ const BillingForm = ({ open, onClose }) => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // Optional: Add validation here
     setShowPopup(true);
   };
 

@@ -47,11 +47,26 @@ export default function FoodCourt() {
 
     setFormData({ ...formData, [name]: value });
   };
+const handleSubmit = async (e) => {
+  e.preventDefault();
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    setFormSubmitted(true);
-  };
+  try {
+    const response = await fetch("http://localhost:8080/api/foodcourt/book-demo", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(formData),
+    });
+
+    if (response.ok) {
+      setFormSubmitted(true);
+    } else {
+      alert("Failed to submit. Please try again.");
+    }
+  } catch (error) {
+    console.error("Error:", error);
+    alert("Server error. Please try again later.");
+  }
+};
 
   return (
     <div>

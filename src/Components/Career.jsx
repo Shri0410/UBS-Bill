@@ -1,11 +1,11 @@
 import "./Career.css";
 import bannerImage from "../assets/career.png";
 import formSideImage from "../assets/jobApply.png";
-
 import { useState } from "react";
 
 const Career = () => {
   const [showPopup, setShowPopup] = useState(false);
+  const [loading, setLoading] = useState(false);
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -21,10 +21,11 @@ const Career = () => {
   const handleChange = (e) => {
     const { name, value, files } = e.target;
     if (name === "resume") {
-      if (files[0] && files[0].type === "application/pdf") {
-        setFormData({ ...formData, resume: files[0] });
+      const file = files[0];
+      if (file && file.type === "application/pdf") {
+        setFormData({ ...formData, resume: file });
       } else {
-        alert("Only PDF files are allowed!");
+        alert("Only PDF files are allowed.");
         e.target.value = null;
       }
     } else {
@@ -33,64 +34,80 @@ const Career = () => {
   };
 
   const validateForm = () => {
-    const {
-      firstName,
-      lastName,
-      mobile,
-      email,
-      currentAddress,
-      permanentAddress,
-      jobRole,
-      resume,
-      coverLetter,
-    } = formData;
+  const {
+    firstName,
+    lastName,
+    mobile,
+    email,
+    currentAddress,
+    permanentAddress,
+    jobRole,
+    resume,
+    coverLetter,
+  } = formData;
 
-    if (
-      !firstName ||
-      !lastName ||
-      !mobile ||
-      !email ||
-      !currentAddress ||
-      !permanentAddress ||
-      !jobRole ||
-      !resume ||
-      !coverLetter
-    ) {
-      alert("All fields are required.");
-      return false;
-    }
+  if (
+    !firstName ||
+    !lastName ||
+    !mobile ||
+    !email ||
+    !currentAddress ||
+    !permanentAddress ||
+    !jobRole ||
+    !resume ||
+    !coverLetter
+  ) {
+    alert("All fields are required.");
+    return false;
+  }
 
-    if (!/^\d{10}$/.test(mobile)) {
-      alert("Mobile number must be 10 digits.");
-      return false;
-    }
+  // Only alphabets for first and last name
+  const nameRegex = /^[A-Za-z\s]+$/;
+  if (!nameRegex.test(firstName)) {
+    alert("First name should contain only alphabets.");
+    return false;
+  }
+  if (!nameRegex.test(lastName)) {
+    alert("Last name should contain only alphabets.");
+    return false;
+  }
 
-    if (!/^[\w.-]+@[a-zA-Z\d.-]+\.[a-zA-Z]{2,}$/.test(email)) {
-      alert("Enter a valid email address.");
-      return false;
-    }
+  // Only digits and exactly 10 digits for mobile
+  if (!/^\d{10}$/.test(mobile)) {
+    alert("Mobile number must be exactly 10 digits.");
+    return false;
+  }
 
-    return true;
-  };
+  // Valid email format
+  const emailRegex = /^[\w.-]+@[a-zA-Z\d.-]+\.[a-zA-Z]{2,}$/;
+  if (!emailRegex.test(email)) {
+    alert("Enter a valid email address.");
+    return false;
+  }
+
+  return true;
+};
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!validateForm()) return;
 
-    const form = new FormData();
-    for (let key in formData) {
-      form.append(key, formData[key]);
-    }
-
+    setLoading(true);
     try {
-      const res = await fetch("http://localhost:5000/api/career", {
+      const form = new FormData();
+      Object.entries(formData).forEach(([key, value]) => {
+        form.append(key, value);
+      });
+
+      const response = await fetch("http://localhost:8080/api/career", {
         method: "POST",
         body: form,
       });
 
-      if (res.ok) {
+      const result = await response.json();
+
+      if (response.ok) {
         setShowPopup(true);
-        setTimeout(() => setShowPopup(false), 3000);
         setFormData({
           firstName: "",
           lastName: "",
@@ -102,11 +119,16 @@ const Career = () => {
           resume: null,
           coverLetter: "",
         });
+
+        setTimeout(() => setShowPopup(false), 3000);
       } else {
-        alert("Submission failed.");
+        alert(result.message || "Submission failed.");
       }
     } catch (err) {
-      console.error("Error submitting form:", err);
+      console.error("Error:", err);
+      alert("An error occurred. Please try again later.");
+    } finally {
+      setLoading(false);
     }
   };
 
@@ -123,79 +145,19 @@ const Career = () => {
           </div>
 
           <div className="career-form-section">
-            <form className="career-form" onSubmit={handleSubmit}>
-              <input
-                type="text"
-                name="firstName"
-                placeholder="First Name"
-                value={formData.firstName}
-                onChange={handleChange}
-                required
-              />
-              <input
-                type="text"
-                name="lastName"
-                placeholder="Last Name"
-                value={formData.lastName}
-                onChange={handleChange}
-                required
-              />
-              <input
-                type="text"
-                name="mobile"
-                placeholder="Mobile Number"
-                value={formData.mobile}
-                onChange={handleChange}
-                required
-              />
-              <input
-                type="email"
-                name="email"
-                placeholder="Email ID"
-                value={formData.email}
-                onChange={handleChange}
-                required
-              />
-              <input
-                type="text"
-                name="currentAddress"
-                placeholder="Current Address"
-                value={formData.currentAddress}
-                onChange={handleChange}
-                required
-              />
-              <input
-                type="text"
-                name="permanentAddress"
-                placeholder="Permanent Address"
-                value={formData.permanentAddress}
-                onChange={handleChange}
-                required
-              />
-              <input
-                type="text"
-                name="jobRole"
-                placeholder="Job Applying For"
-                value={formData.jobRole}
-                onChange={handleChange}
-                required
-              />
-              <input
-                type="file"
-                name="resume"
-                accept=".pdf"
-                onChange={handleChange}
-                required
-              />
-              <textarea
-                name="coverLetter"
-                placeholder="Cover Letter"
-                value={formData.coverLetter}
-                onChange={handleChange}
-                rows="4"
-                required
-              />
-              <button type="submit">Submit Application</button>
+            <form className="career-form" onSubmit={handleSubmit} encType="multipart/form-data">
+              <input type="text" name="firstName" placeholder="First Name" value={formData.firstName} onChange={handleChange} required />
+              <input type="text" name="lastName" placeholder="Last Name" value={formData.lastName} onChange={handleChange} required />
+              <input type="text" name="mobile" placeholder="Mobile Number" value={formData.mobile} onChange={handleChange} required />
+              <input type="email" name="email" placeholder="Email ID" value={formData.email} onChange={handleChange} required />
+              <input type="text" name="currentAddress" placeholder="Current Address" value={formData.currentAddress} onChange={handleChange} required />
+              <input type="text" name="permanentAddress" placeholder="Permanent Address" value={formData.permanentAddress} onChange={handleChange} required />
+              <input type="text" name="jobRole" placeholder="Job Applying For" value={formData.jobRole} onChange={handleChange} required />
+              <input type="file" name="resume" accept=".pdf" onChange={handleChange} required />
+              <textarea name="coverLetter" placeholder="Cover Letter" value={formData.coverLetter} onChange={handleChange} rows="4" required />
+              <button type="submit" disabled={loading}>
+                {loading ? "Submitting..." : "Submit Application"}
+              </button>
             </form>
           </div>
         </div>
