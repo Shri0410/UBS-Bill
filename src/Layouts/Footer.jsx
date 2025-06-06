@@ -25,7 +25,7 @@ const Footer = () => {
           <p>CIN U62099PN2024PTC227004</p>
           <h2 className="blue-text">Head Office</h2>
           <p>
-            Shree Ganesh Building, First floor No-101, Gurudwara Chowk, Akurdi,
+            Shree Ganesh Building, First floor No-102, Gurudwara Chowk, Akurdi,
             Pune Maharashtra-411033.
           </p>
           <h2>Sales Office</h2>
