@@ -1,17 +1,102 @@
-.privacy-policy-container {
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 40px 20px;
-  box-sizing: border-box;
-  text-align: left;           
+/* Banner */
+.banner-container {
+  width: 100%;
+  overflow: hidden;
 }
 
-.privacy-text {
-  white-space: pre-wrap;     
-  font-family: Arial, sans-serif;
-  font-size: 16px;
-  line-height: 1.7;
+.banner-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Terms Container */
+.terms-container {
+  width: 100%;
+  padding: 2rem 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.4;
+  font-size: 1rem;
+  color: #222;
+  background-color: #f9f9f9;
+  /* Soft background */
+}
+
+.terms-text {
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: left;
+  /* All text starts from the left */
+}
+
+/* Headings */
+.terms-text h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  text-align: center;
+  /* Only main heading is centered */
   color: #333;
-  margin: 0;
-  text-align: left;          
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 0.5rem;
+}
+
+.terms-text h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: #444;
+  border-left: 4px solid #666;
+  padding-left: 0.75rem;
+  text-align: left;
+  /* Subheadings start from the left */
+}
+
+/* Paragraph and Lists */
+.terms-text p {
+  margin-bottom: 1rem;
+}
+
+.terms-text ul {
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.terms-text li {
+  margin-bottom: 0.7rem;
+  list-style-type: disc;
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 992px) {
+  .terms-container {
+    padding: 2rem 1rem;
+    font-size: 0.95rem;
+  }
+
+  .terms-text h1 {
+    font-size: 2rem;
+  }
+
+  .terms-text h2 {
+    font-size: 1.6rem;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .terms-container {
+    padding: 1.5rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .terms-text h1 {
+    font-size: 1.8rem;
+  }
+
+  .terms-text h2 {
+    font-size: 1.4rem;
+    padding-left: 0.5rem;
+  }
 }

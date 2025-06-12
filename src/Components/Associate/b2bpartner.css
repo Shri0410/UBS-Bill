@@ -2,7 +2,7 @@
     padding: 60px 20px;
     font-family: 'Poppins', sans-serif;
     background-color: #f8f8f8;
-    min-height: 100vh;
+    min-height: 50vh;
   }
   
   .b2b-container {
@@ -227,3 +227,15 @@
       margin: 0 auto;
     }
   }
+  @media (min-width: 1440px) {
+  .b2b-image-section {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .b2b-image-section img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+}

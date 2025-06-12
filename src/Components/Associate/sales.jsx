@@ -3,7 +3,6 @@ import axios from "axios";
 import "./sales.css";
 import salesImage from "../../assets/salesperson.png";
 import billingImage from "./Associate.png";
-import { color } from "framer-motion";
 
 const Sales = () => {
   const [formData, setFormData] = useState({

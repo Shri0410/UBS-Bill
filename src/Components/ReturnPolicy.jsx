@@ -2,66 +2,80 @@ import React from "react";
 import "./ReturnPolicy.css";
 import Return from "../assets/Return1.png";
 
-const PrivacyPolicy = () => {
+const ReturnPolicy = () => {
   return (
-    <div>
+    <div className="return-policy-wrapper">
       <div className="banner-container">
-        <img src={Return} alt="banner" className="banner-image" />
+        <img src={Return} alt="Return Policy Banner" className="banner-image" />
       </div>
-      <div className="privacy-policy-container">
-        <pre className="privacy-text">
-{`
-Return & Refund Policy – UBS Bill
-At UBS Bill, we strive to provide the highest quality of service and customer satisfaction. This Return & Refund Policy outlines the conditions under which refunds may be issued for subscriptions or services purchased through our platform.
+    <div className="policy-container">
+      <div className="return-policy-content">
+        <h1>RETURN AND REFUND POLICY – UBS Bill</h1>
 
-1. Subscription Services
-UBS Bill provides digital services on a subscription or prepaid basis. As such, our services are non-tangible and non-returnable, and thus not eligible for standard returns. However, we do offer refunds under specific, limited circumstances as described below.
+        <p>
+          At UBS Bill, we strive to provide the highest quality of service and customer satisfaction.
+          This Return & Refund Policy outlines the conditions under which refunds may be issued for subscriptions or services purchased through our platform.
+        </p>
 
-2. Free Trial Period
-If you are a new user, you may be eligible for a free trial period. During this trial, you may cancel your subscription at any time without incurring any charges. Once the trial period ends and payment is processed, standard refund conditions apply.
+        <h2>Subscription Services</h2>
+        <p>
+          UBS Bill provides digital services on a subscription or prepaid basis. As such, our services are non-tangible and non-returnable, and thus not eligible for standard returns.
+          However, we do offer refunds under specific, limited circumstances as described below.
+        </p>
 
-3. Eligibility for Refunds
-You may be eligible for a full or partial refund under the following conditions:
-Duplicate Payment: If you have been charged twice for the same service, a full refund of the duplicate charge will be provided.
-Service Not Delivered: If you paid for a premium feature or service that was not made available due to a verified technical issue on our end.
-Billing Error: If an incorrect amount was charged due to a technical or processing error.
-Note: Refund requests must be submitted within 7 days of the transaction date.
+        <h2>Free Trial Period</h2>
+        <p>
+          If you are a new user, you may be eligible for a free trial period. During this trial, you may cancel your subscription at any time without incurring any charges.
+          Once the trial period ends and payment is processed, standard refund conditions apply.
+        </p>
 
-4. Non-Refundable Cases
-Refunds will not be issued under the following conditions:
-Change of mind or dissatisfaction after service usage.
-Failure to cancel an ongoing subscription before the renewal date.
-Misuse or violation of our Terms and Conditions.
-Downtime due to third-party service failures or internet issues on the client’s end.
-Incomplete usage of subscribed features.
+        <h2>Eligibility for Refunds</h2>
+        <ul>
+          <li><strong>Duplicate Payment:</strong> Full refund if charged twice for the same service.</li>
+          <li><strong>Service Not Delivered:</strong> If a paid feature was not provided due to a verified technical issue on our end.</li>
+          <li><strong>Billing Error:</strong> If incorrect charges occurred due to technical or processing faults.</li>
+        </ul>
+        <p><strong>Note:</strong> Refund requests must be submitted within 7 days of the transaction date.</p>
 
-5. Refund Process
-To initiate a refund, please contact our support team with the following information:
-Registered email address
-Transaction ID
-Date and amount of payment
-Reason for refund request
-Once we receive your request, we will:
-Acknowledge receipt within 24–48 business hours.
-Review and validate your claim.
-If approved, process the refund within 7–10 business days via the original payment method.
+        <h2>Non-Refundable Cases</h2>
+        <ul>
+          <li>Change of mind or dissatisfaction after service usage.</li>
+          <li>Failure to cancel subscription before renewal.</li>
+          <li>Violation of Terms and Conditions.</li>
+          <li>Downtime due to client-side issues or third-party failures.</li>
+          <li>Partial or non-usage of subscribed features.</li>
+        </ul>
 
-6. Cancellation Policy
-You can cancel your subscription at any time from your account settings. Upon cancellation:
-You will not be charged in the next billing cycle.
-Access to premium services will continue until the end of the current billing period.
-No partial refunds will be provided for unused time in the active period.
+        <h2>Refund Process</h2>
+        <p>To request a refund, send the following to our support team:</p>
+        <ul>
+          <li>Registered email address</li>
+          <li>Transaction ID</li>
+          <li>Date & amount of payment</li>
+          <li>Reason for refund</li>
+        </ul>
+        <p>
+          We will acknowledge your request in 24–48 business hours, review it, and process the refund within 7–10 business days upon approval.
+        </p>
 
-7. Contact Information
-For all refund or cancellation-related queries, please reach out to:
+        <h2>Cancellation Policy</h2>
+        <p>
+          You may cancel your subscription anytime via your account settings. Upon cancellation:
+        </p>
+        <ul>
+          <li>You will not be charged for the next billing cycle.</li>
+          <li>You will continue to have access to services until the end of your current cycle.</li>
+          <li>No partial refunds for unused time in the active billing period.</li>
+        </ul>
 
-UBS Bill – Customer Support
-📧 Email: support@ubsbill.com
-`}
-        </pre>
+        <h2>Contact Information</h2>
+        <p>For refund or cancellation-related support, contact:</p>
+        <p><strong>UBS Bill – Customer Support</strong></p>
+        <p>📧 Email: <a href="mailto:support@ubsbill.com">support@ubsbill.com</a></p>
       </div>
+    </div>
     </div>
   );
 };
 
-export default PrivacyPolicy;
+export default ReturnPolicy;
