@@ -182,7 +182,7 @@ const TermsAndCondition = () => {
           <p>
             If you have any questions or concerns regarding these Terms, please contact us at:<br />
             <strong>UBS Bill Support Team</strong><br />
-            Email: support@ubsbill.com
+            <p>📧 Email: <a href="mailto:support@ubsbill.com">support@ubsbill.com</a></p>
           </p>
         </div>
       </div>

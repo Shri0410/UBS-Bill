@@ -115,10 +115,8 @@ Address: 3rd Floor, A wing, Gopal Palace Opp Ocean Park, Nehru Nagar, Ambawadi, 
 
 <h2>Data Protection Officer:</h2>
 <p>As required under the GDPR, We have appointed a Data Protection Officer who is well versed with the intricacies of the Company’s internal data privacy policies and practices. You can contact the official for any query regarding the same as under:<br/>
-Name: Mr. Jatan Vala<br/>
-Contact Us - Additional Contact Details<br/>
-If you have any questions or concerns, you may reach out to our customer service team via phone at +919112113322 or email us at support@ubsbill.com We are here to assist you with any inquiries regarding your personal information or this Privacy Policy.
-By using the App and/or the Services, you agree to Terms enlisted under this Privacy Policy.
+Name: Mr. Arjun Madhav<br/>
+If you have any questions or concerns, you may reach out to our customer service team via phone at +919112113322 or email us at <a href="mailto:support@ubsbill.com">support@ubsbill.com</a> We are here to assist you with any inquiries regarding your personal information or this Privacy Policy. By using the App and/or the Services, you agree to Terms enlisted under this Privacy Policy.
 </p>
         </pre>
       </div>
