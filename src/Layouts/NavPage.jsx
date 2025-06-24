@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-import { Link } from "react-router-dom";
+import { Link , useNavigate} from "react-router-dom";
 import "../App.css";
 import "./Navbar.css";
 import Logo from "../assets/logo.png";
@@ -7,11 +7,11 @@ import Products from "../Components/Product";
 import Outlettype from "../Components/Outlettype";
 import Resource from "../Components/Resourse";
 import AssociateDrop from "../Components/AssociateDrop";
-import { CgChevronDown } from "react-icons/cg";
 
 const NavPage = () => {
   const [isOpen, setIsOpen] = useState(false);
   const navRef = useRef(null);
+   const navigate = useNavigate();
 
   // Close navbar on click outside
   useEffect(() => {
@@ -42,7 +42,7 @@ const NavPage = () => {
           <div
             className="logo-text-wrapper"
             onClick={() => {
-              window.location.reload();
+              navigate("/");
               handleMenuClick();
             }}
           >
@@ -57,19 +57,19 @@ const NavPage = () => {
             </li>
 
             <li className="nav-item">
-              <span className="courses">
-                Products {/*  <CgChevronDown style={{ color: "black" }} /> */}
-              </span>
-              <div className="course-dropdown active" onClick={handleMenuClick}>
+            <div className="nav-link-wrapper">
+              <span className="courses">Products</span>
+              <div className="course-dropdown" onClick={handleMenuClick}>
                 <Products />
               </div>
+            </div>
             </li>
 
             <li className="nav-item">
               <span className="courses">
-                Outlet Type{/*  <CgChevronDown style={{ color: "black" }} /> */}
+                Outlet Type
               </span>
-              <div className="course-dropdown active" onClick={handleMenuClick}>
+              <div className="course-dropdown" onClick={handleMenuClick}>
                 <Outlettype />
               </div>
             </li>
@@ -82,9 +82,9 @@ const NavPage = () => {
 
             <li className="nav-item">
               <span className="courses">
-                Associate {/*<CgChevronDown style={{ color: "black" }} /> */}
+                Associate
               </span>
-              <div className="course-dropdown active" onClick={handleMenuClick}>
+              <div className="course-dropdown" onClick={handleMenuClick}>
                 <AssociateDrop />
               </div>
             </li>
@@ -97,9 +97,9 @@ const NavPage = () => {
 
             <li className="nav-item">
               <span className="courses">
-                Resources {/*  <CgChevronDown style={{ color: "black" }} /> */}
+                Resources
               </span>
-              <div className="course-dropdown active" onClick={handleMenuClick}>
+              <div className="course-dropdown" onClick={handleMenuClick}>
                 <Resource />
               </div>
             </li>

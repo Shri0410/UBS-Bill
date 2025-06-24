@@ -227,15 +227,4 @@
       margin: 0 auto;
     }
   }
-  @media (min-width: 1440px) {
-  .b2b-image-section {
-    max-width: 1400px;
-    margin: 0 auto;
-  }
-
-  .b2b-image-section img {
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-  }
-}
+  

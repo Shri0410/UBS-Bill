@@ -18,7 +18,7 @@
 }
 
 .grid {
-  display: flex;
+  display: inline-flex;
   flex-direction: column;
   position: relative;
 }
@@ -28,6 +28,18 @@
   width: auto;
   margin-bottom: 0;
 }
+.course-dropdown {
+  display: none;
+  position: absolute;
+  top: 0;
+  right: 100%;       /* Push left of nav container */
+  background-color: #fff;
+  padding: 0.5rem 0.75rem;
+  margin: 0;          /* ✅ remove unwanted space */
+  box-shadow: -4px 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  text-align: right;  /* ✅ dropdown text aligned right */
+}
 
 .card {
     background: #ffffff;
@@ -36,7 +48,7 @@
     font-size: 14px;
     letter-spacing: 1px;
     width: 100%;
-    text-align: center;
+    text-align: right;
     display: flex;
     align-items: flex-start;
     justify-content: center;
@@ -67,21 +79,36 @@
 /* Mobile Adjustments */
 @media screen and (max-width: 768px) {
   .course-container {
-    position: relative;
-    margin: 0 auto;
-    width: max-content;
+    position: absolute;
+    right: 100%;  /* position it left of the nav link */
+    left: auto;
+    top: 0;
+    margin: 0;
     padding: 0;
-    left: -10rem;
+    width: 12rem;
     background: #fff;
+    box-shadow: -4px 4px 6px #afafaf;
+    animation: none;
+    transform: none;
+    text-align: right;
+    z-index: 1000;
   }
 
   .card-container {
-    width: max-content;
+    width: 100%;
+  }
+
+  .card {
+    padding: 8px 12px;
+    text-align: right;
+    justify-content: flex-end;
   }
 }
 
+
 @media screen and (max-width: 440px) {
   .course-container {
-    left: -5rem;
+    right: calc(100% + -1rem);
+    text-align: center;
   }
 }
