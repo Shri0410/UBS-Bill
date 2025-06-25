@@ -36,7 +36,6 @@ const ReturnPolicy = () => {
           <li><strong>Billing Error:</strong> If incorrect charges occurred due to technical or processing faults.</li>
         </ul>
         <p><strong>Note:</strong> Refund requests must be submitted within 7 days of the transaction date.</p>
-        <p><strong>Note:</strong> Refund amount will be created within 7 days from the transaction date on same account number.</p>
 
         <h2>Non-Refundable Cases</h2>
         <ul>
@@ -58,6 +57,7 @@ const ReturnPolicy = () => {
         <p>
           We will acknowledge your request in 24–48 business hours, review it, and process the refund within 7–10 business days upon approval.
         </p>
+        <p><strong>Note:</strong> Refund amount will be created within 7 days from the transaction date on same account number.</p>
 
         <h2>Cancellation Policy</h2>
         <p>
