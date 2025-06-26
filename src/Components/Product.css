@@ -6,27 +6,42 @@
 }
 
 .course-container {
-  top: 1.5rem;
-  position: relative;
-  width: 13rem;
-  margin: 0 auto;
+    border: none !important;
+  box-shadow: none !important;
+  background: transparent;
+  border: none;
+  width: auto;
   padding: 0;
-  box-shadow: 0 4px 6px #afafaf;
-  background: #fff;
-  transform: translateY(20px);
-  animation: fadeInUp 0.8s ease-out forwards;
+  margin: 0;
 }
 
-.grid {
-  display: inline-flex;
-  flex-direction: column;
-  position: relative;
+.course-dropdown button,
+.course-dropdown li,
+.course-dropdown .card {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 5px 10px;
+  margin: 0;
+  text-align: left;
+  cursor: pointer;
+  gap: 5px;
 }
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: none ;
+  box-shadow: none;
+}
+
 
 .card-container {
   position: relative;
   width: auto;
   margin-bottom: 0;
+  border: none;
+  box-shadow: none;
 }
 .course-dropdown {
   display: none;
@@ -36,30 +51,21 @@
   background-color: #fff;
   padding: 0.5rem 0.75rem;
   margin: 0;          /* ✅ remove unwanted space */
-  box-shadow: -4px 4px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: none ;
   z-index: 1000;
   text-align: right;  /* ✅ dropdown text aligned right */
 }
 
 .card {
-    background: #ffffff;
-    color: #000;
-    padding: 10px 25px;
-    font-size: 14px;
-    letter-spacing: 1px;
-    width: 100%;
-    text-align: right;
-    display: flex;
-    align-items: flex-start;
-    justify-content: center;
-    position: relative;
-    cursor: pointer;
-    transition: all 0.3s;
-    border: 0px solid #ccc;
-    border-radius: 0px;}
+  padding: 10px 15px;
+  color: #000;
+  transition: all 0.3s;
+  text-align: left;
+}
 
 .card:hover {
-  color: #2ab7e2;
+  color: #2cafa9;
+  background-color: #f5f5f5;
 }
 
 .card:after {
@@ -79,19 +85,13 @@
 /* Mobile Adjustments */
 @media screen and (max-width: 768px) {
   .course-container {
-    position: absolute;
-    right: 100%;  /* position it left of the nav link */
-    left: auto;
-    top: 0;
-    margin: 0;
-    padding: 0;
-    width: 12rem;
-    background: #fff;
-    box-shadow: -4px 4px 6px #afafaf;
-    animation: none;
-    transform: none;
-    text-align: right;
-    z-index: 1000;
+    position: static !important;
+    width: 100%;
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    text-align: left;
   }
 
   .card-container {
@@ -99,16 +99,21 @@
   }
 
   .card {
-    padding: 8px 12px;
-    text-align: right;
-    justify-content: flex-end;
+    padding: 8px 15px !important;
+    text-align: left;
+    justify-content: flex-start;
+    border: none;
   }
 }
 
 
 @media screen and (max-width: 440px) {
   .course-container {
-    right: calc(100% + -1rem);
-    text-align: center;
+    right: calc(100% + 0.5rem); /* or try -1rem to offset further */
+    left: auto;
+    text-align: right;
+    width: 11rem;
   }
 }
+
+

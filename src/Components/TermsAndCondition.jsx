@@ -102,6 +102,7 @@ const TermsAndCondition = () => {
           Review and validate your claim.
           If approved, process the refund within 7–10 business days via the original payment method.
           </p>
+        <p><strong>Note:</strong> Refund amount will be created within 7 days from the transaction date on same account number.</p>
 
           <h2>Cancellation Policy</h2>
           <p>

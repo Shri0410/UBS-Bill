@@ -105,11 +105,11 @@ const PrivacyPolicy = () => {
         <br/>
 
         <h2>Governing Law:</h2>
-        <p>This Privacy Policy shall be governed by the laws of India and courts in Ahmedabad, Gujarat, shall have exclusive jurisdiction over any matter arising out of this Privacy Policy. Data Not Sold to Third Parties We do not sell, as defined under the California Consumer Privacy Act (CCPA), Your Personal Information to third parties. In the preceding twelve (12) months, we have not sold any personal information to any third parties. Your data is collected solely to provide our services, and we do not license or make available your personal data for independent  hird-party use.
+        <p>This Privacy Policy shall be governed by the laws of India and courts in Pune, Maharashtra, shall have exclusive jurisdiction over any matter arising out of this Privacy Policy. Data Not Sold to Third Parties We do not sell, as defined under the California Consumer Privacy Act (CCPA), Your Personal Information to third parties. In the preceding twelve (12) months, we have not sold any personal information to any third parties. Your data is collected solely to provide our services, and we do not license or make available your personal data for independent  hird-party use.
         Grievance Redressal Grievance Officer: If You have any grievance with respect to the App or the Services, You can contact the Grievance Redressal Officer, who will ensure speedy redressal of Your concerns:<br/>
-        Name: Mr. <br/>
-        Email: compliance@UBS Bill.com<br/>
-        Address: 3rd Floor, A wing, Gopal Palace Opp Ocean Park, Nehru Nagar, Ambawadi, Ahmedabad City, Gujarat, India - 380015
+        Name: Mr. Arjun Madhav<br/>
+        Email: arjunmadhav@ubsbill.com<br/>
+        Address: Shree Ganesh Building, First floor No-102, Gurudwara Chowk, Akurdi, Pune Maharashtra-411033.
         </p>
         <br/>
 

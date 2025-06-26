@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-import { Link , useNavigate} from "react-router-dom";
+import { Link, useNavigate, useLocation } from "react-router-dom";
 import "../App.css";
 import "./Navbar.css";
 import Logo from "../assets/logo.png";
@@ -11,9 +11,10 @@ import AssociateDrop from "../Components/AssociateDrop";
 const NavPage = () => {
   const [isOpen, setIsOpen] = useState(false);
   const navRef = useRef(null);
-   const navigate = useNavigate();
+  const navigate = useNavigate();
+  const location = useLocation(); // ⬅️ for route change detection
 
-  // Close navbar on click outside
+  // Close navbar on outside click
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (navRef.current && !navRef.current.contains(event.target)) {
@@ -27,17 +28,18 @@ const NavPage = () => {
     };
   }, []);
 
+  // Close mobile dropdown on route change (also for desktop)
+  useEffect(() => {
+    setIsOpen(false);
+  }, [location]);
+
   const handleMenuClick = () => {
     setIsOpen(false);
   };
 
   return (
     <>
-      <nav
-        className="navbar navbar-toggler"
-        style={{ maxWidth: "100%" }}
-        ref={navRef}
-      >
+      <nav className="navbar navbar-toggler" style={{ maxWidth: "100%" }} ref={navRef}>
         <div className="container" style={{ flexWrap: "nowrap" }}>
           <div
             className="logo-text-wrapper"
@@ -51,61 +53,55 @@ const NavPage = () => {
 
           <ul className={`nav-links ${isOpen ? "open" : ""}`}>
             <li>
-              <Link to="/" onClick={handleMenuClick}>
-                Home
-              </Link>
+              <Link to="/" onClick={handleMenuClick}>Home</Link>
             </li>
 
             <li className="nav-item">
-            <div className="nav-link-wrapper">
-              <span className="courses">Products</span>
-              <div className="course-dropdown" onClick={handleMenuClick}>
-                <Products />
+              <div className="nav-link-wrapper">
+                <span className="courses">Products</span>
+                <div className="course-dropdown">
+                  <Products onLinkClick={handleMenuClick} />
+                </div>
               </div>
-            </div>
             </li>
 
             <li className="nav-item">
-              <span className="courses">
-                Outlet Type
-              </span>
-              <div className="course-dropdown" onClick={handleMenuClick}>
-                <Outlettype />
+              <div className="nav-link-wrapper">
+                <span className="courses">Outlet Type</span>
+                <div className="course-dropdown">
+                  <Outlettype onLinkClick={handleMenuClick} />
+                </div>
               </div>
             </li>
 
             <li>
-              <Link to="/pricing" onClick={handleMenuClick}>
-                Pricing
-              </Link>
+              <Link to="/pricing" onClick={handleMenuClick}>Pricing</Link>
             </li>
 
             <li className="nav-item">
-              <span className="courses">
-                Associate
-              </span>
-              <div className="course-dropdown" onClick={handleMenuClick}>
-                <AssociateDrop />
+              <div className="nav-link-wrapper">
+                <span className="courses">Associate</span>
+                <div className="course-dropdown">
+                  <AssociateDrop onLinkClick={handleMenuClick} />
+                </div>
               </div>
             </li>
 
             <li>
-              <Link to="/ubsbill" onClick={handleMenuClick}>
-                Cart
-              </Link>
+              <Link to="/ubsbill" onClick={handleMenuClick}>Cart</Link>
             </li>
 
             <li className="nav-item">
-              <span className="courses">
-                Resources
-              </span>
-              <div className="course-dropdown" onClick={handleMenuClick}>
-                <Resource />
+              <div className="nav-link-wrapper">
+                <span className="courses">Resources</span>
+                <div className="course-dropdown">
+                  <Resource onLinkClick={handleMenuClick} />
+                </div>
               </div>
             </li>
           </ul>
 
-          {/* Hamburger Menu */}
+          {/* Hamburger menu */}
           <div className="vertical-dots" onClick={() => setIsOpen(!isOpen)}>
             <span className="dot"></span>
             <span className="dot"></span>
