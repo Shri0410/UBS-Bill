@@ -34,14 +34,12 @@ import React, { useState } from "react";
     const handleChange = (e) => {
       const { name, value } = e.target;
 
-      // Validation for Owner Name - no digits allowed
       if (name === "ownerName") {
-        if (/\d/.test(value)) return; // block input if digit found
+        if (/\d/.test(value)) return; 
       }
 
-      // Validation for Contact Number - only digits allowed
       if (name === "contactNumber") {
-        if (value && !/^\d*$/.test(value)  || value.length > 10) return; // block if not digit
+        if (value && !/^\d*$/.test(value)  || value.length > 10) return; 
       }
 
       setFormData({ ...formData, [name]: value });
@@ -52,7 +50,6 @@ import React, { useState } from "react";
 
     const { ownerName, restaurantName, contactNumber, email, restaurantAddress } = formData;
 
-    // Validate required fields
     if (!ownerName || !restaurantName || !contactNumber || !email || !restaurantAddress) {
       alert("Please fill all fields correctly.");
       return;

@@ -34,14 +34,11 @@ export default function Juicery() {
     const handleChange = (e) => {
       const { name, value } = e.target;
   
-      // Validation rules
       if (name === "ownerName") {
-        // Only allow letters and spaces
         if (!/^[a-zA-Z\s]*$/.test(value)) return;
       }
   
       if (name === "contactNumber") {
-        // Only allow digits and limit to 10 characters
         if (!/^\d*$/.test(value) || value.length > 10) return;
       }
   

@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import "./Pricing.css";
-import BillingForm from "./Payment"; // Import the popup component
-import RenewForm from "./RenewForm"; // New popup for Renew
+import BillingForm from "./Payment"; 
+import RenewForm from "./RenewForm"; 
 import billingImage from "../assets/billing.jpg";
 import ContactForm from "./ContactForm";
 

@@ -29,24 +29,10 @@ const Aboutus = () => {
         </p>
       </div>
 
-      {/* Mission Vision Values */}
       <Vision />
       <Mission />
       <Values />
 
-      {/* Overlay Image */}
-      {/* <section className="gift">
-        <div className="container">
-          <div className="row">
-            <h2 className="text-center fw-semibold">
-              Bringing Your Brand to Life with Tailored Web Design, Expert
-              Development, and Seamless Digital Experiences.
-            </h2>
-          </div>
-        </div>
-      </section> */}
-
-      {/* What we do */}
       <section className="what-we-do-container">
         <div className="image-section">
           <img src={What} alt="What We Do" className="what-we-do-img" />

@@ -61,7 +61,6 @@ const Career = () => {
     return false;
   }
 
-  // Only alphabets for first and last name
   const nameRegex = /^[A-Za-z\s]+$/;
   if (!nameRegex.test(firstName)) {
     alert("First name should contain only alphabets.");
@@ -72,13 +71,11 @@ const Career = () => {
     return false;
   }
 
-  // Only digits and exactly 10 digits for mobile
   if (!/^\d{10}$/.test(mobile)) {
     alert("Mobile number must be exactly 10 digits.");
     return false;
   }
 
-  // Valid email format
   const emailRegex = /^[\w.-]+@[a-zA-Z\d.-]+\.[a-zA-Z]{2,}$/;
   if (!emailRegex.test(email)) {
     alert("Enter a valid email address.");

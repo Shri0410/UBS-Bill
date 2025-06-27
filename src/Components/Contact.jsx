@@ -20,7 +20,6 @@ const Contact = () => {
   const validate = () => {
     const newErrors = {};
 
-    // restaurantName - allow letters, numbers, spaces
     if (!formData.restaurantName.trim()) {
       newErrors.restaurantName = "Restaurant Name is required";
     } else if (!/^[A-Za-z0-9\s]+$/.test(formData.restaurantName.trim())) {
@@ -28,7 +27,6 @@ const Contact = () => {
         "Restaurant Name can contain only letters, numbers, and spaces";
     }
 
-    // ownerName - no numbers, only letters and spaces
     if (!formData.ownerName.trim()) {
       newErrors.ownerName = "Owner Name is required";
     } else if (!/^[A-Za-z\s]+$/.test(formData.ownerName.trim())) {
@@ -36,7 +34,6 @@ const Contact = () => {
         "Owner Name cannot contain numbers or special characters";
     }
 
-    // email validation
     if (!formData.email.trim()) {
       newErrors.email = "Email is required";
     } else if (
@@ -47,7 +44,6 @@ const Contact = () => {
       newErrors.email = "Invalid email format";
     }
 
-    // ownerMobile - only digits, max 10 digits
     if (!formData.ownerMobile.trim()) {
       newErrors.ownerMobile = "Owner Mobile is required";
     } else if (!/^\d{1,10}$/.test(formData.ownerMobile.trim())) {
@@ -70,7 +66,6 @@ const Contact = () => {
   const handleChange = (e) => {
     const { name, value } = e.target;
 
-    // For ownerMobile, restrict input to max 10 digits and digits only
     if (name === "ownerMobile") {
       if (!/^\d{0,10}$/.test(value)) {
         return;

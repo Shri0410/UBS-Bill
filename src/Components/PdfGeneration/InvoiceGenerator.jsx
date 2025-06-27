@@ -1,4 +1,3 @@
-// components/InvoiceGenerator.jsx
 import React, { useEffect, useState } from 'react';
 import { PDFDownloadLink } from '@react-pdf/renderer';
 import InvoicePDF from './InvoicePDF';

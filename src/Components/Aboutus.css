@@ -137,15 +137,13 @@
   }
 }
 
-  /* What We Do */
-  /* Container for the entire section */
+
 .what-we-do-container {
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: center;
-  /* padding: 5% 10%; */
-  /* background-color: #f2f2f2; */
+
 }
 
 /* Style for the image section */
@@ -159,7 +157,7 @@
 .what-we-do-img {
   width: 100%;
   height: auto;
-  max-width: 600px; /* Adjust max width for larger screens */
+  max-width: 600px; 
   object-fit: contain;
   border-radius: 10px;
 }
@@ -178,7 +176,6 @@
   background-color: #ffffff;
   padding: 3% 5%;
   border-radius: 10px;
-  /* box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); */
   max-width: 800px;
   width: 100%;
 }
@@ -241,7 +238,7 @@
   padding: 1rem 2rem;
   padding-top: 2rem;
   max-width: 1400px;
-  margin: 0 auto; /* Optional: center the container */
+  margin: 0 auto; 
 }
 
 /* Tablet and below */

@@ -4,17 +4,15 @@ import "./RenewForm.css";
 const RenewForm = ({ open, onClose, onProceedToBilling }) => {
   const [otpVisible, setOtpVisible] = useState(false);
   const [otp, setOtp] = useState(["", "", "", "", "", ""]);
-  const [otpStatus, setOtpStatus] = useState(null); // null, "success", or "error"
+  const [otpStatus, setOtpStatus] = useState(null); 
   const [email, setEmail] = useState("");
   const [custID, setCustID] = useState("");
   const [phone, setPhone] = useState("");
 
-  // Refs for OTP inputs to auto-focus next
   const otpRefs = Array(6).fill().map(() => React.createRef());
 
   if (!open) return null;
 
-  // Validation helpers
   const isCustIDValid = /^\d+$/.test(custID);
   const isPhoneValid = /^\d{10}$/.test(phone);
   const isEmailValid = /\S+@\S+\.\S+/.test(email);
@@ -39,7 +37,6 @@ const RenewForm = ({ open, onClose, onProceedToBilling }) => {
     setOtpVisible(true);
     setOtp(["", "", "", "", "", ""]);
     setOtpStatus(null);
-    // Focus first OTP box on show
     setTimeout(() => otpRefs[0].current?.focus(), 0);
   };
 
@@ -50,11 +47,10 @@ const RenewForm = ({ open, onClose, onProceedToBilling }) => {
       setOtp(newOtp);
       setOtpStatus(null);
 
-      // Move focus forward if digit entered
       if (value && index < 5) {
         otpRefs[index + 1].current.focus();
       }
-      // Move focus backward on backspace handled by input itself
+      
     }
   };
 
@@ -142,10 +138,10 @@ const RenewForm = ({ open, onClose, onProceedToBilling }) => {
                 ))}
                 <span className="otp-status-icon">
                   {otpStatus === "success" && (
-                    <span className="green-check">&#10004;</span> // ✓
+                    <span className="green-check">&#10004;</span> 
                   )}
                   {otpStatus === "error" && (
-                    <span className="red-cross">&#10006;</span> // ✖
+                    <span className="red-cross">&#10006;</span> 
                   )}
                 </span>
               </div>

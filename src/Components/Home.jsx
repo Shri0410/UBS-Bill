@@ -48,7 +48,6 @@ import WindowsLogo from "../assets/Windows.png";
 import LinuxLogo from "../assets/Linux.png";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "../App.css";
-// import Google from "./GoogleReview";
 
 import HeroComp from "./HeroComp";
 import RestaurantPOS from "./Outlets/RestaurantPOS";

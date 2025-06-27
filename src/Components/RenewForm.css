@@ -218,7 +218,6 @@
   }
 }
 
-/* Container for OTP inputs + icon */
 .otp-inputs-container {
   display: flex;
   align-items: center;
@@ -244,7 +243,6 @@
   background-color: #fff;
 }
 
-/* Make status icon align vertically centered next to OTP inputs */
 .otp-status-icon {
   font-size: 28px;
   width: 20px;
@@ -255,21 +253,18 @@
   margin-left: 5px;
 }
 
-/* Center Proceed To Pay button */
 .centered-button {
   align-self: center !important;
   width: 50%;
   min-width: 180px;
 }
 
-/* Adjust check OTP button margin to be below OTP inputs */
 .check-otp-button {
   margin-top: 0;
   margin-bottom: 10px;
   width: 90%;
 }
 
-/* Responsive: stack OTP inputs vertically on small screens */
 @media (max-width: 480px) {
   .otp-inputs-container {
     flex-wrap: wrap;

@@ -85,7 +85,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-height: 480px; /* ✅ Ensures equal height across all screens */
+  min-height: 480px; 
   width: 100%;
 }
 
@@ -150,16 +150,16 @@
 /* Responsive Design */
 @media (max-width: 768px) {
   .pricing-columns {
-    flex-direction: row;  /* keep horizontal side-by-side */
-    flex-wrap: wrap;      /* allow wrapping if space is tight */
-    justify-content: center; /* center horizontally */
-    gap: 20px;            /* smaller gap on tablet */
+    flex-direction: row;  
+    flex-wrap: wrap;      
+    justify-content: center; 
+    gap: 20px;            
   }
 
   .pricing-column {
-    flex: 1 1 45%;        /* take about half width */
-    max-width: 45%;       /* limit width to 45% */
-    min-width: 300px;     /* keep minimum width */
+    flex: 1 1 45%;        
+    max-width: 45%;      
+    min-width: 300px;    
   }
 }
 @media (max-width: 480px) {
@@ -169,8 +169,8 @@
   }
 
   .pricing-column {
-    max-width: 90%;       /* wider on mobile */
-    flex: none;           /* reset flex grow/shrink */
+    max-width: 90%;       
+    flex: none;          
   }
 }
   /* Contact Form */

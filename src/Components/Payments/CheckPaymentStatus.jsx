@@ -27,7 +27,7 @@ function CheckPaymentStatus() {
           navigate("/payment-failed");
         });
     } else {
-      navigate("/payment-failed"); // If orderId is missing
+      navigate("/payment-failed"); 
     }
   }, [navigate, searchParams]);
 

@@ -67,12 +67,9 @@ const handleSubmit = async (e) => {
   return (
     <div className="contact-wrapper">
       <div className="contact-container">
-        {/* Image Section */}
         <div className="contact-image-section">
           <img src={demoImage} alt="Request Demo" />
         </div>
-
-        {/* Form Section */}
         <div className="contact-form-section">
           <h3 className="contact-title">Request Free Demo</h3>
           <form className="contact-form" onSubmit={handleSubmit}>

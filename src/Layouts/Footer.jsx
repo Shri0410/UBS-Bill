@@ -14,7 +14,6 @@ const Footer = () => {
     <footer className="footer">
       <div className="footer-container">
 
-        {/* Head Office Info */}
         <div className="footer-section">
           <div className="footer-icon" onClick={() => window.location.reload()} style={{ color: "#fff" }}>
             UBS<span style={{ fontSize: "22px" }}>Bill</span>
@@ -171,7 +170,6 @@ const Footer = () => {
 
 
 
-      {/* Footer Bottom */}
       <div className="footer-bottom">
         <p style={{ letterSpacing: "2px" }}>
           Design and Developed By{" "}

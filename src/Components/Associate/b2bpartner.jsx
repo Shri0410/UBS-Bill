@@ -27,9 +27,9 @@ const B2BPartner = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
+      // eslint-disable-next-line no-unused-vars
       const res = await axios.post('http://localhost:8080/api/b2b', formData);
       alert('B2B Partnership form submitted successfully!');
-      // Reset form
       setFormData({
         ownerName: '',
         companyName: '',

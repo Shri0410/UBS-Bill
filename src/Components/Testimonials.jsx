@@ -30,7 +30,6 @@ const testimonials = [
 ];
 
 const Testimonials = () => {
-  // Chunk testimonials into groups of 3
   const chunked = [];
   for (let i = 0; i < testimonials.length; i += 3) {
     chunked.push(testimonials.slice(i, i + 3));

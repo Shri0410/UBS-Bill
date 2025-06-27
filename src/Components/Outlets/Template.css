@@ -44,7 +44,6 @@
   background: linear-gradient(135deg, #f8f9fa 0%, #e9f5ff 100%);
 }
 
-/* Tablet View: 768px to 1024px */
 @media screen and (max-width: 1024px) {
   .content-section {
     flex-direction: column;
@@ -64,7 +63,6 @@
   }
 }
 
-/* Mobile View: up to 768px */
 @media screen and (max-width: 768px) {
   .content-section {
     padding: 2rem 1rem;

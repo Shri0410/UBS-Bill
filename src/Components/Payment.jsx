@@ -5,6 +5,7 @@ import { PiLessThanLight } from "react-icons/pi";
 import { useNavigate } from "react-router-dom";
 
 const BillingForm = ({ open, onClose }) => {
+  // eslint-disable-next-line no-unused-vars
   const navigate = useNavigate();
   const [formData, setFormData] = useState({
     firstName: "",

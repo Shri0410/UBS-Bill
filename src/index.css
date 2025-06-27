@@ -18,10 +18,10 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  -webkit-user-select: none; /* Chrome/Safari */
-  -moz-user-select: none;    /* Firefox */
-  -ms-user-select: none;     /* Internet Explorer/Edge */
-  user-select: none;         /* Standard syntax */
+  -webkit-user-select: none; 
+  -moz-user-select: none;    
+  -ms-user-select: none;   
+  user-select: none;         
 }
 
 a {
@@ -36,10 +36,8 @@ a:hover {
 body {
   padding-top: 3rem;
   margin: 0;
-  /* display: flex; */
   place-items: center;
   min-width: 320px;
-  /* min-height: 100vh; */
   background: #ececec;
   color: #212121
   ;

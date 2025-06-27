@@ -52,7 +52,7 @@
   border-radius: 8px;
 }
 
-/* Responsive Adjustments */
+
 @media (max-width: 1024px) {
   .retail-container {
     gap: 20px;
@@ -66,13 +66,13 @@
   }
 
   .retail-image {
-    order: 1; /* Show image first */
+    order: 1; 
     margin-bottom: 20px;
     text-align: center;
   }
 
   .retail-content {
-    order: 2; /* Content after image */
+    order: 2; 
   }
 
   .retail-image img {

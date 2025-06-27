@@ -9,11 +9,6 @@ export default function PaymentSuccess() {
       <img className='statusimg' src= {Success} alt='success'></img>
       <h1 className='status-title' >Payment Successful 🎉</h1>
       <p className='status-message '>Thank you for your payment. Your transaction has been completed successfully.</p>
-
-       {/* <div>
-        <h1 style={{ textAlign: 'center', marginTop: '20px' }}>UBS Bill</h1>
-        <InvoiceGenerator userId={userId} />
-      </div> */}
     </div>
   );
 }

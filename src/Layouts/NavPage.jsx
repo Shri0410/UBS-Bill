@@ -12,9 +12,8 @@ const NavPage = () => {
   const [isOpen, setIsOpen] = useState(false);
   const navRef = useRef(null);
   const navigate = useNavigate();
-  const location = useLocation(); // ⬅️ for route change detection
+  const location = useLocation(); 
 
-  // Close navbar on outside click
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (navRef.current && !navRef.current.contains(event.target)) {
@@ -28,7 +27,6 @@ const NavPage = () => {
     };
   }, []);
 
-  // Close mobile dropdown on route change (also for desktop)
   useEffect(() => {
     setIsOpen(false);
   }, [location]);

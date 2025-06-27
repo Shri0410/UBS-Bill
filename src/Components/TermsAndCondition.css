@@ -20,14 +20,12 @@
   font-size: 1rem;
   color: #222;
   background-color: #f9f9f9;
-  /* Soft background */
 }
 
 .terms-text {
   max-width: 1400px;
   margin: 0 auto;
   text-align: left;
-  /* All text starts from the left */
 }
 
 /* Headings */
@@ -36,7 +34,6 @@
   font-weight: bold;
   margin-bottom: 2rem;
   text-align: center;
-  /* Only main heading is centered */
   color: #333;
   border-bottom: 2px solid #ccc;
   padding-bottom: 0.5rem;
@@ -51,7 +48,6 @@
   border-left: 4px solid #666;
   padding-left: 0.75rem;
   text-align: left;
-  /* Subheadings start from the left */
 }
 
 /* Paragraph and Lists */

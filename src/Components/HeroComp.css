@@ -1,11 +1,9 @@
-/* Wrapper without bottom padding */
 .hero-wrapper {
   background: white;
   padding: 40px 0 0 0;
   text-align: center;
 }
 
-/* Main container */
 .hero-container {
   display: flex;
   flex-wrap: wrap;
@@ -17,7 +15,6 @@
   padding: 0px 40px;
 }
 
-/* Left side text */
 .hero-text {
   flex: 1;
   min-width: 300px;
@@ -27,7 +24,6 @@
   text-align: center;
 }
 
-/* Title and highlight */
 .hero-title {
   font-size: 2.8rem;
   line-height: 1.2;
@@ -43,7 +39,6 @@
   color: transparent;
 }
 
-/* Paragraph */
 .hero-description {
   font-size: 1.3rem;
   line-height: 1.7;
@@ -52,7 +47,6 @@
   max-width: 600px;
 }
 
-/* Right side image */
 .hero-img-wrapper {
   flex: 1;
   min-width: 300px;
@@ -68,7 +62,6 @@
   z-index: 2;
 }
 
-/* Keep same layout for tablet */
 @media (max-width: 1024px) {
   .hero-title {
     font-size: 2rem;
@@ -86,7 +79,6 @@
   }
 }
 
-/* Change layout for mobile */
 @media (max-width: 767px) {
   .hero-container {
     flex-direction: column;

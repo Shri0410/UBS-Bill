@@ -7,10 +7,10 @@
   top: 0;
   width: 100%;
   align-items: center;
-  background: rgb(255, 255, 255); /* translucent background */
-  /*backdrop-filter: blur(10px);*/
+  background: rgb(255, 255, 255); 
+ 
   box-shadow: 0 4px 6px #a7a7a7;
-  border-bottom: 1px solid #a3a3a3; /* fixed bottom border */
+  border-bottom: 1px solid #a3a3a3; 
   transition: all 0.3s ease-out;
   z-index: 100;
 }
@@ -74,7 +74,6 @@
   }
   
   .courses{
-    /* padding: 1rem; */
     font-size: 16px;
   }
 
@@ -86,31 +85,30 @@
   .active{
     position: absolute;
     display: none;
-/* top: 1rem; */
   }
 
 
 
   /* Hamburger Menu (Hidden by default on large screens) */
   .hamburger {
-    display: flex; /* Display links in a row */
-    margin: 0; /* Remove default margin */
-    padding: 0; /* Remove default padding */
+    display: flex;
+    margin: 0; 
+    padding: 0; 
 }
 
 .nav-links li {
-    display: inline; /* Ensure list items are inline */
+    display: inline; 
 }
 
 .nav-links a {
     text-decoration: none;
-    color: #212121; /* Set link color */
+    color: #212121; 
     font-size: 16px;
     transition: 0.3s;
 }
 
 .nav-links a:hover {
-    color: #2cafa9; /* Hover effect */
+    color: #2cafa9; 
 }
 
 /* Hamburger Menu (Hidden by default on large screens) */
@@ -222,7 +220,7 @@
   .course-dropdown {
     display: none;
     position: absolute;
-    right: 100%; /* Appear to left of the nav link */
+    right: 100%; 
     top: 0;
     width: 12rem;
     background-color: white;
@@ -354,12 +352,10 @@
   }
 }
 
-/* Hide vertical dots by default */
 .vertical-dots {
   display: none;
 }
 
-/* Show only on mobile and tablet (max-width: 991px) */
 @media (max-width: 991px) {
   .vertical-dots {
     display: flex;
@@ -438,7 +434,7 @@
 
   .nav-links li {
     width: 100%;
-    margin: 0; /* remove spacing */
+    margin: 0; 
     padding: 0 0;
     position: relative;
   }
@@ -450,7 +446,7 @@
     text-align: left;
     color: #000;
     font-weight: 500;
-    padding: 6px 0; /* minimal vertical space */
+    padding: 6px 0; 
     cursor: pointer;
   }
 

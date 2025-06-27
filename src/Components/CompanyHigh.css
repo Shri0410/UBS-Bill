@@ -70,7 +70,6 @@
   font-size: 0.9rem;
 }
 
-/* Mobile View (max-width: 767px) */
 @media (max-width: 767px) {
   .highlights-wrapper {
     flex-direction: column;
@@ -118,7 +117,6 @@
   }
 }
 
-/* Tablet View (768px to 1024px) */
 @media (min-width: 768px) and (max-width: 1024px) {
   .highlights-wrapper {
     flex-direction: row;

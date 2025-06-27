@@ -47,13 +47,13 @@
   display: none;
   position: absolute;
   top: 0;
-  right: 100%;       /* Push left of nav container */
+  right: 100%;       
   background-color: #fff;
   padding: 0.5rem 0.75rem;
-  margin: 0;          /* ✅ remove unwanted space */
+  margin: 0;         
   box-shadow: none ;
   z-index: 1000;
-  text-align: right;  /* ✅ dropdown text aligned right */
+  text-align: right;  
 }
 
 .card {
@@ -109,7 +109,7 @@
 
 @media screen and (max-width: 440px) {
   .course-container {
-    right: calc(100% + 0.5rem); /* or try -1rem to offset further */
+    right: calc(100% + 0.5rem); 
     left: auto;
     text-align: right;
     width: 11rem;

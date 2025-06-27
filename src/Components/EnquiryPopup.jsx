@@ -15,14 +15,18 @@ const EnquiryPopup = () => {
     enquiry: "",
   });
 
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      if (!popupClosed) {
-        setShowPopup(true);
-      }
-    }, 1000); // 1 sec
 
-    return () => clearTimeout(timer);
+  useEffect(() => {
+    const popupShown = localStorage.getItem("enquiryPopupShown");
+
+    if (!popupShown && !popupClosed) {
+      const timer = setTimeout(() => {
+        setShowPopup(true);
+        localStorage.setItem("enquiryPopupShown", "true");
+      }, 1000); 
+
+      return () => clearTimeout(timer);
+    }
   }, [popupClosed]);
 
   const handleClose = () => {
@@ -85,7 +89,6 @@ const EnquiryPopup = () => {
               className="close-btn"
               onClick={handleClose}
               aria-label="Close"
-              style={{ top: "0px", right: "0px" }}
             >
               <CgClose />
             </button>

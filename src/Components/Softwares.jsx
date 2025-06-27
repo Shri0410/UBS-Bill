@@ -17,6 +17,7 @@ const userTypes = [
   { image: Travel, label: "Travel Agency Software", fontWeight: 700 },
 ];
 
+// eslint-disable-next-line no-unused-vars
 const userServices = [
   {
     image: Demo,
@@ -58,7 +59,6 @@ function Softwares() {
         ))}
       </div>
 
-      {/* Why Choose Us Section */}
       <div className="why-choose-us">
         <div className="why-us-image">
           <img src={WhyUs} alt="Why Choose Us" />
@@ -76,17 +76,6 @@ function Softwares() {
           </p>
         </div>
       </div>
-
-      {/* Service Section */}
-      {/* <div className="user-services">
-        {userServices.map((user, index) => (
-          <div key={index} className="user-service">
-            <img src={user.image} alt={user.label} />
-            <h3 style={{ fontWeight: user.fontWeight }}>{user.label}</h3>
-            <p>{user.data}</p>
-          </div>
-        ))}
-      </div> */}
     </div>
   );
 }

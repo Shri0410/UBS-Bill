@@ -2,7 +2,7 @@ import React, { useRef, useState, useEffect } from "react";
 import axios from "axios";
 import "../EnquiryPopup.css";
 import { useLocation } from "react-router-dom";
-import { CgClose } from "react-icons/cg"; // ✅ Icon import
+import { CgClose } from "react-icons/cg";
 
 const CourseEnquiry = () => {
   const [showPopup, setShowPopup] = useState(false);
@@ -20,7 +20,7 @@ const CourseEnquiry = () => {
     courseName: courseName,
   });
 
-  // ✅ Show popup only if not manually closed
+  
   useEffect(() => {
     if (!popupClosed) {
       setShowPopup(true);
@@ -61,7 +61,6 @@ const CourseEnquiry = () => {
       setShowPopup(false);
       setPopupClosed(true);
 
-      // ✅ Trigger hidden syllabus PDF download
       if (downloadLinkRef.current) {
         downloadLinkRef.current.click();
       }
@@ -116,7 +115,6 @@ const CourseEnquiry = () => {
               <button type="submit">Submit</button>
             </form>
 
-            {/* ✅ Hidden download link for syllabus PDF */}
             {pdfFile && (
               <a
                 href={pdfFile}
