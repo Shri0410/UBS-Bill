@@ -24,7 +24,7 @@ const EnquiryPopup = () => {
         setShowPopup(true);
         localStorage.setItem("enquiryPopupShown", "true");
       }, 1000); 
-
+ 
       return () => clearTimeout(timer);
     }
   }, [popupClosed]);
