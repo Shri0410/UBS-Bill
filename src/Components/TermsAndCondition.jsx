@@ -170,7 +170,7 @@ const TermsAndCondition = () => {
           <h2>Governing Law</h2>
           <p>
             These Terms shall be governed by and interpreted in accordance with the laws of India. Any disputes shall fall under the
-            exclusive jurisdiction of courts located in Ahmedabad, Gujarat, India.
+            exclusive jurisdiction of courts located in Pune, Maharashtra, India.
           </p>
 
           <h2>Updates to Terms</h2>
