@@ -108,7 +108,6 @@ const BillingForm = ({ open, onClose }) => {
                 type="button"
                 className="close-btn"
                 onClick={onClose}
-                aria-label="Close"
               >
                 <CgClose />
               </button>

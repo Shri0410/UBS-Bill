@@ -192,18 +192,19 @@ const handleSubmit = async (e) => {
         .popup-content .close-btn {
           background-color: white;
           color: black;
-          border: 1px solid #ccc;
+          border: 0px solid #ccc;
           padding: 10px 16px;
-          font-size: 20px;
+          font-size: 24px;
           font-weight: bold;
           line-height: 1;
           border-radius: 50%;
-          margin-left: 15px;
+          margin-left: 12px;
+          right: 15px;
           cursor: pointer;
           transition: background-color 0.3s ease;
         }
         .popup-content .close-btn:hover {
-          background-color: #eee;
+          background-color: white;
         }
       `}</style>
             {/* Highlight Section */}

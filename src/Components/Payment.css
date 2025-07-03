@@ -22,10 +22,10 @@
 }
 
 .billing-form-heading {
-  font-size: 1.8rem;
+  font-size: 1.5rem;
   font-weight: 700;
   color: #1d1d1d;
-  margin-bottom: 15px;
+  margin-bottom: 10px;
   text-align: center;
   padding-top: 15px;
 }
@@ -114,6 +114,9 @@
   .billing-form {
     width: 100%;  /* Make the form take up full width */
   }
+  .billing-form h3{
+    font-size: 19px;
+  }
 
   .billing-form input,
   .billing-form select {
@@ -125,8 +128,25 @@
     width: 100%;  /* Make the button full width on smaller screens */
     padding: 12px;
   }
+  .close-button {
+  position: absolute;
+  right: 12px;
+  top: -5px;
+  font-size: 2rem;
+  background: none;
+  padding: 0px;
+  border: none;
+  color: #000;
+  cursor: pointer;
+  }
 }
-
+@media screen and (max-width: 480px) {
+    .close-btn {
+        font-size: 24px;
+        top: -2px;
+        right: -5px;
+    }
+}
 
 
 /* Popup Styles */
@@ -149,8 +169,7 @@
 .popup-box {
   background: white;
   width: 100%;
-  max-width: 500px;
-  max-height: 90vh;
+  height: 83%;
   overflow-y: auto;
   border-radius: 8px;
   padding: 20px;
@@ -263,10 +282,18 @@
     max-width: 95%;
     max-height: 95vh;
     padding: 15px;
+    margin-top: 20px;
   }
 
   .popup-title {
     font-size: 1rem;
+  }
+  .popup-header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 0px;
   }
 }
 
@@ -292,8 +319,20 @@
   }
 
   .billing-form button {
-    width: 100%;  /* Make the button full width on smaller screens */
+    width: 50%;  /* Make the button full width on smaller screens */
     padding: 12px;
+    align-self: center;
+  }
+    .close-button {
+  position: absolute;
+  right: 12px;
+  top: -5px;
+  font-size: 2rem;
+  background: none;
+  padding: 0px;
+  border: none;
+  color: #000;
+  cursor: pointer;
   }
 }
 
