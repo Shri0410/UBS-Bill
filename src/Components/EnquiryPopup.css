@@ -34,7 +34,7 @@
   cursor: pointer;
 }
 
-.popup-box input {
+.Enquiry-popup-box input {
   width: 100%;
   padding: 8px;
   background: #ffffff;
@@ -45,7 +45,7 @@
   font-size: 13px;
 }
 
-.popup-box button[type="submit"] {
+.Enquiry-popup-box button[type="submit"] {
   width: max-content;
   padding: 8px;
   background: #e7e7e7;
@@ -56,7 +56,7 @@
   font-size: 14px;
 }
 
-.popup-box button[type="submit"]:hover {
+.Enquiry-popup-box button[type="submit"]:hover {
   background: #cfcfcf;
 }
 
@@ -100,14 +100,14 @@
 }
 
 @media screen and (max-width: 480px) {
-  .popup-box {
+  .Enquiry-popup-box {
     padding: 16px 10px;
     width: 75%;
     font-size: 13px;
   }
 
-  .popup-box input,
-  .popup-box button[type="submit"] {
+  .Enquiry-popup-box input,
+  .Enquiry-popup-box button[type="submit"] {
     font-size: 12px;
     padding: 6px;
   }
