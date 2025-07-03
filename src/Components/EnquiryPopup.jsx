@@ -82,7 +82,7 @@ const EnquiryPopup = () => {
   return (
     <>
       {showPopup && (
-        <div className="popup-overlay">
+        <div className="Enquiry-popup-overlay">
           <div className="Enquiry-popup-box">
             <button
               type="button"
@@ -133,7 +133,7 @@ const EnquiryPopup = () => {
       )}
 
       {showSuccessPopup && (
-        <div className="popup-overlay">
+        <div className="Enquiry-popup-overlay">
           <div className="success-popup">
             <h3>Thank you!</h3>
             <p>Your enquiry has been submitted successfully.</p>
