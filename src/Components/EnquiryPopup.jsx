@@ -83,7 +83,7 @@ const EnquiryPopup = () => {
     <>
       {showPopup && (
         <div className="popup-overlay">
-          <div className="popup-box">
+          <div className="Enquiry-popup-box">
             <button
               type="button"
               className="close-btn"
