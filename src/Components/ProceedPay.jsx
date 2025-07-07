@@ -6,7 +6,7 @@ function ProceedPay() {
   const amt = 19999;
   const amount = amt * 100;
   // const [amount, setAmount] = useState(100);
-  const backendUrl = "http://localhost:5000";
+  const backendUrl = "http://localhost:8080";
 
   const handlePayment = async () => {
     try {

@@ -34,13 +34,13 @@ import Vision from "./Components/Vision";
 import Mission from "./Components/Mission";
 import Payment from "./Components/Payment";
 import Privacy from "./Components/PrivacyPolicy";
-import ProceedPay from "./Components/Payments/ProceedPay";
+import ProceedPay from "./Components/ProceedPay";
+import PaymentSuccess from "./Components/PaymentSuccess";
 import Terms from "./Components/TermsAndCondition";
 import ReturnPolicy from "./Components/ReturnPolicy";
-import PaymentSuccess from "./Components/Payments/PaymentSuccess";
+// import PaymentSuccess from "./Components/Payments/PaymentSuccess";
 import InvoiceGenerator from './Components/PdfGeneration/InvoiceGenerator';
-import PaymentFailed from "./Components/Payments/PaymentFailed";
-import CheckPaymentStatus from "./Components/Payments/CheckPaymentStatus";
+
 
 function App() {
   return (
@@ -87,8 +87,7 @@ function App() {
           <Route exact path="/return" element={<ReturnPolicy />} />
           <Route exact path="/terms" element={<Terms />} />
           <Route exact path="/paymentsuccess" element={<PaymentSuccess />} />
-          <Route exact path="/paymentfailed" element={<PaymentFailed />} />
-          <Route exact path="/paymentstatus" element={<CheckPaymentStatus />} />
+
       </Routes>
      
       {/* Floating Button Apply */}

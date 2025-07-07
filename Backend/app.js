@@ -21,6 +21,7 @@ import careerRoutes from "./routes/careerRoutes.js";
 import subscriptionRoutes from './routes/subscription.js';
 import dataFormRoutes from './routes/dataFormRoutes.js';
 import cloudKitchenRoutes from "./routes/cloudKitchenRoutes.js";
+import paymentRoutes from "./routes/paymentRoutes.js";
 
 dotenv.config();
 
@@ -50,6 +51,8 @@ app.use('/api', contactRoutes);
 app.use("/api/career", careerRoutes);
 app.use('/api/subscription', subscriptionRoutes);
 app.use('/api', dataFormRoutes);
+app.use("/api/payment", paymentRoutes);
+
 
 mongoose.connect(process.env.MONGO_URI, { useNewUrlParser: true, useUnifiedTopology: true })
 .then(() => {
