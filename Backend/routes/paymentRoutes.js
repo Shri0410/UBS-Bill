@@ -13,7 +13,7 @@ router.post("/create-order", async (req, res) => {
     console.log("🔔 Incoming Payment Request:", { name, email, phone, amount });
 
     const merchantId = process.env.PHONEPE_MERCHANT_ID;
-    const saltKey = process.env.PHONEPE_SALT;
+    const saltKey = process.env.PHONEPE_SALT_KEY;
     const saltIndex = process.env.PHONEPE_SALT_INDEX;
     const baseUrl = process.env.PHONEPE_BASE_URL;
 
