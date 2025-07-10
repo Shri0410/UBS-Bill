@@ -48,7 +48,7 @@ router.post("/create-order", async (req, res) => {
     console.log("🔐 x-verify:", xVerify);
 
     const response = await axios.post(
-      `${baseUrl}/pg/v1/pay`,
+      `${baseUrl}/pay`,
       { request: payloadBase64 },
       {
         headers: {

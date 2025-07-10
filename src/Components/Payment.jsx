@@ -36,7 +36,7 @@ const Payment = ({ open, onClose }) => {
 
   const MakePayment = async () => {
   try {
-    const amount = 19999 * 100; // ₹19999 in paise
+    const amount = 19999; // ₹19999 in paise
     const res = await fetch("http://localhost:8080/api/payment/create-order", {
       method: "POST",
       headers: {
