@@ -17,7 +17,7 @@ router.post("/create-order", async (req, res) => {
     const saltIndex = process.env.PHONEPE_SALT_INDEX;
     const baseUrl = process.env.PHONEPE_BASE_URL;
 
-    // ✅ Check for missing ENV values
+    // ✅ Validate required envs
     if (!merchantId || !saltKey || !saltIndex || !baseUrl) {
       throw new Error("One or more PhonePe ENV variables are missing.");
     }
@@ -26,11 +26,12 @@ router.post("/create-order", async (req, res) => {
     const redirectUrl = `http://localhost:3000/payment-success`;
     const callbackUrl = `http://localhost:8080/api/payment/callback`;
 
+    // ✅ Correct payload field name: merchantTransactionId (NOT transactionId)
     const payload = {
       merchantId,
       merchantTransactionId: transactionId,
       merchantUserId: email,
-      amount,
+      amount: Number(amount), // must be a number
       redirectUrl,
       redirectMode: "POST",
       callbackUrl,
@@ -41,14 +42,19 @@ router.post("/create-order", async (req, res) => {
     };
 
     const payloadBase64 = Buffer.from(JSON.stringify(payload)).toString("base64");
+
+    // ✅ Correct hashing string and path
     const stringToHash = payloadBase64 + "/pg/v1/pay" + saltKey;
-    const xVerify = crypto.createHash("sha256").update(stringToHash).digest("hex") + "###" + saltIndex;
+    const xVerify = crypto
+      .createHash("sha256")
+      .update(stringToHash)
+      .digest("hex") + "###" + saltIndex;
 
     console.log("📦 Payload Base64:", payloadBase64);
     console.log("🔐 x-verify:", xVerify);
 
     const response = await axios.post(
-      `${baseUrl}/pay`,
+      `${baseUrl}/pg/v1/pay`,
       { request: payloadBase64 },
       {
         headers: {
@@ -61,8 +67,7 @@ router.post("/create-order", async (req, res) => {
 
     console.log("📨 PhonePe Response:", response.data);
 
-    const redirectUrlFromPhonePe =
-      response?.data?.data?.instrumentResponse?.redirectInfo?.url;
+    const redirectUrlFromPhonePe = response?.data?.data?.instrumentResponse?.redirectInfo?.url;
 
     if (redirectUrlFromPhonePe) {
       res.status(200).json({ checkoutUrl: redirectUrlFromPhonePe });
@@ -75,6 +80,5 @@ router.post("/create-order", async (req, res) => {
     res.status(500).json({ error: "Payment initiation failed" });
   }
 });
-
 
 export default router;
