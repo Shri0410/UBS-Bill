@@ -21,7 +21,7 @@ import careerRoutes from "./routes/careerRoutes.js";
 import subscriptionRoutes from './routes/subscription.js';
 import dataFormRoutes from './routes/dataFormRoutes.js';
 import cloudKitchenRoutes from "./routes/cloudKitchenRoutes.js";
-import paymentRoutes from "./routes/paymentRoutes.js";
+import paymentRoutes from "./routes/payment.js";
 
 dotenv.config();
 

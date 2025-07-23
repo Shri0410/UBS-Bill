@@ -38,7 +38,6 @@ import ProceedPay from "./Components/ProceedPay";
 import PaymentSuccess from "./Components/PaymentSuccess";
 import Terms from "./Components/TermsAndCondition";
 import ReturnPolicy from "./Components/ReturnPolicy";
-// import PaymentSuccess from "./Components/Payments/PaymentSuccess";
 import InvoiceGenerator from './Components/PdfGeneration/InvoiceGenerator';
 
 
@@ -86,7 +85,7 @@ function App() {
           <Route exact path="/testpay" element={<ProceedPay />} />
           <Route exact path="/return" element={<ReturnPolicy />} />
           <Route exact path="/terms" element={<Terms />} />
-          <Route exact path="/paymentsuccess" element={<PaymentSuccess />} />
+          <Route exact path="/payment-success" element={<PaymentSuccess />} />
 
       </Routes>
      
